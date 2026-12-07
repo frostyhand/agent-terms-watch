@@ -91,11 +91,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "2acb4ec77cb88986a3ac1af010c0bd4a458dbb43921a3eb7af64d845f438b8f5",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "2b8ff4868288c4b5c404ec99900a71c8811b392bb06c9839419335d7b6486a26"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.47brand.com/pages/terms-conditions-47brand-com"
   ]
@@ -124,7 +122,7 @@
   "robots_sha": "b96a710f0fbb4080ed7cf8a6752b38109e24256d81a3c71334b0a9dbfaa84e90",
   "stance": "none",
   "terms_sha": [
-   "804af36b3aadbde73beb58dbf794840bb569c72574d8d4d644258a33ab6794d5"
+   "ede46f46462e510b47fa43a8ed2a09612f68ca3589857d741e5725d59a448ff4"
   ],
   "terms_urls": [
    "https://www.4imprint.com/info/legalstatement"
@@ -182,7 +180,7 @@
   "robots_sha": "a483fead27605f0c336db9607438f21a5b35228be8324f69a1d9e73a8d3eb68c",
   "stance": "none",
   "terms_sha": [
-   "5d05bf098a68dfc5fd48b4ac9aaf57683ec4134ad7832424ff5a6994852dc1ff"
+   "09abbf1bfdf9c3037bc58c7120b9da3dea9313e0d2f715c5bc539f980fe2773e"
   ],
   "terms_urls": [
    "https://www.aarons.com/terms-of-service.html"
@@ -241,9 +239,7 @@
   },
   "robots_sha": "32b70dfe76edaee0e136d4225884dd229cae50b21b382442a46c5cad44015b65",
   "stance": "none",
-  "terms_sha": [
-   "cac9139dcd42d0013384457b033de29fd74df32780578a157f8176c382047b0a"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.abercrombie.com/shop/CustomerService?pageName=site-use&textKey=LEGAL_SITE_USE&storeId=10051&catalogId=10901&langId=-1"
   ]
@@ -269,10 +265,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "49d7de252745ff455fcd7362ff94c94469a4c4f7de2b1a29769ad339d579ffb0",
+  "robots_sha": "b73b2c4d2e76ad9f3d9f9ad64079b21261f2e547884978a4e73a10269b0346d7",
   "stance": "none",
   "terms_sha": [
-   "492d0ef671a3e34d248930bd9716aed63023c7f619ba7176dccbbd1dab68dbc9"
+   "09f904f09b5068c05667e10db407a9a348fa9f886df0e9bbffc57e3aee747fcc"
   ],
   "terms_urls": [
    "https://www.abt.com/help/terms-of-usage"
@@ -302,7 +298,7 @@
   "robots_sha": "287ce1b4afb886571328b89fdb5605f86440556d9ea316e6e6948cd988fba0eb",
   "stance": "none",
   "terms_sha": [
-   "3ef99b29a43363b6d5b557c01f91bd3290a3af2cde9c69239e820748addffce2"
+   "35566fd28b4c6aea6c837a575619b0c389d4e45697ced7cdcca2d9641d3fce57"
   ],
   "terms_urls": [
    "https://www.academy.com/terms-conditions"
@@ -473,7 +469,7 @@
   "robots_sha": "69e56959e51eded1d2429c4d4c337ce492ec83653ea9471992b4ec686c11a606",
   "stance": "mention",
   "terms_sha": [
-   "7d82bbd474539d7cc73195a22e3efc02189ef00d44e159132f1aee352f02c077"
+   "bf45b5a13cb23af50739e41ead955c88fece8cfb33a2349e206a3e5e2359e6e1"
   ],
   "terms_urls": [
    "https://www.ae.com/us/en/content/help/terms-of-use"
@@ -503,7 +499,7 @@
   "robots_sha": "59e5bb33047af086cfe31a69f82c3cd2274c122088447b32429178a8d261b10b",
   "stance": "none",
   "terms_sha": [
-   "38a43b57bdc6bc70dc47389cdd0a0085a00cf13151a6665528de00ee50d36b4b"
+   "a2d1e3974b147b5bd5120674c84002a8322beff09e6efdf74c60a1ae96697e23"
   ],
   "terms_urls": [
    "https://www.aeropostale.com/terms-of-service.html"
@@ -533,7 +529,7 @@
   "robots_sha": "3f73fe8368e3147cbfdadb2bf2d7c93cf45bc1e7fe746b4a419aa117b0ebdc34",
   "stance": "none",
   "terms_sha": [
-   "710e4e1a4ef671b389a0513ce6734175ae5b1d7659b0ee5ff35e97ee22b435ac"
+   "979548fa350144c3d111d6c1d89ea1de3f50585bc65281d6fb12d2d12ebfd57e"
   ],
   "terms_urls": [
    "https://www.ajmadison.com/help-center/article/terms-and-conditions/"
@@ -573,10 +569,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "1a9746b1ea40b79d3ee4a7decf326c50f4ae7bd4a01a35d1bdc465e65a598c7f",
+  "robots_sha": "ebc0e912f105d58020206e5ef693c6cd72de6ba00c1ac7dbadf13a66054ae5d8",
   "stance": "none",
   "terms_sha": [
-   "0fe9bb47a503bb90ce3bcde6ab9510f53df3e62fa7783851e28ce765b19b3773"
+   "4e5094e25e08139326aa3079ca2aef6401120a2a7898cdcae9a87c300ad46d0c"
   ],
   "terms_urls": [
    "https://www.aldoshoes.com/policies/terms-of-service"
@@ -603,10 +599,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "be60544ecdc0d09ca4a9894b25e2f3009b5d3d48c32c0dd7beeb20e6b073ac22",
+  "robots_sha": "135be68e2dd0a60ab6bce589f3ca157167b357d3f20632c0730b00fc733e6959",
   "stance": "none",
   "terms_sha": [
-   "692dc60a4a03118c33e3dca125458ae9b493cc8f20beceddbf595a96af989206"
+   "2230f0d26a7643f24a1439081a55cc196368a4e3dd9fd8c2550cec30fad93182"
   ],
   "terms_urls": [
    "https://www.alexandani.com/pages/terms-and-conditions"
@@ -663,10 +659,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "8098b8946981c1218d742ae62410aebf65c82e42ec4d814edfd15c396c71bfd5",
+  "robots_sha": "8cad5d1b947e20d43ae684342acda0b56d5cbfabd9c45f10687caae8213c590b",
   "stance": "none",
   "terms_sha": [
-   "639dabf8eeb2fb9cc748ea4c298969b6f47250fe76272381a3c2be2416627cb4"
+   "3dedd5bf08ba344a6acf04086f6ccc627b2d018f888defb2121ff0bdeb1067c2"
   ],
   "terms_urls": [
    "https://www.allbirds.com/policies/terms-of-service"
@@ -700,7 +696,7 @@
   "robots_sha": "7a3de05b09706e51a8b7dfc1f1297de0961ca263d7aaa2edc8d7396d3d2d2a8c",
   "stance": "none",
   "terms_sha": [
-   "cc2aa98b558048b1fdafdf311a7fa313640fa2083a921947dadad704c91598f9"
+   "3881421c1f373b427eb62182c485523db8979b2ed774fb5bc399e2f01ed93460"
   ],
   "terms_urls": [
    "https://allevents.in/conditions"
@@ -757,10 +753,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "e845a03efb616970eb7ab7859e79c61f9000c4bfa1aa05763205381504dc371f",
+  "robots_sha": "fdc9bcdb7d26e1bda6eac11347524d227543fdaa7e1689c3e0c322d5337c99ca",
   "stance": "none",
   "terms_sha": [
-   "b32058c77b8a158765885445b29d4cfc6e5e9dca8ba1d7f927f7947d173a42f5"
+   "b4b7de669796ec6dbbff7bffc961eac4f95ae52710b4b7c95596f0f6399f5184"
   ],
   "terms_urls": [
    "https://www.aloyoga.com/policies/terms-of-service"
@@ -790,7 +786,7 @@
   "robots_sha": "a93cdc2d99fdce591943608d88a6255f6dd782c7168c16e05f90376418467d64",
   "stance": "none",
   "terms_sha": [
-   "615577a3e65d0b48a731e05d44661fb4cbcb3596f17b2b16474e892f940176a5"
+   "4e14a4302ae14fea498b8deae520f39f24818c0129bb2f99c5f7f1dfe0950ad6"
   ],
   "terms_urls": [
    "https://www.amainhobbies.com/terms-of-use/i27"
@@ -858,7 +854,7 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "8b526521a0dc4708d2755cbef38434772b0911c2a655e0dcd116bf6522a0cf61",
+  "robots_sha": "b7d663c9a91a263571a5594b0ff4d8ea38a3f227574e18d940526e4e9b7a7c0b",
   "stance": "none",
   "terms_sha": [
    "998b6a44496c36a394e22c2e56c5132a564fd0dea23cedf64620489c1ef3e15e"
@@ -888,10 +884,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "9de23351c537895307647cfc58d737fe8dfaa4b573ab8fd6772cc53f5d2a7cff",
+  "robots_sha": "fa5aeda27d81f305388bd0e460efe2fb9b65521b3d9d95cc404e9eb3044639ad",
   "stance": "none",
   "terms_sha": [
-   "6a3d61841c6935811dbc689bfb459836e015cb05cbc769682df0ee5adddcca84"
+   "8c08dc0b7cdb167af271111640269f3917116866b35012c8603d1be5e9a24c9d"
   ],
   "terms_urls": [
    "https://www.americangirl.com/policies/terms-of-service"
@@ -921,7 +917,7 @@
   "robots_sha": "f07c0cc05c70b2fc291b25ffd68da9a76b93751ab8f35fff214b28bab54ba603",
   "stance": "none",
   "terms_sha": [
-   "c5716aa6906f1bd31fcaad932586f09f37fefd21c81beb7a38448370e970d909"
+   "96ef4df0d2176fd1e51f237d8205b82af350752364230e5a716917fccd33a3c5"
   ],
   "terms_urls": [
    "https://www.americangreetings.com/terms-of-service"
@@ -948,10 +944,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "b3012f9b633bba2a118b5639e1e3d91232c2b7dd0c1632085a1aa1ed7428e997",
+  "robots_sha": "4ca72bd63e9f53acfe3332e76015d31f75523090d9c02a3cb917b6d364784b4b",
   "stance": "none",
   "terms_sha": [
-   "ce0482e9ef7a3ed4c201c3dd06329651369426ba50e1d4a17434c87c2b2bef1e"
+   "7f66403ba6621bc851bd8ec9c09942c75a79dfcd47a8e8a7d6380d700b799277"
   ],
   "terms_urls": [
    "https://www.americanmuscle.com/terms-of-use.html"
@@ -978,10 +974,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "c520fca97d001357e6b8c4485c404fc7c66cb090064043a0869da067d9f8abba",
+  "robots_sha": "32c691563b53b512060a42ba12e5925c59c3a7cb34cc9762fcf671dffccda9cc",
   "stance": "none",
   "terms_sha": [
-   "e0c19364508531b8e2da336acd96304dc4c31585cbfd45544489b4b679492828"
+   "bceb2bd581817965b298c0ee6e49193cbf8eb3f52e57da33789a4a25acef449e"
   ],
   "terms_urls": [
    "https://americantall.com/policies/terms-of-service"
@@ -1008,10 +1004,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "0f934f0b4e87e7bd45c2f7bb106c210210746b3504481497ac6ea3cff99cd3d8",
+  "robots_sha": "9ff8530c141b79e58f44d78080925d9f371eec3328491af1db29356ee7a6234f",
   "stance": "none",
   "terms_sha": [
-   "a24868d47e994636eb19d782fd8c3dc06e66eb175669287acaf0213b3f56f78d"
+   "724c0738a3e6482148608a0e02c51f74f6bbdeefc78c0bc496bdbdac1a74e374"
   ],
   "terms_urls": [
    "https://www.americantrucks.com/terms-of-use.html"
@@ -1172,7 +1168,7 @@
   "robots_sha": "8d8029c667038ddd4bcfa7e10f2e4b330cf26078f3f1f1d14fabe8c4934da3f6",
   "stance": "none",
   "terms_sha": [
-   "b55fbbab8269498e45730f6f37bbc3ebd67c3918601df736e5a00482be55ae1c"
+   "d30315cb1ceafcb05d629d2a38fccc0c65ae6abbf4589289fe255508b7bf74fd"
   ],
   "terms_urls": [
    "https://ar15discounts.com/pages/terms-of-service/"
@@ -1230,7 +1226,7 @@
   "robots_sha": "8e49dd5d065ed4033af4465efdedb1507efcdb85cb9fcd96bd29109ccd32d460",
   "stance": "none",
   "terms_sha": [
-   "c604d50d6cdfcd6100491463c88007f43294f4705ab75ea40e7085e8a1ab063b"
+   "4cbda5d6736fe98b29d5d5eed7a794c3559a8d9e087ecd148a739d7d06229d69"
   ],
   "terms_urls": [
    "https://www.ashleyfurniture.com/terms-and-conditions"
@@ -1257,10 +1253,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "9137b928192002473a20f11ca781eedf22a7ea5b42c3dfce5f1a5f4c30a72e2a",
+  "robots_sha": "1b61f5b8f7512a58318d5ec0f55b130fe1e9237772b6b03cc8e89de9529e23e6",
   "stance": "none",
   "terms_sha": [
-   "e7e26ba6fbc0041acfb82292e3a649f30866466bb7d6453f7d6ba0fc2c362e08"
+   "65ce8e68a6638e1d438a0a49b4330f77432c0cb3f8489274ab23afcbf167a8c1"
   ],
   "terms_urls": [
    "https://www.ashleystewart.com/pages/terms-of-use"
@@ -1290,7 +1286,7 @@
   "robots_sha": "45477929acb63bc525918dc929c5112d45370a6f26f3d79a319049b6b1220c6c",
   "stance": "none",
   "terms_sha": [
-   "05b1934b483d051252a6f248fcf97b2008247707ecfad2e87925e4fb68fecd15"
+   "7729843396fea0eb9d0d1fc30e08704fff9e0ea8257c15769cdf4a1e1b937072"
   ],
   "terms_urls": [
    "https://www.astrology.com/tos.html"
@@ -1339,16 +1335,33 @@
  },
  "att.com": {
   "evidence": {},
-  "features": null,
+  "features": {
+   "agent_allowlist": false,
+   "agent_ban": false,
+   "agent_human": false,
+   "agent_identify": false,
+   "agent_legacy": false,
+   "agent_liability": false,
+   "agent_rule": false,
+   "agent_signed": false,
+   "agent_thirdparty": false,
+   "ai_training_ban": false,
+   "auto_purchase_ban": false,
+   "automation_ban": false
+  },
   "robots": {
    "ChatGPT-User": true,
    "Claude-User": true,
    "Perplexity-User": true
   },
   "robots_sha": "5c7f786f2a0138d169552dad51b461acaee657f9049072cfd6deadfc179b63da",
-  "stance": null,
-  "terms_sha": [],
-  "terms_urls": []
+  "stance": "none",
+  "terms_sha": [
+   "076040c80643fa83d3922e0ba5eb2c5e793e58fdfe67598367f9e88756751a58"
+  ],
+  "terms_urls": [
+   "https://www.att.com/"
+  ]
  },
  "auction.com": {
   "evidence": {},
@@ -1371,7 +1384,7 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "e4e11d966d9fc87fa4b978ef963d4d974ed1636c1f599a30ecc6c92784d484d0",
+  "robots_sha": "eb5a07f7b83cb389549a87b328efd19a794d2cb0e932b9171bea39318fd46d06",
   "stance": "none",
   "terms_sha": [
    "e8e3c9e1adeaad1d5e921ddbff053669368eac42eb523769c0d166332a0f1324"
@@ -1414,7 +1427,7 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "eebfd1ef6d9a8e0516ff44bfb10c86efdf10c2eb12e31b8b48501f0a9ede67da",
+  "robots_sha": "0909a9debbd63d88c2755aeba16e15b52a90e758393a8787a6c7b7668e2a178c",
   "stance": "none",
   "terms_sha": [
    "9aba6d745eba44dcde0d17fed27caa0b5be8c99017c24870031ee980fd632358"
@@ -1447,7 +1460,7 @@
   "robots_sha": "954afa4e581e38708eae39a2895788f66dc68871de57ce86e6a76cfeed9c845a",
   "stance": "none",
   "terms_sha": [
-   "f4072167950c190905dc316cf577301952419d4847d4826a87affa550a870de1"
+   "14b6d3d4ba73d254bfb5b513a9d96712cfd28bec65211f70b93be239677e9ad9"
   ],
   "terms_urls": [
    "https://www.automationdirect.com/help/legal"
@@ -1532,11 +1545,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "edb1a916724e557c00a9d1aff8eaf4c47c5a3f10001ce5d3a2497e783282cd8e",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "ae4c01593d1e53c528f6083ef0ce8b03a5db6025575115eaa3cd4e96d3f4e603"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.aventon.com/pages/terms-of-service"
   ]
@@ -1565,7 +1576,7 @@
   "robots_sha": "5b7eeddf9652ee617235b5aedc55fa6bceb8a18b605675f4eb93433c71ef90e4",
   "stance": "none",
   "terms_sha": [
-   "5c57e8dcc0a37687eb6da333f61047be32f539754dd3a828cb313c1b9635c9d8"
+   "9e34b2d717b96a8921f1567677069b322af590ac5ac9ae9eac0dde6a1f523358"
   ],
   "terms_urls": [
    "https://www.avenue.com/c/terms-of-use-ca.html"
@@ -1622,11 +1633,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "ca3799d88d8674576d77f884e5937ce8d8d1725b7e485f787dd1f7ea994887c8",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "6c0701667a8c9e23429fb8e1687af2b4b6fc4684b72c5b210a978b8e8153bfef"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.awaytravel.com/pages/terms"
   ]
@@ -1664,7 +1673,7 @@
   "robots_sha": "543a068f904c6ad6aa1ed822061891e9b5dcd0b7d31159c458c1d015dc5bd482",
   "stance": "none",
   "terms_sha": [
-   "bc3110152e208ca674b685a00ba031e82b2c8be0fc2aad25e5ae59ce40ab1b9c"
+   "aef3a3dbdc9e3d441e882d30633716d8c59a37f46c46643057925ee5efa22ff4"
   ],
   "terms_urls": [
    "https://us.store.bambulab.com/pages/subscription-coupon-terms-and-conditions"
@@ -1694,7 +1703,7 @@
   "robots_sha": "0d53fbce9a9b967be10ae9f8d3471b4c2022973c911466e861f82cde02944a38",
   "stance": "none",
   "terms_sha": [
-   "4ffbd99c2a8712835c3229cc5947b4ec0494ae4acb06ebd72844fc33445e1d99"
+   "949158dfe9da36c56b61dd2e8442d3bf7f9bf9e77f31ed32458c61bcb5546cd8"
   ],
   "terms_urls": [
    "https://bananarepublic.gap.com/customerService/info.do?cid=1317"
@@ -1734,10 +1743,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "fb88cec2a00ae35b1b6070f134ba328f6db3fe2a0a4642259ee37d57f29988e2",
+  "robots_sha": "98bf33750d813d1a02f0186ce205e87a3258b128b5326961c65dc84afd8e8bf5",
   "stance": "none",
   "terms_sha": [
-   "004f372b4bafd76f612fa147eba638841396bc115c5a239ef8e55e56616c2e99"
+   "228dab337d5524a6ad84e2bf52781a03f98d73f91164fc0e5d7f2426c3da65f0"
   ],
   "terms_urls": [
    "https://barbaradever.com/pages/terms-and-conditions"
@@ -1877,7 +1886,7 @@
   "robots_sha": "7f9380f1d573576745fab8e0f95ba83e12713b06c45c6f24cd054fd9777e0f41",
   "stance": "none",
   "terms_sha": [
-   "a0a6564a1bea01a012143a50cce4083f8b2e9270577af8d20b204e25aef6e0be"
+   "62fa35064c8d9984b0adab0f960671e5003d64da544a4e99c524bd2da4ff491f"
   ],
   "terms_urls": [
    "https://www.bealls.com/mobile-terms/"
@@ -1907,7 +1916,7 @@
   "robots_sha": "f04289dae708b7ccd958d23eefb9631504d2ebb55e4e1ecd090fe9312d7dfd46",
   "stance": "none",
   "terms_sha": [
-   "0bf8a5b507c06d2f11a11e80a9beaa9d520f770f938af8f3010594c06b24848e"
+   "71b1d5b64a55e1e4269fa998269c5f25a8c4cd293ed423a57cce2b5315275877"
   ],
   "terms_urls": [
    "https://www.bearcreekarsenal.com/terms-conditions"
@@ -1947,10 +1956,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "930c5f20841f68aa3dfef93693ad6ca2b77c2f64a88e4dd0fa86fc336bcff76b",
+  "robots_sha": "1c934e20a27c73fbb8d49acc3a75e77427f051323fc6c9ec84c60f2847479c8c",
   "stance": "none",
   "terms_sha": [
-   "7e911b9901a20edaa9651fc0c5fe0c7953786a82688264b328d209bff97a0c7f"
+   "b2dc26b7de034df02d0e4b00f9a2fb406ba911e97855cf28cd6ee3aa50aaddaa"
   ],
   "terms_urls": [
    "https://beistravel.com/pages/terms-conditions"
@@ -1990,11 +1999,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "f905b68ca90f9e6f9551e2aec9d07e0fb773379334ad89742e019b2db8befa28",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "5e3906ef1e7686427781f9fb9f02388741804c9d6d717431629170628aa4260d"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://belroshop.com/pages/terms-of-service"
   ]
@@ -2173,7 +2180,7 @@
   "stance": "none",
   "terms_sha": [],
   "terms_urls": [
-   "https://www.bjs.com/info/membership-terms/"
+   "https://www.bjs.com/info/bjsone-terms/"
   ]
  },
  "blackgirlvitamins.co": {
@@ -2197,10 +2204,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "a3b3f728b3cc483bdbfc147871015cf85d31a78c00be2e9d2d611b5ffd73e17a",
+  "robots_sha": "07680809731564499580f82467411e38c4ddc48fe348dd09ae390102f7cef6d5",
   "stance": "none",
   "terms_sha": [
-   "8926d1f4be35c0c6a6b2abe189712e7b805920be8bc172bf94192ae90638d7f4"
+   "c4289b842d3dbccd884947ba093303723bdd2beaea1cc2ff36e8a39a004c7c21"
   ],
   "terms_urls": [
    "https://blackgirlvitamins.co/policies/terms-of-service"
@@ -2230,7 +2237,7 @@
   "robots_sha": "26827ad2108c3708762b6fd3015ca0109b90c7543ef75e23db45dfdf49211967",
   "stance": "none",
   "terms_sha": [
-   "9c365e3c6675b3be3d019460ec8a2c8fe84466d55bcda669f868d0f57bb0fdd7"
+   "52d11ef62b9d39c2116db01673ef54af222ed4c8b02f98eb590096f5dbaf8a97"
   ],
   "terms_urls": [
    "https://bleeckerstreetmedia.com/editorial/terms-of-service"
@@ -2260,7 +2267,7 @@
   "robots_sha": "2292ca57c5d910aedb09b65a04192f3998bc5155e969c123e2ca4671634435c4",
   "stance": "none",
   "terms_sha": [
-   "8e40ed7cf70b9abc6bfca82bcc313281e4b253bd3c0f145eb3ac349ddf604ea9"
+   "c66e4581f4881b8abdfc0c8daf4913f82dbb26505481c9849fd79705ef967152"
   ],
   "terms_urls": [
    "https://www.blinds.com/terms-and-conditions"
@@ -2287,10 +2294,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "2e945eb992407ddbfc68ed8423bad004161df2744967092e3feebb13fd098122",
+  "robots_sha": "96af0212d342e1a95c3f57b909c695f54c2cb341cf85c99eba46ddcc8b002afb",
   "stance": "none",
   "terms_sha": [
-   "a48dbe3e1795a5243dd6f858f1aa060c4e9bee3c865c1b584117d744cc66e960"
+   "10d46f61befc3b20a46800936978ef750726a708aba4e8e04a1cdb020656fd7f"
   ],
   "terms_urls": [
    "https://bloomchic.com/pages/terms-conditions"
@@ -2348,7 +2355,7 @@
   "robots_sha": "5ca2bdc5a25356ced9f60d0919a62cddfa0470c20de1d13affde8402f37e8c01",
   "stance": "none",
   "terms_sha": [
-   "6772d9887617b506221e53d4c4120a0179aad42be31bdc2a3ea95fa5389af706"
+   "44e297bac3bb806de59247a56b57a831d5787dd87885944ffdfd85c0ec8bc936"
   ],
   "terms_urls": [
    "https://www.bluenile.com/policies/terms-and-conditions"
@@ -2375,10 +2382,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "4f7f6be3d30d207846bad2cfaa9686c42f1e5e3af91ee1af3cf32045bfc75822",
+  "robots_sha": "3845533f0bf50ec9c36ca6f81569b8d92c08811e7d72201c4f3067da318f6fbc",
   "stance": "none",
   "terms_sha": [
-   "c0e71ab4c580aa20dad1f2d5dcb132b50321223f3b182ac623ee13c8b0ee2be3"
+   "d0a7d54aeaf25795c195ed04a04d3a47402b6a075beb50dab4dd794057291562"
   ],
   "terms_urls": [
    "https://us.boden.com/pages/accessibility-legal"
@@ -2443,11 +2450,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "0f009900014e4f5ed1b2efd36cc374b27dd0cc882e856b05f76d707a4268fbda",
+  "robots_sha": null,
   "stance": "ban",
-  "terms_sha": [
-   "a85cb7d8835e5a5fa62b9f72b5be0092e90de2217c78012cc5da03755cd9bcdd"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://bookoutlet.com/policies/terms-of-service"
   ]
@@ -2530,7 +2535,7 @@
   "robots_sha": "19051591bf0273155b0de0673b21d123b0b59f2e69625623f57e20535278718c",
   "stance": "none",
   "terms_sha": [
-   "34bfde783f6a13f88d985f3d5b8b22901e5cc31da07d84af2a42c751d61d7841"
+   "18094d0c01d14ba34fc41a3ba8361a6635afe8a0ca7c87199068de55c7a0d789"
   ],
   "terms_urls": [
    "https://www.bootbarn.com/cs-conditions-of-use.html"
@@ -2587,11 +2592,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "ac9eb287e4d3326c85bf15442170b8336a4f324ed1ae471bff4df1212a9d095d",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "2682d4436015570e4031f4817e04687cf581bb2b8af84bfdfdea66c4abcd0f45"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.bostonproper.com/pages/terms-of-use"
   ]
@@ -2617,12 +2620,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "ac6a90a1530ad911b9723040077f3deea15f34197c2a62fd09f6cbdc5ae8659e",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "64f08b0828cf83bb3064d8beba1682ca62b8c8ecfbf6cf1c5ddb8810e353b174",
-   "71d0fa90234b717d900ac1f0b72296477d50f15d44563b7a71b7f18af4efd1b5"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.bostonscally.com/pages/terms-of-sale",
    "https://www.bostonscally.com/pages/terms-of-use"
@@ -2649,10 +2649,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "0b611422e47e916387158211468f323e89a806d1499c7b071e0a457abfdd198d",
+  "robots_sha": "02cbf8b34902c8ae24bcba806ddb347bd01252a0ab47883e1be874d81489b251",
   "stance": "none",
   "terms_sha": [
-   "99f478baa67a5d85084d5f31a1f510e31b6601b9541dff68755d86de297ba839"
+   "5a2369bdc4378e498bd288c219f85058337534a731940b0e9b9038b1c6caf60d"
   ],
   "terms_urls": [
    "https://www.bowling.com/service/termsofservice"
@@ -2682,7 +2682,7 @@
   "robots_sha": "7f5486bc3b9bc2045b10ba9f0a8faca6b25153451ec9052e0818e5507b94e914",
   "stance": "none",
   "terms_sha": [
-   "da534a9a191996a1387894200b4bf2dbf886adaf543860ee4d35a025e3a15f6f"
+   "f8c239d9235a74fc402b3da476caa0519399585c749299937c941ba40cd0629a"
   ],
   "terms_urls": [
    "https://www.boxlunch.com/customer-service/boxlunch-policies/terms-of-use/"
@@ -2712,7 +2712,7 @@
   "robots_sha": "d98bb3d470d3188c0ae98e8496cfcd6c2b3e5e74067eec1a42b5f9152064f962",
   "stance": "none",
   "terms_sha": [
-   "1665720a182d7d1301de79b5715d46bbb76f926f6290a6c55bf71e83db8eec1d"
+   "4ab393ff14c893f9d77639851729b2636a0d086d6f08bd8ea08cd9bfc668bd47"
   ],
   "terms_urls": [
    "https://www.bradsdeals.com/terms-of-use"
@@ -2769,10 +2769,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "b9c88def45a9b0c004f27079c8dd4c09a6ce3239beeeda1cf53eee41de99b24b",
+  "robots_sha": "054dfb279899b1484a9223cf52067a81c964e40f578f24cd2f4eda4721851496",
   "stance": "none",
   "terms_sha": [
-   "d7553cf2d1134c33b1c76d8a6ccd142a2a368159f9c74bbb271a9456b49e1d17"
+   "cfde9e6ad37a3ab259aa704073f4a317f05f080724dff039350ad73fd7bf3449"
   ],
   "terms_urls": [
    "https://www.brecks.com/policies/terms-of-service"
@@ -2799,10 +2799,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "efffbe4865918fc4dc0fdbc59b83fb37e2bd157c2118a60ea005d70108a8bcc6",
+  "robots_sha": "f1ecb960373c018c8fd0d24894842209b89b5aca9343afa3beb22de8d66c4081",
   "stance": "none",
   "terms_sha": [
-   "3d7f0e0d3b4fdf9010d374288d1507e60b4bee3da20fe057f26a11e5b77b9810"
+   "5181dd495d87701b3671a4704a5b6c0c80304b1b37de389f003058666b2a1d1e"
   ],
   "terms_urls": [
    "https://www.brighton.com/pages/terms-conditions"
@@ -2829,11 +2829,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "58d424549524e7d85afe25664c7349b8454c7c31bda5a7d602913e4f3e076d56",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "52811b36460315a8bb04b4da0a1fef01595d8343ae0e623cc3a2e4e326d28f6c"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.brooklinen.com/pages/terms-of-service"
   ]
@@ -2862,7 +2860,7 @@
   "robots_sha": "e0ba804520735ea62aecbcfb4a358b1d5f184857c3048a170df03638671c60fb",
   "stance": "none",
   "terms_sha": [
-   "b4df7c1b0d185e6c4ac3949d6382e00a35aca60f1201de64d3fa4026f7b334b7"
+   "ea76c35b1eddf82e3a055cc8346a8d06fdea2d8c0e4dadd303b29d481c5c3c13"
   ],
   "terms_urls": [
    "https://www.brooksbrothers.com/terms-conditions.html"
@@ -2889,11 +2887,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "09ea061093b8553253d26f4c19ac63528af6facede9e96341f308d4685ba9cb8",
+  "robots_sha": "4fdbcbc7adf91398b4a4c08e2e4946c9330d97f0a33c0bc1dcfaa2ae08198e3a",
   "stance": "none",
-  "terms_sha": [
-   "c7a613131f0ad55e91d8e36f21315922d604c163fc9b8715e40886eedb15d9d7"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://bruntworkwear.com/pages/terms"
   ]
@@ -2922,7 +2918,7 @@
   "robots_sha": "fcf539bbf7bc282ce1aa526cf44f94276008880f18f127a047b5f230bb55b9bf",
   "stance": "none",
   "terms_sha": [
-   "e25bd3c7c355a9c5d82c1226973b0aba7b5e711d4a8c9437f7bd43a8204dd1d8"
+   "a01cada9f88f8df1ecb36c788bbb08ba31d099fe6e5194b34155acd35c77c1dc"
   ],
   "terms_urls": [
    "https://www.budsgunshop.com/info-center"
@@ -2958,10 +2954,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "6795f8f9c73a70652f6335588fda87fa091611354f911dc86c6a27e64a472257",
+  "robots_sha": "749487a2fc4bfcf2efd4b275fd0df07ea3f8095d6e27092df28894223783c76e",
   "stance": "none",
   "terms_sha": [
-   "c61154282fc82dbd81e0294cb8e8e099f675107a3897e9db04d56362e017f45a"
+   "75335ce4f89e698fe064d546dfc5d73048de64b2f17d0603d07d9f41c3ad78d5"
   ],
   "terms_urls": [
    "https://burga.us/pages/terms-conditions"
@@ -3018,11 +3014,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "062af14ed5fe8220723df4fe54b677676ac9553a66ee963b70a2c9e63dfd614d",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "0b50ed85d11c903ad0bf6319eda7323a6671d3483789cd44d2eb7ad031e6ae58"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://burtsbeesbaby.com/pages/terms-of-use"
   ]
@@ -3048,11 +3042,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "9ed32e08501f16844a640fba9631c34e2513fc8906784b48493863ebe18bd68c",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "ebbbc7fdd28f3b7de2aae6abd982bbde18491f0ad362761da418693110a2238b"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.butcherbox.com/pages/terms-of-use"
   ]
@@ -3107,7 +3099,7 @@
   "robots_sha": "c2a1126564eb4771f6f3ae5925673531bbbe289dd52915a0a29a6d04b16bbd10",
   "stance": "none",
   "terms_sha": [
-   "8b6aab4e43e5e71d3e8beca510493242cc4ff6999a69be246a5ebf937f3035e4"
+   "be180146626bb399616ac891ae3d9db785d9f7229266572432db8fadd9f089cc"
   ],
   "terms_urls": [
    "https://cafeastrology.com/termsofuse.html"
@@ -3137,7 +3129,7 @@
   "robots_sha": "0475ff527ff3b21b7cf30e066f90040a02b11fb43586005d4d5ee41835541a0d",
   "stance": "none",
   "terms_sha": [
-   "4786f431cb083d7ca61633451c7ecf087a01eadf372b1f26f7d2791370cdc922"
+   "4341a44a0cf298e311e775fb79372c15577da7be3434065e6a08f1e83e2e53c3"
   ],
   "terms_urls": [
    "https://www.callie.com/terms-of-us?_frontback_force=a"
@@ -3197,24 +3189,43 @@
   "robots_sha": "a960d64fd34894b2f1b8f1aa59ce231db8a62b45b2e5ee8a3bc7c5ca520ffb6d",
   "stance": "none",
   "terms_sha": [
-   "1728bfa790a7e0adc90ea344ec746ba65f5720542005e66ef870373261ff027c"
+   "03cb2db568900a163fa4e26643f38c84bc6f1c4a669ea88fa8fb41f504a0e40b"
   ],
   "terms_urls": [
    "https://www.cartcomps.com/terms"
   ]
  },
  "carters.com": {
-  "evidence": {},
-  "features": null,
+  "evidence": {
+   "agent_legacy": [
+    "You and we agree that, except as set forth below, we will resolve any controversies, claims, counterclaims, or other disputes between you and Carter\u2019s or you and a third-party agent of Carter\u2019s (a \u201cClaim) through binding and final arbitration instead of through court proceedings, in accordance with the Consumer Arbitration Rules of the American Arbitration Association (\u201cAAA Rules\u201d)."
+   ]
+  },
+  "features": {
+   "agent_allowlist": false,
+   "agent_ban": false,
+   "agent_human": false,
+   "agent_identify": false,
+   "agent_legacy": true,
+   "agent_liability": false,
+   "agent_rule": false,
+   "agent_signed": false,
+   "agent_thirdparty": false,
+   "ai_training_ban": true,
+   "auto_purchase_ban": false,
+   "automation_ban": true
+  },
   "robots": {
    "ChatGPT-User": true,
    "Claude-User": true,
    "Perplexity-User": true
   },
   "robots_sha": null,
-  "stance": null,
+  "stance": "none",
   "terms_sha": [],
-  "terms_urls": []
+  "terms_urls": [
+   "https://www.carters.com/terms-and-conditions"
+  ]
  },
  "casetify.com": {
   "evidence": {},
@@ -3240,7 +3251,7 @@
   "robots_sha": "b0db0d86e95550ec6b902ec016b078dcc0b6beddd86595d1d0ef627475871941",
   "stance": "none",
   "terms_sha": [
-   "08227f58dd747f596130255f73526ac403a1009cc417d95ab1ddf7984743c68c"
+   "67abca807287f5ae3665dce6f292c10f817851505b3b015b8405492052294662"
   ],
   "terms_urls": [
    "https://www.casetify.com/faq/terms"
@@ -3267,10 +3278,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "c2466e52772f6384bb92c53a97966c85c897db42be091e241f02737dd3c763a5",
+  "robots_sha": "6e6587ea669a129a38e2634861b44064254162291a0958e4d67c19852800d6e0",
   "stance": "none",
   "terms_sha": [
-   "8a2d8d59e97d420075ba79e3811a8d736fcfd4d3213f5a9ddd41f11031291cb3"
+   "f8c6918e3dff37169a4acee677870608ed901be922d5b27d19b6aee5c223f9a4"
   ],
   "terms_urls": [
    "https://casper.com/pages/terms"
@@ -3300,7 +3311,7 @@
   "robots_sha": "5b7eeddf9652ee617235b5aedc55fa6bceb8a18b605675f4eb93433c71ef90e4",
   "stance": "none",
   "terms_sha": [
-   "d908c467a6bc0a5b102a1c1524d41583967b1ea22f3ecb316b9b31c78a6b4fe3"
+   "a4c1b66ffc1cb9192f22c108a312ee3c65b518bf5a533dc3cb464899c3aecf55"
   ],
   "terms_urls": [
    "https://www.catherines.com/c/terms-of-use-ca.html"
@@ -3441,10 +3452,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "e1b374a5de9c9841661bd0dadf027a6cfcffea6c20e3bf377e46d468f64e9494",
+  "robots_sha": "6b39cc5d8f26da211fd5a738cb6893f86043a488e25589ef0a67e3fc88e35b04",
   "stance": "none",
   "terms_sha": [
-   "30758b4f69469d82aa982011f0bdb1b83572f2ebe89d851f9650027f90799428"
+   "e85090a7f587d562a8771099a6ead3176a576d0900be9c1623acaf6dcd6280ec"
   ],
   "terms_urls": [
    "https://charmette.shop/policies/terms-of-service"
@@ -3559,10 +3570,10 @@
    "Claude-User": false,
    "Perplexity-User": false
   },
-  "robots_sha": "aa4c37080aaf2fb07a2c617c38159b947d09919fc217100fc3c4495235b79c87",
+  "robots_sha": "1f97a67e632eb4835f8108ca7524b238f3031c7461a572e9be7c2dff8e9e260e",
   "stance": "none",
   "terms_sha": [
-   "c8edba80153dc1622995980a87f60289c640628dcbc288590c8528816a15b803"
+   "167c5ec5edd1e8dcc62433c5a46c90afacbf4c1c3f7dd837f6916b95a018eb1a"
   ],
   "terms_urls": [
    "https://www.chicagotribune.com/2007/01/16/terms-and-conditions/"
@@ -3605,7 +3616,7 @@
   "robots_sha": "fd90e2faf8bc0d426a481d525a031bf7271cbceebf972712f3a90d4c0b8551ca",
   "stance": "none",
   "terms_sha": [
-   "1d5f9a3d66436ac97498bcd51a980579ab144d47609ef53e0ae70b7fe486af9f"
+   "1313a3e25de6923164473aeca819a8e4fcdedeaaac751e35fcc493280671c8e9"
   ],
   "terms_urls": [
    "https://www.christianbook.com/page/info/terms-and-conditions"
@@ -3632,10 +3643,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "4b92018d171e24ae4b0fff00c5837c544ce95078799c09a5b0fe392f5cf768fe",
+  "robots_sha": "1a10595001d37c8f412c960ef2ad18bd2c7ea126788f209d0faeb80a1ef4898a",
   "stance": "none",
   "terms_sha": [
-   "2762be3b66dab25ad3147e4ab74b092dcfc7853568609d93c7ac11567ebe4359"
+   "5c7d5afb275af5a90b5dc9d83f027032c86c762dfe8e2400e2aa45f1d3ffbad2"
   ],
   "terms_urls": [
    "https://shop.civilclothing.com/pages/terms-conditions"
@@ -3669,7 +3680,7 @@
   "robots_sha": "519e1dd607987ad76d849fdd62c94d6ea429787310f67140aedd926f15da45be",
   "stance": "none",
   "terms_sha": [
-   "d88ff2f6a2ca9bdf1d7b6c335c5017722973b2514b25866979fa0d72843b2c65"
+   "f7a403ce11b5336316d592e1a774aaf50e1d98cb08bb5da7e07c3e0aeb71212c"
   ],
   "terms_urls": [
    "https://www.clarks.com/en-us/terms-and-conditions"
@@ -3767,10 +3778,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "1f4a860a834566f3711795d6c4be0513e1ba551328c6d6ff887dcb44ebb18b55",
+  "robots_sha": "14f09f27e5c8f9549ce7a8d9752fb78670e47269d97347f097721830a1912aea",
   "stance": "none",
   "terms_sha": [
-   "917384ffc906f78259c2f8a7b39ba34949e9b1e9829f800db618a93c6f6fea2a"
+   "3673228cba0fac0eca34b6f56b2df2ba9cd0040b2f4a5f045998ff18b02736c7"
   ],
   "terms_urls": [
    "https://www.colehaan.com/pages/terms-of-use"
@@ -3841,9 +3852,11 @@
   },
   "robots_sha": "36e486156a1e55974156554789bb25a47f8bb93431eeabb5769e73c4c2b422e1",
   "stance": "ban",
-  "terms_sha": [],
+  "terms_sha": [
+   "b8673e821cad41a6d6d96b0acc2ea47cadddb81ad57ef839c2ee36958f0d66cc"
+  ],
   "terms_urls": [
-   "https://www.comc.com/UserAgreement.aspx"
+   "https://www.comc.com/UserAgreement"
   ]
  },
  "comfrt.com": {
@@ -3870,7 +3883,7 @@
   "robots_sha": "5d6aef12c0a0df3a387e5d20ade7c12a3faba2156aa250988b5f6a5b4a98520c",
   "stance": "none",
   "terms_sha": [
-   "e03562929c9c2957167f6cf94aab60a7feea7db7cd9c1c4ec38ffeb2c5b56520"
+   "7acd6fdfcd1e4ac41a199662ecb0be879aa446c8455894954eca4f16e0301408"
   ],
   "terms_urls": [
    "https://comfrt.com/content/terms-of-service"
@@ -3930,7 +3943,7 @@
   "robots_sha": "5023486ae1b0016fe22fc7340e9dbfbcd16cea4e39eb740b130ec86e54c4555c",
   "stance": "none",
   "terms_sha": [
-   "7e65429038f5d504c0da48ba327ff58f86333b27bf090ccf2900e6bf56947a8c"
+   "2a6aec656ee94869cd798972ff89e67fc2362d586316c994ec251e770a89b874"
   ],
   "terms_urls": [
    "https://www.containerstore.com/help/terms.html"
@@ -3992,7 +4005,7 @@
   "robots_sha": "ed8ed1579bf2033e61209616014293912eb9770ec86c4a49d54c79c8b6efcb27",
   "stance": "none",
   "terms_sha": [
-   "86315fe28537d18267154e73a19da07ce9ea603a3e1d8035a849ea60299b1377"
+   "9ffc778225c575f6937a08ae3c50501a064726d65a06a7fd5fb6b5e042db1aa0"
   ],
   "terms_urls": [
    "https://www.costco.com/f/-/terms-and-conditions-of-use"
@@ -4060,7 +4073,7 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "b1468fbf4b10b90ea65ff963648abd32b6c523bf1420e69ff2d320d032760afc",
+  "robots_sha": "79f595968df8cf479e54a00a2c5d81852f0cf00c8cd5ed85e5dec1753486061b",
   "stance": "none",
   "terms_sha": [
    "37c88d2aa87b34796b10358979454d615f36aa6f384cb3a05ab8ff21fcd73c6f",
@@ -4095,7 +4108,7 @@
   "robots_sha": "53d94a3855ae4d1965bb615e4b0f7e6169f44225545ea5b732bcb1ab34e07b95",
   "stance": "none",
   "terms_sha": [
-   "3adbf0565cd6e0e05107503604434919aad58be9a0bac5572302cb551558dcde"
+   "8bc3cc7c1a17bd1cbb30f4a991010c6fe3f2f6231d735b9ab5a7a89191598a9d"
   ],
   "terms_urls": [
    "https://cricut.com/en-us/legal"
@@ -4125,7 +4138,7 @@
   "robots_sha": "5f01158aae37d95c7c84cc1c6f088e10da39a6db5cffb84889303de85474b6ea",
   "stance": "none",
   "terms_sha": [
-   "b334cf599dbb88d6cf95d16daf971eccac7abbbccd6a6c3042675368a2b3146c"
+   "4260c33f0fc78324babc178c1ebed876fc668f6e9c0cf33e53376368e9027684"
   ],
   "terms_urls": [
    "https://www.crocs.com/customer-service/terms-of-use"
@@ -4249,10 +4262,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "044e824bb26dd6baabde8374aee1b6216925d0449ad58ff062b6c11be8ae923e",
+  "robots_sha": "4749a6f3f36f2adff45025207e647345cb68fb7315468ade7ce3370a7561c32f",
   "stance": "none",
   "terms_sha": [
-   "f1ae73191b5498d574509c6eb6c0b1f716d13237d57825ebd170998b8440a26f"
+   "cc1782d458793714e37bb7cd9a9e9d0e3e16d70cd70914e926088ab39d51b8a7"
   ],
   "terms_urls": [
    "https://www.curvlife.com/pages/site-terms"
@@ -4310,7 +4323,7 @@
   "robots_sha": "b004bca18065da15dd9e06f8afa10885fec903c70306d2f9cc1457507b9b6a82",
   "stance": "none",
   "terms_sha": [
-   "375ea058364e4f50c4bc0209cdf7f1fca50b1494ad7e67492286e801f8dc1199"
+   "d4eb7ef98947ff0e2f39dd45abc5bb8bad78014a347d71debf4bee7bccc12420"
   ],
   "terms_urls": [
    "https://www.cyclegear.com/terms-of-use"
@@ -4337,11 +4350,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "5d3ee96eaa4567edab3209040178aebf9992b5b90324b84564dd92fed13f0bbb",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "b47e717aac2b9b0a6a40303bc277d2dc890cf877d369200fd949611f806706bf"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://dansko.com/policies/terms-of-service"
   ]
@@ -4370,7 +4381,7 @@
   "robots_sha": "9e098d07436cc4dea3b3c796cb84c5e1160c8930e9c46aad6c765e3adde766bd",
   "stance": "none",
   "terms_sha": [
-   "707c7284c5cfbc3e8bc4f58e55b72e9fb9fed99749e0db5b253916bc3411416d"
+   "a543fe9cb3211b28b2128fbdeb89ac59ac79a85de2e7055e5e74fb49b1c287ad"
   ],
   "terms_urls": [
    "https://www.davidyurman.com/assistance/terms-and-conditions.html"
@@ -4400,7 +4411,7 @@
   "robots_sha": "535ce745ef39bfb8869f8caddc5803c6487e5459961810f4e3edc0d87cb5d5bb",
   "stance": "none",
   "terms_sha": [
-   "83963e226e651742a677eb19beb890333c46c42b8be0e38c607d66fa2390df37"
+   "a5ee448a2ddc04ef909ed118f2aa3e963ca2d803ec50fbeda6d0b518268b02d1"
   ],
   "terms_urls": [
    "https://deepai.org/terms-of-service/terms-of-service"
@@ -4457,11 +4468,11 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "66cd4b30830097a49824ea5ca499411193336ccae283787b385bc3b43f620bf4",
+  "robots_sha": "c2d9f83d3a96c1713748a49656ffa2f1c713d75acbc3d5aedc5a8758e502e0b3",
   "stance": "none",
   "terms_sha": [
-   "05d49fcfb66f92b0e8332bbf46374bbf4f0e3fbeaefaad02ce1f32f40745eebc",
-   "39af5526c45860780a00feb2f598bf660d6e112d4918462d1358596dbf030828"
+   "6464c659675e90cb160b2befcd1da3c1deec5c1eca25e9f183ef73363486b024",
+   "97e8e147afb896b36127feb36f09ad83d15922f26d8b2b60cd746beed0201581"
   ],
   "terms_urls": [
    "https://www.dell.com/en-us/legal/lp/terms-of-sale",
@@ -4492,7 +4503,7 @@
   "robots_sha": "9b98f968c1b08c7fd5a6978cc86166bb9ecc046ab18b95231b196adf7190e707",
   "stance": "none",
   "terms_sha": [
-   "8445b8cce9ffb6fdd102d50a579402ffa4fa7bdde863fe5c5775969b104cbf87"
+   "40b3c97c6546232e998a249a02792cc3367e4b4e569f61362df56fc0f949ea1c"
   ],
   "terms_urls": [
    "https://www.deltafaucet.com/terms-of-use"
@@ -4522,7 +4533,7 @@
   "robots_sha": "1e95dfde0e639b470658ba800f7569723fd43698e83f8bb87dcde919256ebb40",
   "stance": "none",
   "terms_sha": [
-   "3c7aba8588c5791c99ef32a9540105c703f72554c4cf64d3443d9c0947b1edcd"
+   "8eec10e807e882c18232e372a1b1291a96f4ff5b313f7268d153bf344b5224be"
   ],
   "terms_urls": [
    "https://www.deseretbook.com/terms-of-use.html"
@@ -4562,10 +4573,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "e3bbbe47e052298f33da042d14bc83af21a1ff35a4cc02acc3b51946d1f2e55d",
+  "robots_sha": "2c810028254a1cde98cf6739ea993d94b12d3871cfc73510c18415e37b517fc4",
   "stance": "none",
   "terms_sha": [
-   "b7dec7533b48834c72eae6d9f94053192a2cdf13844aee578305460870615fcb"
+   "a09b24bf5b77773c09d6b5a4c17e2ca4c7071ca3475e113ff3af5af67d1f5a43"
   ],
   "terms_urls": [
    "https://www.diamondartclub.com/pages/terms-of-service"
@@ -4592,11 +4603,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "da7fdb422e56b4fd9b586364f54f99ea414df02db12512bbcaf6ce1723c1cb10",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "8e71bb6e70e99a0f5a0415c71a53f9728387e3205bbf3944999610fc803e56cc"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.dickies.com/en-us/pages/terms-and-conditions"
   ]
@@ -4676,10 +4685,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "cd8a317b5472d127142fee266d6f32baa55b9189b424456cfb9566f651f8e027",
+  "robots_sha": "606cea94bbce71372384c26570e274f2c0ab8d1632efc15418e9ba9fbe440ee8",
   "stance": "none",
   "terms_sha": [
-   "db99207c9b8be2bc07ac842b26a342178328e1c3fdd1114ad027071331310f13"
+   "4e66d1b5d9b70b98e85bc1d806acd8ee8ef0e09e3eaf949217becbcafa28b6c1"
   ],
   "terms_urls": [
    "https://www.disturbia.us/policies/terms-of-service"
@@ -4706,11 +4715,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "41f44c70e65673283b23f3f8c9f46d84a04c2b5f76257ec85451f4670f96d7f2",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "df7369734b9ec6c5c50d6553e50bf663f3bbe6a6996374a86fea63192a036bdd"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.dixxon.com/pages/terms-of-service"
   ]
@@ -4736,11 +4743,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "2d209907998d10a628821f44638d4308e66218d68d371033db5b60162e39e952",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "3f0b8ca37596a8209e141c6fd7fdcb7eec5eb65f72edc7ee9bc10be791ec590f"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.diy-artclub.com/pages/terms-and-conditions"
   ]
@@ -4779,10 +4784,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "3c4f9ce11d10c30ce66472d799b4d0ffa90b418b362954ccad9c4923e947e955",
+  "robots_sha": "a25ce195d1d9043292c95cdaa0244190ef015241cb2c61b79dd5f377746dcc91",
   "stance": "none",
   "terms_sha": [
-   "c331297015c984f4f260ade7cad6b15b3913bb25d75bbb1ba53502b00df0d853"
+   "4a4c9a35d5bb0475c3553921c6a85133fd934a688d78f479447a9a5330bc83a8"
   ],
   "terms_urls": [
    "https://www.dndgel.com/policies/terms-of-service"
@@ -4809,12 +4814,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "3cee3eb9301c7b538636c0923287e2935c5e4755116a18ba1631e09f831a5d0c",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "576212d81e7919410d640640ec0223fe1a5ca4c6bd3bf06217c361a080477fa1",
-   "8c54e1412d8c7e25510746b792efaa66cfaac50f979c4f835dfbe62c9c8496a8"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.dolcevita.com/pages/terms-of-sale",
    "https://www.dolcevita.com/pages/term-of-use"
@@ -4848,7 +4850,7 @@
   "robots_sha": "3a0889fedd0f4cb2b6e9a318cd538c463645af46b0425f5a2d353b7941cfa573",
   "stance": "none",
   "terms_sha": [
-   "54b07a96dc6be044a9540f8abe62c46c8fad5bcb086e1e6835241daf1589a3a3"
+   "9ffec7d92e0f084f798d8d68eac9c8e1fa6025d40d45033e15459d49e95f5232"
   ],
   "terms_urls": [
    "https://www.dollargeneral.com/terms-and-conditions"
@@ -4875,10 +4877,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "416988f00002fbcdb648c9c81e225094e6221a60e294c0c91967f18f4e38498b",
+  "robots_sha": null,
   "stance": "none",
   "terms_sha": [
-   "a3c3f34b2e833729a260935ab89c38077d1c60b37b8bb5af8c60275cd9eb993e"
+   "65ddd186cd5888cf6dd4e78340d0bec53a27e599a0262d2bd6d74430083f4f9c"
   ],
   "terms_urls": [
    "https://ask.dollarshaveclub.com/en-US/terms-of-service-195938"
@@ -4909,10 +4911,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "32f46b69b880710c8e10c449f0a8fc4d675687b17322981723bab9f7d2f88962",
+  "robots_sha": "202328b3cc45f16e4a6b3f0c2236faafe913676866a2858fd6e5990acb743125",
   "stance": "none",
   "terms_sha": [
-   "c2e98111a6ea846a026016383439eb578a2473d637d6f72f9420f40e90978ba5"
+   "5937fdaacbbf0c41f9453b3de02df5852e9546d4c74c61b63563f75983a941ff"
   ],
   "terms_urls": [
    "https://www.dollskill.com/pages/termsofuse"
@@ -4939,10 +4941,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "4ee7c4246af50feb78cfdc24e0f6efe0077d4fdf988d2f680661873132cccb13",
+  "robots_sha": "16be2f00dd1f8fe62e111b11498d68fe69ae3b6a073fcfd4ffadee2d6d7bd085",
   "stance": "none",
   "terms_sha": [
-   "cdf521c6333908ac950778aec27eb69d0c0ad7da057ff8e085c2729d6399a747"
+   "8d6da89ac9440d92ace8e48dc22dd3c3a8ea88b73a0f50a83fedad3893e29ea8"
   ],
   "terms_urls": [
    "https://www.dooney.com/pages/terms-of-service"
@@ -4972,7 +4974,7 @@
   "robots_sha": "4b462cd6a9a871daca4cbe577982f56df2e40bb15fbca38a28b0aba6a77a245e",
   "stance": "none",
   "terms_sha": [
-   "892e639b268db0c77c9ac36fa650ce6fb2b66fe640db4c0f39713715c145f213"
+   "c712ba565b0e8996212f426ae9c029983b75a449d6ec127b0cc7e18d8eae07bc"
   ],
   "terms_urls": [
    "https://www.doterra.com/terms-and-conditions-of-website-use"
@@ -5027,11 +5029,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "59ed359df36cf96e1cdeca18396dbaa2165b9c9fedb8f2a0ebc84930d4a2296e",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "aee88c7d451ba9c1792c692c135ee50e73516320fd48ec68a9aa8e76c0c03cf9"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.dtlr.com/pages/terms-and-conditions/"
   ]
@@ -5060,7 +5060,7 @@
   "robots_sha": "a8046230641da9df75c6d7a2b913c7d3882f5f915e05b348b97604b59826f054",
   "stance": "none",
   "terms_sha": [
-   "82607c73aac0083599cf75183988d109fe9903f6a7c077797e7cc3fe8c051f95"
+   "97fad56b5a72a631461911cb93699c9b5a3ab7f3ada61b338b13aae3e68caf1b"
   ],
   "terms_urls": [
    "https://www.dunhamssports.com/terms.html"
@@ -5106,7 +5106,7 @@
    "8495a59e109e3601e6d521b4f779d62aced30bc00fc6fe45606196494277c521"
   ],
   "terms_urls": [
-   "https://www.ebay.com/splashui/captcha?ap=1&appName=orch&ru=https%3A%2F%2Fwww.ebay.com%2Fhelp%2Fpolicies%2Fmember-behaviour-policies%2Fuser-agreement%3Fid%3D4259&iid=494622d6-d902-4761-af41-e095cd5fd481&iim=bMTMuODu&iia=NDYuMTEwKb&iiz=CzILjE1MA**bGQ"
+   "https://www.ebay.com/splashui/captcha?ap=1&appName=orch&ru=https%3A%2F%2Fwww.ebay.com%2Fhelp%2Fpolicies%2Fmember-behaviour-policies%2Fuser-agreement%3Fid%3D4259&iid=366419dc-1d76-44c7-91f6-14d7f58bc4a7&iim=gMTcyLjQ&iia=HsIxNS4xOc&iiz=vXDNDYuMjI0PHQ"
   ]
  },
  "ebonyline.com": {
@@ -5130,10 +5130,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "3e01b7891de31786ab995c2c2e95d4d0be80f86b22fcf3d87cf75bbe9e6bf11e",
+  "robots_sha": "d66d346c44d30fa012cc982040d5ba2fbb2ea80b5389cba637f1b7e579b1c5ff",
   "stance": "none",
   "terms_sha": [
-   "c6697b760be49979b7753b98cc19177849b91d8d114a7b6e780a392cc9b0531a"
+   "84b1ebd2edaad96d0b0ef13887b4e43d463c019e009452196982eaf20b95bd8c"
   ],
   "terms_urls": [
    "https://ebonyline.com/policies/terms-of-service"
@@ -5160,11 +5160,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "46d3af21e215cb4374624bee71343b34dae0822ed6efd7bbcd684c09b0baf803",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "e0c8ebec9c407698be07b6be2f573b2f8f7d802e9ed0e4646f26a15ce2781084"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://us.ecoflow.com/pages/terms-of-use"
   ]
@@ -5190,11 +5188,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "d621c33f58818ef9156cf7a45055d4834556590185d46df0d999816947e961c0",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "5633d83d6812da9d301c7287dc7c44feb34bb1c2298e3ad5311d7520dd5a19df"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.eddiebauer.com/policies/terms-of-service"
   ]
@@ -5220,10 +5216,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "a1599745a51008d8481b994f2a59ac2a8fe0ca97990b09b09167ce13f1d96cd4",
+  "robots_sha": "c1fa0a71744425504204b465247f25ee7ddda30685968335aeaaac0a18016044",
   "stance": "none",
   "terms_sha": [
-   "74bbf4c089d64d83c686831aa978b97b2a1dadd2789d4d369a85034e572e5c23"
+   "7b7b51841495dbeaa67f8860cc95d31ad0191b8ab5f48b1b821f78b758bc6a84"
   ],
   "terms_urls": [
    "https://www.edenbrothers.com/pages/terms-and-conditions"
@@ -5250,10 +5246,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "95fa02dfb1a482233b5bc9c35ba82967bfcd8388f07e7e3988d25a571e940e2f",
+  "robots_sha": "c42ae159db9c48e73b284630f40ac175a536b1694204942892d199cf0746386f",
   "stance": "none",
   "terms_sha": [
-   "9fc41006cb665474e9009a91bafa25cd0fc40bcf6be98f318edfdb2c66181d2e"
+   "66120cebbf98da70204e9bc1e93a9d70fce665cece31eb12bff492dca911145b"
   ],
   "terms_urls": [
    "https://www.ediblearrangements.com/pages/terms-of-use"
@@ -5280,11 +5276,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "2b7ccd692b0ad1730e5bd6b6d4a3e8b6d74b138f805db731ef5d8bff32885908",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "bdeb689881ce09beb47fcff8398a5f1ad72e8a2cc76c89e9452314b9204d97c4"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://edikted.com/policies/terms-of-service"
   ]
@@ -5343,7 +5337,7 @@
   "robots_sha": "5b7eeddf9652ee617235b5aedc55fa6bceb8a18b605675f4eb93433c71ef90e4",
   "stance": "none",
   "terms_sha": [
-   "4be84cf815c01bdfd7a72377d1801a7e546df7d7ba27d733f1f977bb3b7995f8"
+   "4ab7f0b5570a2e5810f7f0a1bfee2af198accb9f4842011e6b619a678c478da3"
   ],
   "terms_urls": [
    "https://www.eloquii.com/c/terms-of-use-ca.html"
@@ -5386,7 +5380,7 @@
   "robots_sha": "8791163deeb8f0a5a89493a1d5e96ea9732075ad0da621e9698a1ed0e28e8a7f",
   "stance": "none",
   "terms_sha": [
-   "480b8768ed3af755b40b237c8792dbad33290e3b7a54a7bcefd6e078951c7d56"
+   "9649932f80dec5af70b38a30b790fc7f2679f23c9b908c64eaca5907ef019bc9"
   ],
   "terms_urls": [
    "https://www.eneba.com/terms-and-conditions"
@@ -5416,7 +5410,7 @@
   "robots_sha": "87255153233c92b13d0c0df16f4ef1ce265cb565470ab147a00f0edc9f97b23d",
   "stance": "none",
   "terms_sha": [
-   "12b4c24649a058e9a6fa5d342359f1fa061778abd4f02daa2f5c9f1e074ae60e"
+   "ec324b9325d204b814cd94a878565f2f3a4283d53c60e462628b9802709471ca"
   ],
   "terms_urls": [
    "https://www.horseracingnation.com/content/terms"
@@ -5487,7 +5481,7 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "c3eb5473f7ff2422047aee1a7f0f16dd2f00f6bc45126e02a1a1d4fdd7125ae2",
+  "robots_sha": "d7a29c27f04891458addb40d7a5b81caadbae271eb8e44a69783da17e4f3c018",
   "stance": "conditional",
   "terms_sha": [],
   "terms_urls": [
@@ -5515,10 +5509,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "15f21029b62ddb2a133db8d986f5c1ae638f5e0cba915796eeb6e87a4eb5540c",
+  "robots_sha": "92d9f880d420445fee9473f0b49f1af1feac44224e6feedfdee66153c851d400",
   "stance": "none",
   "terms_sha": [
-   "1cb07960000c12373700cc904f5c4acb5a12747d5132048379520161ad93c562"
+   "1be9f1fbb619be3f96f97d4e116e941c2f3ad14046033e147edfbcd71c935ba6"
   ],
   "terms_urls": [
    "https://www.eufy.com/policies/terms-of-service"
@@ -5545,10 +5539,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "a8b6e132fd3d2b6506b17bd5e0ac33c78914155611454eeaae56f931c653ffe9",
+  "robots_sha": "ff8eed4a46b5542084896d14863e2df273087215fe4678b3e8d79583f0422846",
   "stance": "none",
   "terms_sha": [
-   "85f8a0a37d0bb616c8738f4fa085a6bd72227f7202b1599a4129d513496eb484"
+   "1f4ff39ad25aadedf676ed34914bf71e59d8f059dbb328f20f97de6aa5bd40f0"
   ],
   "terms_urls": [
    "https://evereve.com/policies/terms-of-service"
@@ -5575,7 +5569,7 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "f0576919e4d165210eefab348062da38630bde5fcebb6963de2b892b4f3be334",
+  "robots_sha": "2f89eb846deb20ce34fd20d82868839bee80ad246da6ec9a5fd7e100dfc31994",
   "stance": "none",
   "terms_sha": [
    "a32032aeaa4c85d38afe78dcd1b776c226e03e864e3ca1199867c5ec9d27c53e"
@@ -5605,10 +5599,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "af54460b86982f24d2ac221888d65ef0fd5c12e325753b4c34c95263f3cd5f11",
+  "robots_sha": "f5a7fe51ef1ebad35d6e76fb611915607420e328efcdfeda521dfab159d4c25d",
   "stance": "none",
   "terms_sha": [
-   "434a809e7042db8180a5bf979f6121419131800734eb86ec8107f56da08cf644"
+   "16f77ca18297554d60eccb483ccaaaf1a24e38f995e6a39f6704e46cd2d6b985"
   ],
   "terms_urls": [
    "https://www.everlane.com/pages/terms"
@@ -5635,10 +5629,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "2e89ffa9a7a0e4f3c25fb7ac1f02c1d7f582e1fa09f54f70c911f981609c94f7",
+  "robots_sha": "72d27a7a3dc752ca688efdd6adf53d3ffe91bdaee1eadeb0913f1add112f3ec6",
   "stance": "none",
   "terms_sha": [
-   "27dc6a03a4f39832dbc14c2fa416940fd962218890802f046216a7e3b266db94"
+   "ff6666d65f71e20907341002413f53262b91a52cbbb1b4b4d62f1c201d56d35a"
   ],
   "terms_urls": [
    "https://everythingfor420.com/pages/terms-conditions"
@@ -5665,10 +5659,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "c018344f23cb44279095902a712777caea46704d5af715617ac054988b67e630",
+  "robots_sha": "6941dbb35f6558230e98abd063648cdc0c5615eb5f7a4223869ce5722adeab3c",
   "stance": "none",
   "terms_sha": [
-   "85194a4de3cde5044e748aee8a8a585bd586f5eeb5a45a1381c70bdb4b9a1da5"
+   "78cecdf83217aa572875c804abb3691f8941467feaabffabc141b98a4e2ceabd"
   ],
   "terms_urls": [
    "https://www.evo.com/pages/terms-and-conditions-of-service"
@@ -5695,10 +5689,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "3fa836cf28bf6ae7801dfffcab63f82124a04eec7f77f4b2abdf68d8c2b9274d",
+  "robots_sha": "88c584a4b828e81fc2ef259d9cba4a8363805a323df26320b2c08dcbe3b1c221",
   "stance": "none",
   "terms_sha": [
-   "4585aa530758fd186345cbd939b933084beb6d367bb69eacba9d02c961d0be09"
+   "937098e2cb4bf483000633a92bec814da24dc9b4b1bd90a58df749a862d83e79"
   ],
   "terms_urls": [
    "https://evryjewels.com/policies/terms-of-service"
@@ -5745,10 +5739,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "06bf1d64bcd0a6720b234bc1312847ff2c3593d05b3c7b55a96ec9024b999ba9",
+  "robots_sha": "cbf35c838f9e51f819de9d955351c16dddbb637832890707e584d088a4987140",
   "stance": "mention",
   "terms_sha": [
-   "11e18d57a9f6f4342ff0073a5159664a1779ce8a2a3ba374709fccad38b629b0"
+   "dfdc958ab5dabd8cef9484df1e8e611e20de964ee83ad6c16b9b112dc9cfe6de"
   ],
   "terms_urls": [
    "https://www.extremerestraints.com/pages/terms-of-service"
@@ -5775,10 +5769,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "da623c09a004975bfc3d0aab2c7af1b67e645ec2056e9bf31aed2023fd1dc92f",
+  "robots_sha": "f7afab36c9e7cf76e544ee2d64d68f3e2469093ba49be43a5ed9fbac51684357",
   "stance": "none",
   "terms_sha": [
-   "9f57f51eb2625a60bf23c9c0bdda84172edacfda2689194016ffef437ec3e3a7"
+   "75a1fef703a3c949c26c76e30ad71d1eaaea73e84aaaa56642fd4b6fbb7a3e4e"
   ],
   "terms_urls": [
    "https://www.extremeterrain.com/terms-of-use.html"
@@ -5846,10 +5840,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "166f98ff2caaaabee996152959fbbef797a9e966267d130234dda057bc36ff3f",
+  "robots_sha": "97901afdc86100db0b09c1ce20a722414286805b2171da452512c65e89363152",
   "stance": "none",
   "terms_sha": [
-   "064e2341a605b9555d7ad35880173c7ee2a7d454dfce1ad79eac3de901d944e4"
+   "258065e83d0cad9021c6a7803722869257e101307adbd8cee8266684adb103d6"
   ],
   "terms_urls": [
    "https://facelove-cosmetics.com/pages/terms-of-service"
@@ -5879,7 +5873,7 @@
   "robots_sha": "cc41dceda50e44b9e0be80985a069cf4af9a3f05ef83e8b47cd2bc2784261bbc",
   "stance": "none",
   "terms_sha": [
-   "8904108c8a0ee1a4da9106bf40c646f71133800d575e45b78ffcf3428c44f1e1"
+   "769ed0a8a08c8849c5d1ac3445d32927758b5816435c3619f8395d7fdb239aa0"
   ],
   "terms_urls": [
    "https://factory.jcrew.com/help/terms-of-use"
@@ -5922,7 +5916,7 @@
   "robots_sha": "08feb7e2a0c3d2d684e2dd5e6e7faed2fa78e0c065746a78aad5354f6c6202db",
   "stance": "none",
   "terms_sha": [
-   "f03ca7fa144dc9e62b729b214e767a659ad3a33d587d8cd154638341e8104a01"
+   "62957e556acc2e0d783d50449f37fc25709d79bee3e4dda6f784f3e078cd0f8c"
   ],
   "terms_urls": [
    "https://www.fandango.com/policies/terms-and-policies"
@@ -5952,7 +5946,7 @@
   "robots_sha": "e8c066b59430f3786b25003f96d15225509d3301a3c590d9197e9958358571eb",
   "stance": "none",
   "terms_sha": [
-   "86107dca7f2554bb5564f14769e02168f9c047f0a4dcc4453293e83d214a72ec"
+   "8cb592a45a2ac64d5d421e691cc56c34b30fc9cc900f58aef3fa7edf2b09787f"
   ],
   "terms_urls": [
    "https://www.fashionnova.com/pages/terms-of-service"
@@ -6007,28 +6001,36 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "674ed786c14a65537cbfc8599a7b3aae87c7e7d1d0a8669bad1c2d81e6183b71",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "cbdf1849249111e151a57814a2152d978f45423653a9121951dbab5c1b32af72"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.filson.com/pages/terms"
   ]
  },
  "fineartamerica.com": {
-  "evidence": {},
+  "evidence": {
+   "agent_ban": [
+    "Bots or other AI agents are expressly prohibited from using this Website or registering for an account."
+   ],
+   "agent_rule": [
+    "Bots or other AI agents are expressly prohibited from using this Website or registering for an account."
+   ],
+   "agent_thirdparty": [
+    "Bots or other AI agents are expressly prohibited from using this Website or registering for an account."
+   ]
+  },
   "features": {
    "agent_allowlist": false,
-   "agent_ban": false,
+   "agent_ban": true,
    "agent_human": false,
    "agent_identify": false,
    "agent_legacy": false,
    "agent_liability": false,
-   "agent_rule": false,
+   "agent_rule": true,
    "agent_signed": false,
-   "agent_thirdparty": false,
-   "ai_training_ban": false,
+   "agent_thirdparty": true,
+   "ai_training_ban": true,
    "auto_purchase_ban": false,
    "automation_ban": true
   },
@@ -6038,9 +6040,9 @@
    "Perplexity-User": true
   },
   "robots_sha": "86c065041499a28982329e4b47f9fb0310275aef63c301316e462cbb94e59eb2",
-  "stance": "none",
+  "stance": "ban",
   "terms_sha": [
-   "d9bc512552d58912ce3a004fa31a8723cc2b2c5628dbb4b6888fb60790b6901b"
+   "6385bf2f25e7895d9a8b85b4f5b89f344e3febe642cebbdb612fccd82c9b9b6d"
   ],
   "terms_urls": [
    "https://fineartamerica.com/termsofuse.html"
@@ -6067,7 +6069,7 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "2060ed20423a2f2cd6f69fdad9ceb75a1c6f3d26c44f37b3a20da4b5db77f434",
+  "robots_sha": null,
   "stance": "none",
   "terms_sha": [
    "663acd9f4fbae3f9162894be70bee2f461b230f3514e75d30e2236a167f106c8"
@@ -6143,7 +6145,7 @@
   "robots_sha": "9eee0ee956e80cb5b494f1d6620e4dc2e7ace53d9ead052a7113819e23cb3f74",
   "stance": "none",
   "terms_sha": [
-   "8a5bcfbbc6f0b92cc282e088cb0bf3eea6c62ac5a845f9d56ce019a4aed69b82"
+   "ce86b23a58482764965bdfaee80d8a731f9cebee68db1c663a464495e87f2234"
   ],
   "terms_urls": [
    "https://www.fleetfeet.com/terms-of-use"
@@ -6174,7 +6176,7 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "eb9a50989e9423e26c5683ed4f0468c82298b430e6b0062cee0f4f7e8f93ecb6",
+  "robots_sha": "d37939f556dd8489cf45398a27e4ff30458745a94a8d1c4151b7c8c37587623b",
   "stance": "none",
   "terms_sha": [
    "00595575ff148784cc54836fb21d824047296ef1513a2c2c8e58ec2efdc45efe"
@@ -6207,7 +6209,7 @@
   "robots_sha": "c884417c105cd2e035732f9a7fc99a424c0c67f737a810915794027c766fe9fe",
   "stance": "none",
   "terms_sha": [
-   "d4cfb5dfa22bcc8aa7c6d9755a8622665737d3daf613eff744ddcf993f50868b"
+   "99817878a4a4be78e13c9d959c15fd69a8f22eaab20848f0e84f5a03761f3c6e"
   ],
   "terms_urls": [
    "https://www.flooranddecor.com/policies/terms.html"
@@ -6288,11 +6290,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "a8bbd5da775f1bd90b0e9182afbe8733f25e4978af0491225138c3d9bcd35c53",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "c7631f3855fc557acfb16b858681d3e0a8948d0279a98b135934ce67b8ffa0cd"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://fromrebel.com/pages/terms-of-service"
   ]
@@ -6321,7 +6321,7 @@
   "robots_sha": "807f75786715a2cb2aad833e565a683d7a3c4f50bd3304d8bd6f56f70eada1d8",
   "stance": "none",
   "terms_sha": [
-   "c059905a8aa9d2b4a58075ffe5388540068c215e1086d3d1a5f05cc954c71be7"
+   "9cea9e3757f5a49963c43ce1b0ec56cbb9a2104e58e3ffef11820ee87c2f7769"
   ],
   "terms_urls": [
    "https://www.fromyouflowers.com/terms.htm"
@@ -6348,10 +6348,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "f0e83acb505e1c2590f41cc8d5976a0543095bd7baf6bbe4f82e2a38c0b17c17",
+  "robots_sha": "828528c65a296199b2fefae6eed947536c52608652b6dbf081328e82d63243d7",
   "stance": "none",
   "terms_sha": [
-   "316dffbd7f507f946fdfee3ad11a8788597f4fd2f4fcf3b484699cb78104fab4"
+   "39255509990065db1e8e14c3f39dbe34b56e0351cc188dcec408bde6aa2ba74b"
   ],
   "terms_urls": [
    "https://frostbuddy.com/policies/terms-of-service"
@@ -6378,11 +6378,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "85b5dfa33b2aacc6b36ed7a5512ac1c106cde30143395bd1d22a99c242bab2ba",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "a55598aee24f749b437a96d2397750b1607f489f5854ae443e5f8b0667f1414a"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://gamersupps.gg/pages/terms-of-service"
   ]
@@ -6415,7 +6413,7 @@
   "robots_sha": "6c6ff8daaff4593c08287944e0584d2033f1228f01982a1287d8e18a2a66e4e4",
   "stance": "none",
   "terms_sha": [
-   "10253422d98c469ef252cdb09ea7425450ffb08477b684eedf1ba5306fff4854"
+   "0edf6d02ea3942c3f1f17ebe9abb6ebc702ff6d79d4ecf67685f0af40d359b5d"
   ],
   "terms_urls": [
    "https://www.gamestop.com/disclaimer.html"
@@ -6471,7 +6469,7 @@
   "robots_sha": "1e5e458faad5265d14b330bad6bc7649ed545dba82b74898e2df6f7cd13e1e49",
   "stance": "none",
   "terms_sha": [
-   "1cbc7f7a03cb885f119d5ae0a1cfb462bffc2f070cbb028863cda844f7e52b52"
+   "94bfcc7ec854e110403763658d6d201387590037125ecb4c01ab2f38ab98fa28"
   ],
   "terms_urls": [
    "https://www.garmin.com/en-US/legal/terms-of-use/"
@@ -6514,7 +6512,7 @@
   "robots_sha": "e225a08a3d514d1ee1dc739ee9d8146553b6936764dca0cbf8ece89428906280",
   "stance": "none",
   "terms_sha": [
-   "b73d8d000fb785065b51376e278b728736df5a0428dba667401678ec3fd6f548"
+   "de400b20eb3ab44092f53224d4064c5cf3b02dfba652ce436691170e4580b81a"
   ],
   "terms_urls": [
    "https://www.getskimmer.com/home/terms"
@@ -6574,7 +6572,7 @@
   "robots_sha": "e7098a68ae8b0e86f165d0b2aff7f15ddbf4a711e7c8b5cd786a5ae1ffc70e09",
   "stance": "none",
   "terms_sha": [
-   "314ce350ecee47f4409d22a168571b24c417f14856fdde452e526e081cccf425"
+   "bec34186a715da9003d0949756ea1a6f2ddab963f03ee42df4f76ae84e8b9958"
   ],
   "terms_urls": [
    "https://www.glamlora.com/terms-and-conditions.html"
@@ -6601,10 +6599,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "be909d72ce133555512b99cb5718d5c0f1adb739494e83cbf7eb54072f2498ef",
+  "robots_sha": "d0f45c046cbfb972a78542ccd275ecaafcd9608ec98286ca5b298edd064248ea",
   "stance": "none",
   "terms_sha": [
-   "f34604c5cd1e621e3333f60f3761dcb1b89ea6d0972a4af66c884bea94af9776"
+   "42db5105d2a80e6fd9aca5891c34e415cd0ef7365b894a0fe9e96c463afb02d2"
   ],
   "terms_urls": [
    "https://www.glamnetic.com/pages/terms-of-service"
@@ -6634,7 +6632,7 @@
   "robots_sha": "17fe896a494bfe1af0d86b1a13b7d25c5bcc49456251457061228b387ae5b625",
   "stance": "none",
   "terms_sha": [
-   "7d951a09648fb7dff66cf1c6d582c8f93905c9a99c47b194dfb820502b309e8f"
+   "52146cb089d326ede9843170a229caee57909d6361a3fadbfbd1fe4e0ff2448e"
   ],
   "terms_urls": [
    "https://www.glassesusa.com/terms-and-conditions"
@@ -6695,10 +6693,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "b77f674605f05c590ecd290f38f5b8a04f4e7ddbf115813361a0d6ee1e24b463",
+  "robots_sha": "6cdd0ab87e344bfab2318e14061ef97f5b8833f7927c504307012abb079afc27",
   "stance": "none",
   "terms_sha": [
-   "7265f4d5e67df06eed4478b9c29d21102912bea315b0a6cc118ca876f6b3cc99"
+   "460fff8cfef0dacb93e2bec5ba7de93338e1a3d2398bbc67058df96ac65ace9f"
   ],
   "terms_urls": [
    "https://www.glossier.com/policies/terms-of-service"
@@ -6738,10 +6736,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "50c9b7c755d4990974aeae670071db6e978eac80c0fd153b34d25f38c3541566",
+  "robots_sha": "121cc45d71f55910b4d548284e3101d32d6d566ab8e6d3965f81cc8af106415a",
   "stance": "none",
   "terms_sha": [
-   "0811ae4a50457045ee166da191e570fedaa33830faab576e537a1a4c1275bfee"
+   "01e24367737f036477a7dfdbbc2579d65a45dd788cde2526c478dd9620669063"
   ],
   "terms_urls": [
    "https://goda.co/pages/terms-of-service"
@@ -6768,11 +6766,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "0e83b97078b973902e542612adc08c238f961398d02a94072acf3af5bd1c2ce3",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "587cfc2eed591997d9e5ed7dbcb89681d0f47ac7cd4a1ad0836d6e55abfa2b28"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://godzilla.com/pages/terms-of-use"
   ]
@@ -6801,7 +6797,7 @@
   "robots_sha": "1e8ba1bdf416c2fc3db7f932eb476fbe9f8d98d30de718408abb65fd1f422e8e",
   "stance": "none",
   "terms_sha": [
-   "27751dd4d7d858fc4952f6d49c79bcaaf527b71e66840342f4e67af416de26a2"
+   "cd3ab9451295dbdc581844a8981dc976b1b83421c1920e81bbb6e287ae5dec99"
   ],
   "terms_urls": [
    "https://www.goldbelly.com/terms-of-service"
@@ -6828,10 +6824,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "253c160669177f494fe171488fed4f1742c8192554cb0a323e7933bc8687eb2a",
+  "robots_sha": "530ba516ee9cf4c7c35d8dd1e4cc0b215e7a9a54047ed34351d2fcab0dbb362b",
   "stance": "none",
   "terms_sha": [
-   "4f124e93bd28cddb0d1cfc59c06303be0217c3702acbe32d8c75f423fbf5fef3"
+   "ba3e53e12e173b36acdfc6feaf411793289d9154e11ca726b5b40e826c3e2abf"
   ],
   "terms_urls": [
    "https://www.goodandbeautiful.com/pages/terms-conditions"
@@ -6862,10 +6858,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "f6f0b2c6c81a333b4531f92dbc36acdddfb9c2a61096a2aae768c322711a0aa7",
+  "robots_sha": "67f4e40da33d684e630bd0a207d90973b6c07914c8756947a118900d72b266d5",
   "stance": "none",
   "terms_sha": [
-   "03ab32baf7df9679df6c4c6d6aa91a4d351c75dbf29b94d4f0b1bc4448afcb38"
+   "10d86dc37cb31cdff25e9cf116953e6a1185c931ff282664162392d49de1b131"
   ],
   "terms_urls": [
    "https://www.goodsmileus.com/policies/terms-of-service"
@@ -6905,11 +6901,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "e0fae2cb4b540542749bb33002452323bf03a7673bc8411628027300925e9ccc",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "45b2214b2520f568a121d16c316fe92d826a582515a89b8a1bc08cf904c9432c"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://goosecreek.com/pages/terms-of-use"
   ]
@@ -6938,7 +6932,7 @@
   "robots_sha": "a8fa7c9d3acab0b11a744cc0cdd3eae8ca46c179e6f8b704f991634c385656df",
   "stance": "none",
   "terms_sha": [
-   "50976dc6b2921ffec82455a184de8e349f2360c2c7f1ceb66e3052f4c6854ef8"
+   "1f310ea45c61b2be713604d29df1ee09e6fc6a296137dda9a45c410b2ff7d3f6"
   ],
   "terms_urls": [
    "https://www.greatbigcanvas.com/help/terms-of-service/"
@@ -6965,10 +6959,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "08edf146f5ff191f934dff28a29f23ae55321a23c1e006976c915730e794ad83",
+  "robots_sha": "cd665652b99f1255c32025853b92268993e0df4238fed8be2747972ce7f73d8e",
   "stance": "none",
   "terms_sha": [
-   "2497bd06ccb92ab3a4d30f5dee7926b00eecdbada08069de0c910d75c926a0e8"
+   "244c59328e05c8ec67d32463c4960b8b5767e65bf6061c05906d88058e05524a"
   ],
   "terms_urls": [
    "https://www.gruntstyle.com/pages/terms-of-service"
@@ -6995,12 +6989,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "b9a55ecbf3e1debe6669dee9c300c8a4f77c46f1bf81d33a0b22bdeef20999ce",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "158afa462fa10c8dc53d3b7dba42c8782a05db325cdd9bbf0eb35dbe931a1584",
-   "f454190ada89dd7619f46f105536c4492aad0c27f7e56157037a7573bab9d3c7"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://gruv.com/pages/terms-of-sale",
    "https://gruv.com/pages/terms-of-service"
@@ -7055,10 +7046,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "0e866cb393e28f6fb671e7ad59aaa05580cab9b448aa171228d6451c3fec7eb8",
+  "robots_sha": "01b26414d2cc8b756a1e11080fdef91253af670c4c1cdd3cfeaf1f5ebb18f964",
   "stance": "none",
   "terms_sha": [
-   "d26f6f67483d396b9b6a1422083526145f457fab32a894c1b195bfde52d56104"
+   "8d87172c45607c8923a0660c25858361b849023e650b20e0450ac84f2087bb55"
   ],
   "terms_urls": [
    "https://gumroad.com/terms"
@@ -7118,7 +7109,7 @@
   "robots_sha": "8b1027003bcdd5e1bb392d057f6cb818939c109df42b6270ca03a9384c29fe82",
   "stance": "none",
   "terms_sha": [
-   "a2c6a1bd053ecfdd4db53d941af17e8832496ef81738b5e107c90656d7d59c5b"
+   "07b0b8cb5fbf1021e28c6fe5880e45e7efb8a72ccf123017b9867e2c741d1b32"
   ],
   "terms_urls": [
    "https://www.gymshark.com/pages/terms-and-conditions"
@@ -7178,7 +7169,7 @@
   "robots_sha": "da29ccd32d4dfad5332531208140cdda8d252967a189355f59a6315645534708",
   "stance": "none",
   "terms_sha": [
-   "fbed2dbc56e8330f12a9b823818e57621d0b1038faf7f0448391fa00d5be8a42"
+   "70f62e76dff94b36df364ae4b7af0dafaee60ff264fbb78671b0ffac89fb1476"
   ],
   "terms_urls": [
    "https://www.hallmark.com/terms-of-use/"
@@ -7207,7 +7198,9 @@
   },
   "robots_sha": "519058834561f28855bb9b8e672a227314f8e4059e74c7c0bc3970ca5a01013f",
   "stance": "none",
-  "terms_sha": [],
+  "terms_sha": [
+   "fdd3488cb5c2cf4b935d4b94f6c526365e0e20160bf4f92708d9113793bcc885"
+  ],
   "terms_urls": [
    "https://www.hannaandersson.com/terms-of-use.html"
   ]
@@ -7261,10 +7254,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "aeae66abc89518545482511fc8c051172d45abfc3699f61f43205d8c25a3f69a",
+  "robots_sha": "02f7770b66b2e3736b15bd510a625b550303f6e1b9a2dc641512c6578f47846e",
   "stance": "none",
   "terms_sha": [
-   "f0f0d8a96a2f9975dc1ded28ec08d2f4dae4326589a05706416aac53a7f1129a"
+   "228e7320917ec4ad5699ab14b158a0be318e894a6cd7a9885e3914436c8080a7"
   ],
   "terms_urls": [
    "https://harperwells-boston.com/pages/terms-of-service"
@@ -7352,7 +7345,7 @@
   "robots_sha": "74bca2647f577bb5d3a26259bc82394bab7ce70eee4e107eb2f62eacda24b01e",
   "stance": "none",
   "terms_sha": [
-   "d4f04571c2c82080f9501ce84464ca69a729cdf3302a684c890fd1f876f7cb2e"
+   "843126a6436281f5edd741149d75591407457c31c7eca8e80bcf964843718ebe"
   ],
   "terms_urls": [
    "https://www.helzberg.com/terms-and-conditions.html"
@@ -7407,10 +7400,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "bf7eb96d2be57de32a6aada961d0ade9c0efab03357ce1ff64d0904f0dee6e6a",
+  "robots_sha": "43401401994b8c46af187f11047f3931ff7fc54a4a9e62d788aa363269282733",
   "stance": "none",
   "terms_sha": [
-   "e5dd064e3ea5993b1dc2b06c7da5674c4e811b5f9154463b4b7fd52a1f0bd8a5"
+   "a4b9dac1d5c65ea19fd02c577f3d0ba23a80af681379bc1b5e30bc6989150c13"
   ],
   "terms_urls": [
    "https://www.hibbett.com/help/legal/terms-conditions.html"
@@ -7450,11 +7443,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "ec6f2b2b66ef22434bcdd56fc61ff95fe466058b2fab2212c69cd4f3665635e8",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "5b581a456ff6e1de0ae5e2c03c0a74f1b36513f8a0ba810c438ddff0be9ee808"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://hobbii.com/policies/terms-of-service"
   ]
@@ -7496,7 +7487,7 @@
   "robots_sha": "38ac433478416df46f309cd0836c914d453cf3afa259ca1946b0efd6844f3eac",
   "stance": "none",
   "terms_sha": [
-   "0b6c51301768e8e8e36629c0cb19b10ea47a5b32dbd27a8ee91b2a638cd7899b"
+   "cccbdf82c050502e3d8189c3cdc5a6ed9f880d906f26cebb316622effa0a4a79"
   ],
   "terms_urls": [
    "https://www.hollisterco.com/shop/CustomerService?pageName=site-use&textKey=LEGAL_SITE_USE&storeId=10251&catalogId=10201&langId=-1&pagefm=navigation-footer"
@@ -7646,7 +7637,7 @@
   "robots_sha": "6dba5bc34d95c6e42833a2e1175c38e8d58c9191cbcfb8ffc1b78707a68f4f38",
   "stance": "none",
   "terms_sha": [
-   "a681102a161db65efc550bc44858ef0c21c7c3d5dcde6854a17ed99f9841711a"
+   "5d66611644d61933e70688f3e3d53d28b239c74d91dc1269e1dbae792363f555"
   ],
   "terms_urls": [
    "https://www.hoopladigital.com/terms"
@@ -7676,7 +7667,7 @@
   "robots_sha": "20fbbe6ece5877cbe65659a458cdf459c924716483312e6c382a2b36dfa1ebb6",
   "stance": "none",
   "terms_sha": [
-   "12b4c24649a058e9a6fa5d342359f1fa061778abd4f02daa2f5c9f1e074ae60e"
+   "ec324b9325d204b814cd94a878565f2f3a4283d53c60e462628b9802709471ca"
   ],
   "terms_urls": [
    "https://www.horseracingnation.com/content/terms"
@@ -7706,7 +7697,7 @@
   "robots_sha": "3ea4ec30b3de0bf2bd61ab255691e840193e8b97d0b5ac26e744f24928417050",
   "stance": "none",
   "terms_sha": [
-   "f841f3005c4f466d33cdd7a71050add8de540d58e2531d956f17fb08ae9a2ed1"
+   "ec30a023d8fd3fa4a751b9d73e75d183b1d10a7729d3ae2a358049208ad608e5"
   ],
   "terms_urls": [
    "https://www.hottopic.com/customer-service/hot-topic-policies/hot-topic-terms-of-use/"
@@ -7736,7 +7727,7 @@
   "robots_sha": "05a4d45bf193432243653fafacaf4fbd13926550a76711d0c09d8a996f83727c",
   "stance": "none",
   "terms_sha": [
-   "d47b08a9772232421435884b361e8d23d551de70445e68badaa3341ee786c157"
+   "5a6f806b007954563a4d3933e21a96bad35665741a194cd7a1f48ccb74f93790"
   ],
   "terms_urls": [
    "https://www.hp.com/us-en/terms-of-use.html"
@@ -7766,7 +7757,7 @@
   "robots_sha": "5513d18fbb3dbf75c8f4f568393b5a47c77f321aa9f509b569dd258d37a55a4f",
   "stance": "none",
   "terms_sha": [
-   "d1eafdf50b50deef3b61fb52e8b944fe903157f1a2cd5f2bcaeb39ff79c4fd9e"
+   "e5570fe4beb0305fb4f07a8dc043ec6aa5cfc47c77949a0e17aa62be2271864c"
   ],
   "terms_urls": [
    "https://www.hsn.com/article/terms-and-conditions/10500"
@@ -7797,10 +7788,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "6bfdc517770349f11aeb4a5c94153b592b26972a81088f1ae1a6e2befb1e9cfe",
+  "robots_sha": "f082a1bcfb0d01389620ed650dbd9f2f70740adf7c5b7cd8000b3d076d6fa3f2",
   "stance": "none",
   "terms_sha": [
-   "fe916354f7cc05588666f6f0fb35d536b6216720509e148130f0a8cd1637b87c"
+   "031fd49f9b47e80665852f93fbe58190fdbc262b34bf28a809c3a0bba0a0786a"
   ],
   "terms_urls": [
    "https://humehealth.com/pages/terms-of-service"
@@ -7858,7 +7849,7 @@
   "robots_sha": "bdd681b8f7cc64f33d6f76f95d8c08b3076ef281f40b2f08511f7af7a9e8aab8",
   "stance": "none",
   "terms_sha": [
-   "28c5f93431436921e8ef228dd3b5008241cf5f32a41f2ece111e98f1d151c5fe"
+   "647cca485c036740e66cc2e9ac438e07fb1e6cd910d39e90a94415ca3f8953e9"
   ],
   "terms_urls": [
    "https://ibspot.com/pages/terms-of-service"
@@ -7911,10 +7902,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "4102f23224a28f49ba2ba183af8059b96872c1ed34532885976550e3473baa48",
+  "robots_sha": "39aa9264690ced42c783e6eb73e63f750252bd18cf9053a2775f467eb681321a",
   "stance": "none",
   "terms_sha": [
-   "e8f6dc9b2df630aaea923ac96e87b2781abd198ecb3cd878d9ecb4083629ecbd"
+   "e9d15595b9cc41a00f68b39d664ce2add23bba6e15d45bea3ab92a5951ddf866"
   ],
   "terms_urls": [
    "https://www.ilovedooney.com/pages/terms-of-service"
@@ -8039,7 +8030,7 @@
   "robots_sha": "b1023cc677510e9dc06834df06905bd18938fc81d0415e906de03c857e403a27",
   "stance": "none",
   "terms_sha": [
-   "e07fda25191588d8132ea2716bfcda2f71a95712416aa5f32b710d279b83ed14"
+   "0231fa4dc064ae6fb0fec3c186ffe5457a1ca5e75a854ae624096bf48e248708"
   ],
   "terms_urls": [
    "https://www.intuit.com/legal/terms/en-us/turbotax/online-license/"
@@ -8066,11 +8057,11 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "1a1d7e280faf43acb51de3af471c2588b1b6ae54dfe3ae001d1fbcdc10c3cd96",
+  "robots_sha": "fc0617ade481f12a8d8eec687e9781438eecf6d1a88a68d483da52e5f60599da",
   "stance": "none",
   "terms_sha": [
-   "5877f94cb4415fd21d7c7bc79807fb788f04d7db251dd1e0d2fb7637f839f1dd",
-   "e9dd82cd48cb253ef81df0f35fef4ffee71e5392c50ddb62f0328c37fcebeca3"
+   "614b496edbd444e8811f610980b47a5571232f9ad336d9e29ac161a1cfc61cd3",
+   "d17623ac5db8bfb59e53b231fdea47494fca6bea8d2237774aa885d82547e59d"
   ],
   "terms_urls": [
    "https://invictastores.com/pages/terms-conditions",
@@ -8101,7 +8092,7 @@
   "robots_sha": "37ead89cc3ff8aeab1d3187ab2f114d03da8a4dd2531e0b197424cc06c926eda",
   "stance": "none",
   "terms_sha": [
-   "be6a8d670a4f994ab4db6f741b5302a18d5d73b5c877d074e38de86951b17f19"
+   "8a7907afc897a4b97113c078c29984ddf6aa0fc5bd8a4015ee25706315fa8e55"
   ],
   "terms_urls": [
    "https://www.irobot.com/en_US/legal/terms-and-conditions.html"
@@ -8128,10 +8119,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "48c2eb8558b7f012ecadf69df903085b4f245e1c596e242f414475c247280064",
+  "robots_sha": "7d7d6458cbd0e96b8d8101fcbe741f885b508bcf42bd226a51dab12eaecf1df7",
   "stance": "none",
   "terms_sha": [
-   "be8407928fdd86e88fad3a63273899bb2697ef1a4d536e09775861745f7f3cae"
+   "4ecf37103fe024d2be6b5501401f2663ea5e45b0b8f4e1a9dae10eb028e39248"
   ],
   "terms_urls": [
    "https://www.jackery.com/policies/terms-of-service"
@@ -8161,7 +8152,7 @@
   "robots_sha": "ec2d0c8a2838c9c0fa54940ac9c562c0497e987acfe40bf0d067e6935d04ac82",
   "stance": "none",
   "terms_sha": [
-   "36169dee8aead91629411503e07fe3b2659e9c4c035bdd50cabd6ef8ed0fc1d5"
+   "ad1eaded75c92a15e0cb0ce2e4326ab780cb50235456c32f75ede38051c5c64f"
   ],
   "terms_urls": [
    "https://www.jamesavery.com/terms-and-conditions.html"
@@ -8191,7 +8182,7 @@
   "robots_sha": "141fb1acb10ad61bfa5450c513d2efd45b7251ad7c5590f9c963b6abcf909c91",
   "stance": "none",
   "terms_sha": [
-   "bc8e2d15272e40ff998db9b4f4fe47e6030e748181fceaf8c08fe9681ce9e41c"
+   "52ed9d4f00a4ca8b358dcd7db8ee6aafe3ac8392a5236ea1013f0a215b3c9334"
   ],
   "terms_urls": [
    "https://www.janieandjack.com/terms-of-use.html?lang=en_US"
@@ -8218,10 +8209,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "b63b238db2d1b6c9ded1bb1769cbbb8f7e329afe66272a7f12867ee3db570e61",
+  "robots_sha": "96ac383357429b98beebcbb1a88bd6467b44485faa67b7094242310b393d3cf6",
   "stance": "none",
   "terms_sha": [
-   "940a3d0268f1021885ada5af984b616959436d1279ea743f1a21b28fce5439cf"
+   "68e8d59ead471a471e2472c278dbbd8dd8d4a0b3ebe8f6c19e003231c495960f"
   ],
   "terms_urls": [
    "https://www.jared.com/jared-legal-disclaimers"
@@ -8279,7 +8270,7 @@
   "robots_sha": "757f343da5066d08bed44379f10fc15aca16c3e6de7d96ecb1bc083b456b514a",
   "stance": "none",
   "terms_sha": [
-   "799635b0bf5f53060feb7a9359e2d0c2998be19409f492606eab76e70d352114"
+   "7123a3b740aa527676d55b3c4386fd7ca63dfdf1512648bf388570fef2031396"
   ],
   "terms_urls": [
    "https://www.jcrew.com/help/terms-of-use"
@@ -8309,7 +8300,7 @@
   "robots_sha": "f438446c0d211c9e76374be56752f7153a575cb1b5566569f0d930e6438a0f81",
   "stance": "none",
   "terms_sha": [
-   "1212453f322cd73d54f93c0625679cdc1c2b9e80de70bd6a7e8df2e7ba007510"
+   "b8a7322249573cf76974ac770b866cb76124ed45380f520705a7d434bea4bd6c"
   ],
   "terms_urls": [
    "https://www.jegs.com/website-terms-of-use"
@@ -8373,7 +8364,7 @@
   "robots_sha": "2c56921b2b5e067ef0c17e202379c79815f90e95ebd4e16997c6e519f5a7f983",
   "stance": "none",
   "terms_sha": [
-   "9fba530fa92bbb41edf81c483e7ae250a5250623288c9911912fd2e6a119ecfd"
+   "0458ad63893f01070f2a82bac5b37555fb2d7d78604da54857078fc282ec31e7"
   ],
   "terms_urls": [
    "https://www.jjill.com/website-terms-of-use"
@@ -8429,7 +8420,7 @@
   "robots_sha": "9763b699cf3c13ea5d7145d6fefac635b94572447a79141887a4ab462a484a96",
   "stance": "none",
   "terms_sha": [
-   "3927ac77a4b20669514a8a7b66abe3e473e76ae420b5666a46cd8d53a2f2983c"
+   "9a8a8e235f1b2e169727eee9df1cf164894f5f8c320b2f15bdfd239cbf965728"
   ],
   "terms_urls": [
    "https://www.johnnyseeds.com/customer-support/terms-and-conditions-1.html"
@@ -8459,7 +8450,7 @@
   "robots_sha": "b5e05d26cf56c1fa39aeb707434e887c66916933b38e1acd77e1882d4de3e5ed",
   "stance": "none",
   "terms_sha": [
-   "12ab80978eb34aa0018ee4e32de961adf568335fb771ead1e8b9afe38be9af3a"
+   "d619a5fe6eda6b32769ec8981d5fd2c49157b3e775a781f37beb4045cc604309"
   ],
   "terms_urls": [
    "https://www.johnstonmurphy.com/terms-of-use.html"
@@ -8486,10 +8477,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "668e001197cd6f30aff166d9c98c64f86b5f796d61d4da0651a3b23c074d5c11",
+  "robots_sha": "4f91f1c376dc7912ba231395d250e4c0818b998a9783b51adcc2a9780c356ac5",
   "stance": "none",
   "terms_sha": [
-   "336f5a1f48237ccfdefcd92e984678e34c6f06e377eb9b1c430320dd7ea1b8c3"
+   "270f08932eb55e963ed191a5fe80e0948ca67dd724c8d65d8504f955249ad289"
   ],
   "terms_urls": [
    "https://www.jonesroadbeauty.com/pages/terms-conditions"
@@ -8516,7 +8507,7 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "2279e09d7fe89d02a6f3b0a344633ec33811814e227fb7435950c5edac0cd14d",
+  "robots_sha": "ad13761670e85c94a537fa59e1d0a3b7a1c392c4b9101865bed5c630aed14663",
   "stance": "none",
   "terms_sha": [
    "dc1a5e7016bc5f7541dca243bc44017858d34ae3a82dd9f08517181d24ddce25"
@@ -8549,7 +8540,7 @@
   "robots_sha": "46973a96cda2fb7fe11d020594eac59ffe1f05004622b1550c700fbedcc30db0",
   "stance": "none",
   "terms_sha": [
-   "208fbb2ef14517e68b2e3d8eeade67bc93af835168f34b5f4ee341418cba8ac0"
+   "347ffe9af34afcd6421db803e51446671e40907ba03b9399dd2d57df8188d192"
   ],
   "terms_urls": [
    "https://www.jpcycles.com/customer-service-terms-and-conditions"
@@ -8578,7 +8569,9 @@
   },
   "robots_sha": "efe2623abe1f758910c15c9e37e1375c41d68df825f477d05206bec7d7348f89",
   "stance": "none",
-  "terms_sha": [],
+  "terms_sha": [
+   "d9bbf84d291ff849a886642a70ee695f6661423cb1ad88ceb3e5e8e91a32ee58"
+  ],
   "terms_urls": [
    "https://www.jrcigars.com/terms-of-use.html"
   ]
@@ -8607,7 +8600,7 @@
   "robots_sha": "0ba77aa40170eeebc0ece4d43bd5d893f7e3992a338ebd9cb3481ea1ecefa35a",
   "stance": "none",
   "terms_sha": [
-   "d03bd8257bd2eb049562ea3470da7ff22db52f8bd2fa4898308e3643de6078a0"
+   "8c10bc8bf846b822d7c2080324d9bae63aac1d57776b511736dd5e5ca295008a"
   ],
   "terms_urls": [
    "https://www.jtv.com/help/terms"
@@ -8647,10 +8640,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "5467da01d3a022f00a6c62a5184c49d53e024d26e39cb6a386bee682397a7d18",
+  "robots_sha": "b2bae7c4630d673a2a8af672f50f931d3346b90cd95c0e52641b0fe7ff981467",
   "stance": "none",
   "terms_sha": [
-   "91ed4f0c18b35980ab69abfa095e347d3b19162340d685910cc07935ecda7ab1"
+   "ee7f0d9098fffe3ba34333ce5920e634997a874f238923cfd6e44b5bbf39e24e"
   ],
   "terms_urls": [
    "https://www.kay.com/kay-legal-disclaimers"
@@ -8680,7 +8673,7 @@
   "robots_sha": "24197b1a0723f10a7f5f1daaa12fa662e9521c4296ab6cbcde989bd68c750f4a",
   "stance": "none",
   "terms_sha": [
-   "0f66b15ed058115aa4888ba50b4ad53bfdb31d5529c64f44740b6a2b02371e50"
+   "9621d033534f650bd91cf39070595db8981ee5e447773c8d8acd8df44d6e6b45"
   ],
   "terms_urls": [
    "https://www.keenfootwear.com/pages/terms-of-use"
@@ -8710,7 +8703,7 @@
   "robots_sha": "28040044ccf46979bfe83e819c9ce1e42af8c595fee05baa01b03d4813086f22",
   "stance": "none",
   "terms_sha": [
-   "140f7624b02192648e70f8ca2ec088888dbb6582d0baba0b9750979e99c856ac"
+   "a72a199cbb0d85244bc5d846ea60b5421fb52f20475854515517be1e243636f8"
   ],
   "terms_urls": [
    "https://www.kendrascott.com/terms-conditions.html"
@@ -8737,11 +8730,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "38b615fd8e775306312741bcb881c339b5b9e0c7fdaf25a2b730af25c900ddbb",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "acd0212dc711698f7d37be483767c24a79769ef33784ec32716c06c93da90581"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://us.killstar.com/pages/terms-and-conditions"
   ]
@@ -8770,7 +8761,7 @@
   "robots_sha": "5b7eeddf9652ee617235b5aedc55fa6bceb8a18b605675f4eb93433c71ef90e4",
   "stance": "none",
   "terms_sha": [
-   "180a8b4a244a83987654f7985a141e1c9bb108abe1d3bb4fdce03bd6889d50d6"
+   "f8230d21267fbce34ccc3d3d7ee7e31417b59862b1cb7606a37cf5661494a160"
   ],
   "terms_urls": [
    "https://www.kingsize.com/c/terms-of-use-ca.html"
@@ -8913,10 +8904,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "c5068d481cf7022598a69cafe3c8befc97ea3571631360a9a56b873a72486534",
+  "robots_sha": "040ba76a560767891cd9ff3ca1af076cd978daa92c7002ecd5d0b177ac24d8b4",
   "stance": "none",
   "terms_sha": [
-   "20f69eb6fdff33a753a0a77f57b2feda83225218218958c0e52ca9b774a65c96"
+   "affda0d7422905b2b242f1b7434e607d4a41dfda636767eabeb65e91b3b89297"
   ],
   "terms_urls": [
    "https://www.kuiu.com/pages/terms"
@@ -8973,11 +8964,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "e36805adae5cc53a5baca4d356c6868ac9280d4457949965cdaa53eaef6a55e0",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "49f40a0f96801a559fd922aaf25beb54cc9d05c54ebe7bb643c2d51da27af928"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://lancasterarchery.com/pages/terms-conditions"
   ]
@@ -9018,9 +9007,7 @@
   },
   "robots_sha": "69d8a90e1983b65db2fcb155f0a39a82faac0be04b7d8d31f4ebe1dc4040d377",
   "stance": "none",
-  "terms_sha": [
-   "4e4a9c69a4535456ce436444ab3aab53f6e2587170ecbb4d2ba8c5fe01944bec"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.lanebryant.com/help/terms-of-use"
   ]
@@ -9046,10 +9033,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "1b80e68fd950867cbb703dc6b974b54d6b8d8ebf219bb206b61615ad36ea0303",
+  "robots_sha": "32264ebf10e6181763342c66525a93f0430ddaea8ff266a8374314a8ddc4c094",
   "stance": "none",
   "terms_sha": [
-   "d069b68ed702bbdc4f59cc5d07e733c2e6d5f04be05deceb97c48a5be79c0d11"
+   "eff895c5300f66818f8ceeebdf69249f24ca501d0c7abeacca26516b8b3bc206"
   ],
   "terms_urls": [
    "https://langehair.com/policies/terms-of-service"
@@ -9079,7 +9066,7 @@
   "robots_sha": "1d06f5f46e3d064a8c9d80093ba60a8e173511007fb6486091b07a3bc2817292",
   "stance": "none",
   "terms_sha": [
-   "8b8f32efe34608ffc9bc91485a0527b11a59c27b1274d2959e4b684186ec23f1"
+   "5f68e84152609a00861d902a900279616cdddfbacfe9a69e84347bb3e51ee8a7"
   ],
   "terms_urls": [
    "https://www.lastpass.com/legal-center/terms-of-service/business"
@@ -9106,11 +9093,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "d1d86b59d8f5b7df377c721164d95139da8a9382dc2eb1c273110a799f5d7502",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "c16346154c706458a0bb09a949505465f1d80b3a4257c99c5840b1807c16b61f"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.laurageller.com/pages/terms-conditions-vb"
   ]
@@ -9143,7 +9128,7 @@
   "robots_sha": "29d4ded50eb341578f89adee202a05ef8a0c62bedc4cd134f6a48a991bc8f059",
   "stance": "none",
   "terms_sha": [
-   "5b761b86e2c2ad46bf3fbfa0cf6dbfd5ea1adc562694b7fee9776d3e070519ff"
+   "ccc297db7762cea10697e8b74c8ee6457c6db69862bb037c612fbd54d09f16b6"
   ],
   "terms_urls": [
    "https://www.leafly.com/info/terms-of-use"
@@ -9173,7 +9158,7 @@
   "robots_sha": "113f77307f88b00f4d61d9b603d137c2cfdae93b5a43980ff05c2cdcec0b6291",
   "stance": "none",
   "terms_sha": [
-   "2bb0d64655a1dd31e2e05faad7c568a8f547e7c38dbd1e56a0d22193d5e05853"
+   "84da039d489b83f9b0a2c389d201e6d850c3c195d82c81ad2eea8feb5ef636ca"
   ],
   "terms_urls": [
    "https://www.lecreuset.com/terms-and-conditions.html"
@@ -9200,11 +9185,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "d54040f6b430f9217ed3d3ef3425d9d3eff34405a85acbb1e69ee317905d4f99",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "8f6a78fcff31a994d91f21c2e24e21be6ad0c67be8e9a0bc9b8b16ae5cdf3d4c"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://lectricebikes.com/policies/terms-of-service"
   ]
@@ -9233,7 +9216,7 @@
   "robots_sha": "96a8ad5ea5c0aa4a1b943bb8a301c20c567c6b2bf740d1c89f1fca352b7b99ac",
   "stance": "none",
   "terms_sha": [
-   "a9b421ab9900a1a0f6544f68baf58258190297575a828ed4ff938990b24ed6b4"
+   "4fc86c87f3892254dc0bfa7eb88564edfc8ffac303c47764d7f572a7cb635234"
   ],
   "terms_urls": [
    "https://www.legendarywhitetails.com/terms-and-conditions.html"
@@ -9263,7 +9246,7 @@
   "robots_sha": "e6ed4b365a86e8bb081187911e9fc85ba46f7d9bee22a4a2949d619b69694949",
   "stance": "none",
   "terms_sha": [
-   "73f314531025b349c1962e36e732e0c58855b24dfa1750ded186766e4ec4fbc0"
+   "64add35159268fde184fa0b03359d31b6b3cc5b6a285f050fd39117200b94302"
   ],
   "terms_urls": [
    "https://www.lego.com/en-us/legal/notices-and-policies/terms-and-code-of-conduct"
@@ -9320,10 +9303,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "d2c10d01df85f3c32f0985e970c9562ddcabc1f25315d840d63759e184e84d51",
+  "robots_sha": "d98b687dfccebbad871ea7259aa28086ab79c3b02ca15e9529f238bca576b5a4",
   "stance": "none",
   "terms_sha": [
-   "5b366fcf99e29feac3861ae73aa1da545f0506a438d3467f023dd4fb08175dbd"
+   "c6f12c639dd2077ba179211bca33a216d073c6c871792a464451df6c96372d33"
   ],
   "terms_urls": [
    "https://www.lenox.com/pages/legal"
@@ -9363,10 +9346,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "3d0493130e3648129c21599fc9d207d2f0fa602326096087157e1bd072fd8ec9",
+  "robots_sha": "55b7cab643031efbb12762018b15f33bb4f91c38a5be0d23c68d902e051ecf01",
   "stance": "none",
   "terms_sha": [
-   "1a2958a0bac7e95219c326a81841280c4f09e5b5c93e457f6a36db94dada83df"
+   "75dece3ee93bca85c144d093421ca61bbbc6a7cb6ddaf0b8f642acb2fea720ef"
   ],
   "terms_urls": [
    "https://www.lidl.com/c/terms-conditions/s10092716"
@@ -9393,11 +9376,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "772686194be966f01d80e2f360d5ae99bd275509ffc2ad0a7f0260902d11d2d6",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "fcafc0886d4243217dac61d6288808cd8c040cdc3421698f9913faeee2dbca93"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://lifeisgood.com/policies/terms-of-service"
   ]
@@ -9426,7 +9407,7 @@
   "robots_sha": "8a4e20b56a2993bff4cf171f20fe6a351af67a8adc215cf17961a5145284785c",
   "stance": "none",
   "terms_sha": [
-   "b16326028bfacb717cb297cb7a4de85addef717af725e4c623891dc4b75e5c19"
+   "635888543becc1f5023a01837d2172061324b0db73878d8abd070a49b88da6fe"
   ],
   "terms_urls": [
    "https://www.lightinthebox.com/terms"
@@ -9453,10 +9434,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "d896712935396a9b50ee58f236757d521119425da4c47171034cc317a627b71b",
+  "robots_sha": "0ad4bfb9c30e79070c99ce4c36de56dc35a87dc7706441476e8f1b3ee6bda761",
   "stance": "none",
   "terms_sha": [
-   "a61c234651516770f951e33b244ac91a54542ca2bc6db99cba632f1bab04591d"
+   "d06d4e0492ce738b87c0c6cf8fc46619e904579dcb0d535289d88fa3826d77fe"
   ],
   "terms_urls": [
    "https://lilyandfox.com/pages/terms-of-service"
@@ -9483,11 +9464,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "10d9eb8708aab89ee742c6632dfc0c5ee43802a594f6c3327d286e9467b1d0aa",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "9c7e933527c438f6c0a059030d5e4223f93608613eb8a2cd5d797c1eaedfd8b1"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://litfarms.com/policies/terms-of-service"
   ]
@@ -9513,11 +9492,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "de41d071219377ea408b20087db66e4a9e536e8ccd5b74db2f45cf1e535fa7cc",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "720351b9c210c07d4afb511ff523d8f84817da1fbd1247e34217c3ce9cd751f0"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://littlesleepies.com/pages/terms-of-service"
   ]
@@ -9546,7 +9523,7 @@
   "robots_sha": "dc9d0639e19e84656e8a2c6b537449e09a95d4d5dbfd86eeedd2db84ea2ff7f0",
   "stance": "none",
   "terms_sha": [
-   "dfc3adb000198d830f48d6309e742ce9a401b078665ac557dafde0753c5c77ea"
+   "a788d82d0a13d76356ed75e47a4c5db31adbd365d560c2642ccf7967eded406e"
   ],
   "terms_urls": [
    "https://www.llbean.com/llb/shop/517072"
@@ -9576,7 +9553,7 @@
   "robots_sha": "8638dadfa14941ad7c9b360f348da758d38e2679213311ff25dc3c254b7af920",
   "stance": "none",
   "terms_sha": [
-   "49e6a114351ae8f5f4fd5cf88893667bad71df7515914604c144238c9fc977cc"
+   "e9349a2e359c609c674d56b47fb39a40f225ed5830c64823d016d33b8dcc7db9"
   ],
   "terms_urls": [
    "https://www.loft.com/customer-service"
@@ -9606,8 +9583,8 @@
   "robots_sha": "ace4410507b529d54ce4ba627be008e2630d0a198a9d33b0bb399d92b7e92152",
   "stance": "none",
   "terms_sha": [
-   "0326b9908d3de1ce6b60324fb26101986d2532771b2138a10298dd9aa02e803d",
-   "9200cb04d370e89f1080ea1a0d3bddf19b316311b2d12730f6944cf2c94d5799"
+   "3a650f208d913d8acde45860f7ff231914662d3bb9a30900a1c6966b02ca2f70",
+   "4dbdd0ae3cb3358773e7b251edadb207c088338638e84352eb00819cec9602f1"
   ],
   "terms_urls": [
    "https://www.longchamp.com/us/en/footer-terms-sales.html",
@@ -9635,11 +9612,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "5370455eae8700b30ff2f092ba1426bcf112ef7f6e2c7a7491c183f2973048e9",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "68f96a606a37a5348af3891185492037a808c5cfd607fdff7b3741f9e18809ad"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.loveinfaith.life/pages/terms-of-service"
   ]
@@ -9668,7 +9643,7 @@
   "robots_sha": "ff63afcbc0794bea4bd1d619337091a0b398dca9c3c84172e8d62352a6a66fca",
   "stance": "none",
   "terms_sha": [
-   "c8d5d9dafb05dc2e008647d42e8cde1c8f577346baa19973d1e697859118039a"
+   "0095aaff182b291f7dcb8f74d637e8af1aeddabbe8ece43e52dab8303bb0b3bd"
   ],
   "terms_urls": [
    "https://www.lovense.com/terms-and-conditions"
@@ -9698,7 +9673,7 @@
   "robots_sha": "2640931f6408610fe77891ca46fc5a1a23aa2f4f2d24adb7b060d26e19e0d461",
   "stance": "none",
   "terms_sha": [
-   "f908a7ca89e97398f9e48b78ea2181a78a00e41c0a8b45fc5e53d990feabef7c"
+   "374fbf39bfee6d370532ab0cd4fcc3f34edab11e3ed4927b1adefdf284d5eb4a"
   ],
   "terms_urls": [
    "https://www.lovesac.com/terms-and-conditions"
@@ -9753,10 +9728,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "7f4c758a06e5d5c61c3f391cf9eee5f377e6911fa98abfa5a08a929d37b4e6a9",
+  "robots_sha": "a960228ea50f4c5b01f9defb25af86a526e0b792f578564c4fa798f193f36e66",
   "stance": "none",
   "terms_sha": [
-   "8ee352b13e15e5683ca43d78fcc9d123bb6360f538ef38e12e08ae2fe4927433"
+   "6461d2ae1cea90c9210d1173579048f3fe50e855396eec3a8e76f81124b8d4e2"
   ],
   "terms_urls": [
    "https://www.ltdcommodities.com/pages/terms-conditions"
@@ -9786,7 +9761,7 @@
   "robots_sha": "b787aa9626a8a03a6d63d0a062eb30ad30b76456373133602513aad1a9da8eb9",
   "stance": "none",
   "terms_sha": [
-   "af62787e18cf51e1f04d30a9d90a5681d863c0ded0fa5b4262a769a876d403ed"
+   "7c9747970651c6104b36c7dbe66e01e9de2ed993e5d5c8efafb3f90ecb231823"
   ],
   "terms_urls": [
    "https://www.luckybrand.com/terms-of-use.html"
@@ -9817,11 +9792,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "697207e955526eb4bfa825ff6cad88e882145ff7916ba005c59625007b9beb3b",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "a26c82a724453c1cdedc689f95f1e1a88a0f30f3ec26cf28af98b5b99cbf9120"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.luluandgeorgia.com/pages/terms-and-conditions"
   ]
@@ -9884,10 +9857,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "3c87d5f10448e7e0545e9b6e09eba67d124beadfe4514bcb580ecbf49e93c0a3",
+  "robots_sha": "961717253fd13009c389c4ab03a56ccfa0805555d943148128b5dfbe21e09ddc",
   "stance": "none",
   "terms_sha": [
-   "8756a4ad09441253b44674a93d69cd4f166528ebf1b466954e889bf22854555c"
+   "098cc684befc21dff53cf628fbf83c4c2822e4158d79333963d61b6693e29a7f"
   ],
   "terms_urls": [
    "https://shop.luvmehair.com/#erid52335753"
@@ -9914,11 +9887,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "70c07be5ca77c0051e311a89372a397d8e43e12c991f922215b6c3c2f04f5236",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "b553b35754be7fc59bf5f33c9f9f950a0a8b17436a6f9225e06e2a4f5c0ad80e"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://lymphoria.co/policies/terms-of-service"
   ]
@@ -9947,7 +9918,7 @@
   "robots_sha": "9522e99a6d47ca3b164dcfda2a9fc66bf2db125d22f9cad5307bd7b0cbe97873",
   "stance": "none",
   "terms_sha": [
-   "6b90f8a4bc6f9a1468d5a6da3ea17ead766b213dd7cdec95f7565952989b6dc1"
+   "ab1ff02f0e60283958be6ad86a75afcebc8fc67a0d0e44a5ae0d27c8556cc4ed"
   ],
   "terms_urls": [
    "https://www.cupshe.com/cms?name=terms-and-conditions"
@@ -9977,7 +9948,7 @@
   "robots_sha": "da1d1e9fd8e006ae3c513e3ae12c3fff426b66fe71538aeb40544943d12ff011",
   "stance": "none",
   "terms_sha": [
-   "7d951a09648fb7dff66cf1c6d582c8f93905c9a99c47b194dfb820502b309e8f"
+   "1d99190415e567d94775cf985a1d7ccf09026c856b7ccb831a7f743bd9e36aa4"
   ],
   "terms_urls": [
    "https://www.glassesusa.com/terms-and-conditions"
@@ -10007,7 +9978,7 @@
   "robots_sha": "ddb21df1a35801012d99a05e2d7db8f1def91c18d57392c3348268ac73d75ec2",
   "stance": "none",
   "terms_sha": [
-   "d793956176ac5430a9d5a527cea83cd708b8eb27a214ad1fe06eddf2c21ddfbd"
+   "418550d9d4734d2ef80b9f733ca651a58a3212596ec5688c4ee7582e0cd3914c"
   ],
   "terms_urls": [
    "https://macorner.co/pages/terms-of-service"
@@ -10065,7 +10036,7 @@
   "robots_sha": "51ecf16ee30492033461a475999dd9ed624b8e6f8876b03035b73bca8684f8c2",
   "stance": "none",
   "terms_sha": [
-   "ea0e68ee2dbbc563302e0c98398cdbe1f8d84e8076b220f5f7e09aed56730666"
+   "469264858bd3d2b0e2369ecc3a82fd2151f3ee269b98458123584b2aaf7f5906"
   ],
   "terms_urls": [
    "https://www.madewell.com/c/terms-of-use/"
@@ -10087,16 +10058,10 @@
    "auto_purchase_ban": false,
    "automation_ban": false
   },
-  "robots": {
-   "ChatGPT-User": true,
-   "Claude-User": true,
-   "Perplexity-User": true
-  },
-  "robots_sha": "805a99db55af60ad05679868d6dac2383189834a1be6ffd56e391d3c954de7d0",
+  "robots": null,
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "36e772986e807876acdd3c00f063458f873b94d1e7f7d07c48868e9ffebdc5d8"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://maggies-tanks.com/policies/terms-of-service"
   ]
@@ -10122,10 +10087,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "c26110bc5e26758b5595e6394c67a600b68bb595d8591fc90f75688806d98838",
+  "robots_sha": "785204884fbbaca90ee1d9542157351a0090ab412d533b6180796c37fe202cf2",
   "stance": "none",
   "terms_sha": [
-   "5677bfd1389464b8925574de75e2f2689a585ac808d395576377f58b04d11ea4"
+   "2e14966483a3ab0cd148f05668cd94f12cb8e5255f7ca02bde90e56ea9a15a1a"
   ],
   "terms_urls": [
    "https://magnolia.com/policies/terms-of-service"
@@ -10152,10 +10117,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "d93fb1ddfdb0bc0bbab3cec57b5a6ba1c89c3a69b1763bdbf1413eab96b4f457",
+  "robots_sha": "d85198148f2c2ea26f1ef4a86a948d11790a42010ec807392bd8bda41ea5bea3",
   "stance": "none",
   "terms_sha": [
-   "1ea8f1deb0452f8051a276a971f7b85f7390138239e081b6a5bcbd29650d944c"
+   "10eee9a9446f23d62143d170dfb0eaf91be2c0b256bd5cac602fea6727a5af89"
   ],
   "terms_urls": [
    "https://mandalascrubs.com/policies/terms-of-service"
@@ -10182,10 +10147,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "6b91d71786e9acddd10e1ff9a5fae2decaa8332d6868944e47b0b5039fd03a65",
+  "robots_sha": "153ea4868dd1448256cb49e6499a46d4e70777d16a527bb20ba744a630c8c90a",
   "stance": "none",
   "terms_sha": [
-   "86e72d28101555de0437769634569202cec04949a029c19c2b8c45a79472ca53"
+   "60a574298841b2b38877d4ade7a20196abd73bbbbdef1731708b00931fca1d71"
   ],
   "terms_urls": [
    "https://marleylilly.com/policies/terms-of-service"
@@ -10212,7 +10177,7 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "b1468fbf4b10b90ea65ff963648abd32b6c523bf1420e69ff2d320d032760afc",
+  "robots_sha": "79f595968df8cf479e54a00a2c5d81852f0cf00c8cd5ed85e5dec1753486061b",
   "stance": "none",
   "terms_sha": [
    "37c88d2aa87b34796b10358979454d615f36aa6f384cb3a05ab8ff21fcd73c6f",
@@ -10244,10 +10209,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "849d8119e96dd5e9ef27393e2b9caacc4e6374d0189461c70579ce71910dc307",
+  "robots_sha": "92db801ea4e0fb39f54597a4fe129ee31f1a7c009a381686eb16cabd462fc844",
   "stance": "none",
   "terms_sha": [
-   "b1442cfd315ce1a5ace4e61b3e7fe7c264e7a794fdbedb702002be8e1c51d942"
+   "b0809bffb504f88e8b6bc7a335fb641ea4de485c2d12fd992a72916f4f5a2086"
   ],
   "terms_urls": [
    "https://www.mccormick.com/pages/terms-and-conditions"
@@ -10278,13 +10243,11 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "660ab498b653456a3c8e09e5af71d2ec6489fd9e043bb3fbf3c126e05aef9f46",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "b8132dae7c7890e888915525338d531412051b651e0ef1af357d670c47b8073b"
-  ],
+  "terms_sha": [],
   "terms_urls": [
-   "https://mejuri.com/company/terms"
+   "https://www.mejuri.com/company/terms"
   ]
  },
  "mellowsleep.com": {
@@ -10311,7 +10274,7 @@
   "robots_sha": "e0cc280a3ed01a4ee4785320fdacf31ef4724eddf0a46eb860df651eaede55e4",
   "stance": "none",
   "terms_sha": [
-   "6c98d3da8cbf82b137449208d9e6d976e8994bb7fd8343c160d4ee905567527c"
+   "5fdf50401068db94b06c54fcd07b24f1bf49390fef8468eb5f4746b59c24f0fe"
   ],
   "terms_urls": [
    "https://mellowsleep.com/pages/mellow-terms-of-service"
@@ -10364,7 +10327,7 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "8d7441142860769e5e583b2f8235dd54fc5e8ebcb0be07ce8765d66b5963dde9",
+  "robots_sha": "eb5991af6bd5fbf3c7a7b6a7a58fa9f25c70a1c8a68bf64840ad39041817036a",
   "stance": "conditional",
   "terms_sha": [
    "7f7c1105e3b1917087d7f99cafa8be96846e3d76f5a942b228dfe4436ea4d154"
@@ -10394,10 +10357,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "bd265bbb1a09d9a36a0f51be85defa3ecdd173f3a169bc2ec20a2c2ffe1f41b5",
+  "robots_sha": "9e3980ca6c355fe67ef03eb3cedf78c9c23ef14e0ec9940e42e0396ea3086387",
   "stance": "none",
   "terms_sha": [
-   "57422df537def7f6b2a7b767a3446ae5e3c03aa6e299493206051cb6a411eb47"
+   "20c17d75f0f11b697900aaf52ac93a7724ae31ecfd201facc27587d972a115ff"
   ],
   "terms_urls": [
    "https://www.metv.com/terms-of-use"
@@ -10437,7 +10400,7 @@
   "robots_sha": "78e2eef37b06afadad4d4178b9f5700d371351b5b0c504e8caef0ae6e20a0c0f",
   "stance": "ban",
   "terms_sha": [
-   "c879161eb5b0211807333efee4c46ef0634f84ed1adc79b52567763bfd76f63e"
+   "cbac42711022f7467785338736e799eff183473543bd14f3f0a121d5a35a422c"
   ],
   "terms_urls": [
    "https://www.mheducation.com/about-us/policy-center/terms-use.html"
@@ -10527,11 +10490,11 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "a689f1bd6dcc717649a926c1e13b26a795f6554bf3596867ddaa427616817ed0",
+  "robots_sha": "a903b178d5e0a18ad4af6348c0aef4d76378d701837dc42dece321045f737b6c",
   "stance": "none",
   "terms_sha": [
-   "2c19290b6fa102daf1a2ec1ceedfb5ddec5d20f324ae9c8542bc3ff5a45140f2",
-   "cbf1c74f9941a5e63fae663fcb6606fae5163b37947b007d7bcc135422e15d48"
+   "c3e48514de1a6a7f5f03d15f27d88081e5156502d68e5e57ddee403cc8d73499",
+   "eebed91960c2324579d4e015841338d59545b4bce01537f10f9b2af1f97de1e5"
   ],
   "terms_urls": [
    "https://microperfumes.com/pages/terms-of-sale",
@@ -10562,7 +10525,7 @@
   "robots_sha": "8aef3dd2381b8f354772d9ea79a8e129f14a2247f29d48a73ad8cef1ccce26b9",
   "stance": "none",
   "terms_sha": [
-   "b99d8be1cd2512e6d5213b4a7673af412af48d1843821612172bfbe4cf961593"
+   "fb60b8d8be194ef0512e8e106b3dc0d65c63419bbed7a457da6e3c75501bedcd"
   ],
   "terms_urls": [
    "https://www.missacc.com/help/terms-of-service"
@@ -10592,7 +10555,7 @@
   "robots_sha": "fae75ac3c6a6432ef05cd32b53e3c707a33dd3b9edfaffab260018b4eb4c7591",
   "stance": "none",
   "terms_sha": [
-   "9cf2f48c6ad50203df917c6651a43c9ffb181e0cf894b6266eaa6f5937fcbb7a"
+   "ab6ab9623d31fc376cc1c99ef932eca985fd589e41a2ce89f083d41ad3dfda96"
   ],
   "terms_urls": [
    "https://www.missouriquiltco.com/pages/missouri-star-quilt-company-inc-terms-of-service"
@@ -10622,7 +10585,7 @@
   "robots_sha": "f14450d55856e74d15365a4cae72f717949561624135e8930d0404b063b3e81e",
   "stance": "none",
   "terms_sha": [
-   "518f0a5e6ce00ab1ad35e093616a0691d3e07eb6d9db319a6120ad1ba5cfe19b"
+   "08a489668b257c89fd400265e4736371938deef4a506a892a9cf30f0f964b13b"
   ],
   "terms_urls": [
    "https://www.modlily.com/terms-of-use-a92.html"
@@ -10649,10 +10612,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "020c0a3c98f5884a54bf166ea875a69be6c1325bc71770d8608b9fde53eca586",
+  "robots_sha": "083e18fe1eace0a5646f272b4868187ae985e0034c335137c6ba8222ff296531",
   "stance": "none",
   "terms_sha": [
-   "871e4750047ee49e577101eefa1b795cb6a41963783b772ab4929f76a906cd47"
+   "788a50371428b151a1f7172c4809a0b623ee2b404ced654ce4d88f71adf04d5e"
   ],
   "terms_urls": [
    "https://www.moodfabrics.com/pages/terms-conditions"
@@ -10679,10 +10642,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "c32ddf23c87ade00102ec5b99dd38ff6ec32d92b6162008921579d8bd780a1b3",
+  "robots_sha": "b30eb71235b75db6752e3d77a9dfdf5ba34cbc12dfd1513ce43130504299e5b1",
   "stance": "none",
   "terms_sha": [
-   "5d26d306e748ae0e97f060768d29972b6828042b514373370b82a98bdc479e39"
+   "998048262b3d4a4a7e864b04d79ed32c62b07b32044ae6a66b1d24f5779c2c92"
   ],
   "terms_urls": [
    "https://www.mooncat.com/pages/terms"
@@ -10712,12 +10675,12 @@
   "robots_sha": "0a86c67abbcfa7f368443e3a47ccebb71278e9eee111352b6b0f04dcb6c9c966",
   "stance": "none",
   "terms_sha": [
-   "4f8e7fbe111a913cfb740db666a5f2166814875c1f66943079b7f55d5663e05f",
-   "51f5a47c1c8eb68ff6ed8321388f7bbf09224687e472458fbb014c30e830a368"
+   "3b36add5ae4450aa97ed1e6226f046d6060d5388f3a9d94b3ab49f201e62b0c6",
+   "601834744dbb7435334d3cd0284b79f48cbbfb0b188ef54d03a4a8fed3271078"
   ],
   "terms_urls": [
    "https://www.motorola.com/us/en/legal/terms-of-sale",
-   "https://www.motorola.com/us/en/legal/terms-of-use"
+   "https://www.motorola.com/us/en/legal/terms-of-use.html"
   ]
  },
  "muji.us": {
@@ -10741,11 +10704,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "1c17850232eea8ab428d3a07d165ea49cc854c6dd8d2c6a1c4f7941f69082c50",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "9442fe9405d8aafcc25201238097296db70dc99f1feb9413e20e6c035dcbabd7"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.muji.us/policies/terms-of-service"
   ]
@@ -10774,7 +10735,7 @@
   "robots_sha": "45fd3aa642474d73962f64ca846559747b3986e0bd0ad6b3299424dc8163334a",
   "stance": "none",
   "terms_sha": [
-   "a9925a24f94d62736f2031eba3f91f4da37647a1071aa9d90c24c19a7f992663"
+   "38ef740c2818b9fb7df1468302946be6908a374c33adc778d084efcd5736e1b2"
   ],
   "terms_urls": [
    "https://www.murdochs.com/customer-service/terms-of-use/"
@@ -10804,7 +10765,7 @@
   "robots_sha": "a2ea5a2d92d178132ebb2f9a4b19eea3d4e37a4effd5d26b11b59a541ec73375",
   "stance": "none",
   "terms_sha": [
-   "66994e31dbe8c1712b55f443dc39c971812eb8ca3b71e161bad3c7b02bcaa978"
+   "d599c748b1ec2cd21d9d24ee4370b4145100d65247d479b262eeaabe54e6f5a8"
   ],
   "terms_urls": [
    "https://www.mykitsch.com/pages/terms-of-service"
@@ -10834,7 +10795,7 @@
   "robots_sha": "c3bf4cb995b20ef449163031eadfc1c2194eaf36f96738b8ca8dcbec3a3f38b1",
   "stance": "none",
   "terms_sha": [
-   "daf6372579f865ed586e2bdba2e4e41052708d939072cec39cc7ec247d22d0c4"
+   "3eba3d72dbe816fba7a2a5e81d568e44d2ecb56e6311e5707bd36493a1c2b2b9"
   ],
   "terms_urls": [
    "https://www.naturallife.com/policies/terms-of-service"
@@ -10864,7 +10825,7 @@
   "robots_sha": "6a05ba3306023fc0f206ffa415de003e9bab30fec25836798fd6ad0abef2b631",
   "stance": "none",
   "terms_sha": [
-   "9299924256dc069679ce241d6a8952a1971e88f0397e1f9c1e60d9c8b6ebebb3"
+   "0f6ede6b50a0ad52a9dc21a975803ccb7e62a02e7d9b08c7398b7905fdaa7297"
   ],
   "terms_urls": [
    "https://www.nautica.com/terms-conditions-nau.html"
@@ -10934,11 +10895,9 @@
   },
   "robots_sha": "2deb6f030caaf256659e4e61ff846d4ebc3af1bb7af9e53f4383799a4f07a3c2",
   "stance": "none",
-  "terms_sha": [
-   "2db12a2fde17b02952255fe2586fcb8c6f58c3287ab24bf517e2277e7d3582a3"
-  ],
+  "terms_sha": [],
   "terms_urls": [
-   "https://kb.newegg.com/knowledge-base/policy-agreement"
+   "https://kb.newegg.com/knowledge-base/policy-agreement/"
   ]
  },
  "neweracap.com": {
@@ -10962,10 +10921,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "9494e4b9053838fbc60e390a3f03f3b967e4322bff2c90081f9523e86635ed09",
+  "robots_sha": "b932edfea4076c497383a2d9983054f3b5dc53da9e03b4282b31b39378002f75",
   "stance": "none",
   "terms_sha": [
-   "fec0e073b256e3dfd836ed9c740bb3fe9deded5ef989d7a2f7928fb0439ea92b"
+   "77ddb666be81acb551a21291d1f751d5968ca37096716d50ac4dcc5a14f51c26"
   ],
   "terms_urls": [
    "https://www.neweracap.com/policies/terms-of-service"
@@ -10995,7 +10954,7 @@
   "robots_sha": "e7c9dee732ff7c52f239018c040ddb3592145b5c86281e1278d570265c71390d",
   "stance": "none",
   "terms_sha": [
-   "0c76572019dc164c9383a4d5d41f846c46723995c19417bed641dd1e662df934"
+   "95fbb17627299c57ddee6cba08f06b9a061136700e3a5b976e99913b93c5e56e"
   ],
   "terms_urls": [
    "https://www.nfhsnetwork.com/termsofuse"
@@ -11022,27 +10981,42 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "4bee8d6ec9e7ed2f48c85c162132436fbcead546fa83dc8ea7018ea22c005e04",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "6424841d7f8f87ce1ea587bcb836645ae48bbbdcb66f26c030b675aaea12aa89"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://nhsskatedirect.com/policies/terms-of-service"
   ]
  },
  "nike.com": {
   "evidence": {},
-  "features": null,
+  "features": {
+   "agent_allowlist": false,
+   "agent_ban": false,
+   "agent_human": false,
+   "agent_identify": false,
+   "agent_legacy": false,
+   "agent_liability": false,
+   "agent_rule": false,
+   "agent_signed": false,
+   "agent_thirdparty": false,
+   "ai_training_ban": false,
+   "auto_purchase_ban": false,
+   "automation_ban": false
+  },
   "robots": {
    "ChatGPT-User": true,
    "Claude-User": true,
    "Perplexity-User": true
   },
   "robots_sha": "54ba534bff9e8b4cf89f30c9432c8aa4b8e2b652cb1a9170b25ac8d8ad356ee6",
-  "stance": null,
-  "terms_sha": [],
-  "terms_urls": []
+  "stance": "none",
+  "terms_sha": [
+   "132080e176571ea0b0182d51f59d8458f447bcfa9e50dfb51862bad04e85f973"
+  ],
+  "terms_urls": [
+   "https://www.nike.com/w/acg-wet-weather-conditions-93bsdzjp1r"
+  ]
  },
  "ninewest.com": {
   "evidence": {},
@@ -11056,7 +11030,7 @@
    "agent_rule": false,
    "agent_signed": false,
    "agent_thirdparty": false,
-   "ai_training_ban": true,
+   "ai_training_ban": false,
    "auto_purchase_ban": false,
    "automation_ban": true
   },
@@ -11065,11 +11039,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "312049a194307e4295c14808d7d25610eeb5e4d4fb5faca4629406d6e5769c4c",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "4563807db2b8d3b07a0f3fdea10fbd03d6fa088fbb34b6a6423114696ccd1815"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://ninewest.com/policies/terms-of-service"
   ]
@@ -11095,10 +11067,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "266140a3a7df7b89630361117ead60909723755145351be83bc1a5bffc924cc7",
+  "robots_sha": "bbff4ff97e3ad52bf10df9c927e1471e6e7aa58caff9b5ef4598f829d5b4d21f",
   "stance": "none",
   "terms_sha": [
-   "6b8d7c1d74b0b20b6c46f2610fd9ca2bba94529fd8e8c8d89b569b8d36009a21"
+   "7f8088b87eb4e7a331acc5367758da1dbd5faf840e9f63179cf3975b8a786705"
   ],
   "terms_urls": [
    "https://ninjatransfers.com/policies/terms-of-service"
@@ -11125,10 +11097,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "be24e88e0c452f3753cd70f8bc577cf6a5d07552e969adb8a7564c0101a1c3c3",
+  "robots_sha": "6e72f49ef54f4d1c0c01bfc84983d1538cb58d59f3356640897b189ad2d5927d",
   "stance": "none",
   "terms_sha": [
-   "a3a55b627fb9df88ec8a10a6a4f5083bad67149c1646335778bb3bc8520bccd0"
+   "c24a87f82c522be62fd0b4b36f482a472a61a72283d7abc9aec83a722aed1e16"
   ],
   "terms_urls": [
    "https://nobltravel.com/pages/terms-of-service"
@@ -11155,11 +11127,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "f8c226005c8eb765687cba8cda808486af4fc5d617fd535af396fb836bca344b",
+  "robots_sha": null,
   "stance": "none",
   "terms_sha": [
-   "5f102152cbc53ba04506749e80e03c10c58831ffc0429ca01570b403b7030f3e",
-   "b60acd00c9a30566ffd5a6786d0688a0be38aa6f138a470fd35dcfccca073a17"
+   "0ea467c1cd74ce3c0db62a254984a4efb121bfbde02f2821bf158e4d2a1f57c9"
   ],
   "terms_urls": [
    "https://nobullproject.com/pages/terms-of-sale",
@@ -11218,7 +11189,7 @@
   "robots_sha": "f6d80792e564c86339209f787004c9df2f65780702dee01ca1a36bc5d2abb3e2",
   "stance": "none",
   "terms_sha": [
-   "15402c62ade94b4703b965de382c0fde2f324ca225338669dd31233bcbedb521"
+   "42763d83c9ea287145a52b40e42078419ad91108e3f1a351e4d0dcdb4081d270"
   ],
   "terms_urls": [
    "https://www.nordstromrack.com/customer-service/terms"
@@ -11332,7 +11303,7 @@
   "robots_sha": "de2f8c6601de8891ee700242ad62bfb3e87359fc9b6e68c7a6b13f6d6415eed3",
   "stance": "none",
   "terms_sha": [
-   "b737ec006353bbe5f161a26a41753b6cd5fa242a84d10dbee6ede9a726ee2e70"
+   "bed9545e5156097372471d70148d2798eb21ca5a67fe48a24243d580223b4421"
   ],
   "terms_urls": [
    "https://www.nothingbundtcakes.com/terms-conditions/"
@@ -11359,10 +11330,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "42001d543d58a028b160769f2268c02c306245744eff7ab9667911109f4d5584",
+  "robots_sha": "78b2a1a52667b6a32e8bc152ec65e753cfcd8db0d57467e709d6f30a98b2d21d",
   "stance": "none",
   "terms_sha": [
-   "57d0bfea83ab907482e4661d8cb81d56c55577ce81db80310fdcc2c41cbb2bbe"
+   "169ddf86ea2f3a6403ad78eccc35d5db222f289a7e62783a040ce341e25c77b7"
   ],
   "terms_urls": [
    "https://nuts.com/pages/terms-and-conditions"
@@ -11392,7 +11363,7 @@
   "robots_sha": "a229be9304fe1a351414bf155df2140d2a44221bc86f655ce9808e7005119462",
   "stance": "none",
   "terms_sha": [
-   "22ee9604a4ba740fee385c543e0c60b7f3efa6e610475c2f409f0d6061028572"
+   "7d75c8a6a41051fe0ff0f98044c10573835e823b316a1c5aa369187d47429561"
   ],
   "terms_urls": [
    "https://www.oceanstatejoblot.com/terms-of-use"
@@ -11447,10 +11418,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "7ad32d59da2cb0be7678e075fa79e88fa95c5687d23f8c9431d905f8b0c0cb38",
+  "robots_sha": "04f8792a8b08712d21b88394de35e0692b4fbc14e41e8faac21c79b2d23af7df",
   "stance": "none",
   "terms_sha": [
-   "34cb3e7e3d173942cb1d3d32cf60666433f371b5623cf44fe46ed6bc8ba9ea91"
+   "6b3da3252b599ef720130c28b4c25cd7a08570cdc6ff0372ed23e8781c8cc654"
   ],
   "terms_urls": [
    "https://www.officedepot.com/l/help/terms-of-use?cm_sp=FooterLink-_-Terms-_-TermsOfUse"
@@ -11490,10 +11461,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "35c7fef49715d32ba587eb91572cefcf0853a9235021b4f77213230ac1a73832",
+  "robots_sha": "44963386f5c26eb60f8db9dd41c3fbc6bf7619f08daa915067d52f9dfacd1d4f",
   "stance": "none",
   "terms_sha": [
-   "1cc996157421d17c6e307245480a4bccb11b306ae32033ff69d782addc09d7d4"
+   "df76783d9d1ca8013d4dabf730bebb1d5580afbf03059d8f5cce668c22b5c1e9"
   ],
   "terms_urls": [
    "https://www.olfactoryfactoryllc.com/policies/terms-of-service"
@@ -11520,11 +11491,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "a78563bfc09fe0fe486f214b965125e2e18132d055abaa1fa02a92181d98cb89",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "af88e29ec51a72e6e89b84f3c7c33ff0929b02c4eb241401454326a4677c2f11"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.ollies.com/policies/terms-of-service"
   ]
@@ -11553,7 +11522,7 @@
   "robots_sha": null,
   "stance": "none",
   "terms_sha": [
-   "b9c6cf14886add364b71afdedfa8588de39a7862e3489d478f3d0c64a6973a31"
+   "dd7d6fffd057b2452bffac91accf85ea38d1a04f9dea75f9030b6015449c5536"
   ],
   "terms_urls": [
    "https://www.ollies.com/"
@@ -11613,7 +11582,7 @@
   "robots_sha": "662e4b4215835193fac971e885be4d46bf44d234955cb9ffa80112d3754c76c3",
   "stance": "none",
   "terms_sha": [
-   "850212c310c15a6890dc0735ceb5775212559d750a9cf6ae2efa6ac215448d84"
+   "648918bec8c91426c4ffce0d88143dcd5f97f8c8be6437fd55c70e86324eabe2"
   ],
   "terms_urls": [
    "https://opencode.ai/legal"
@@ -11656,7 +11625,7 @@
   "robots_sha": "46f3dbd52e902ac8fb5d59d70a245fa85aa92f2030065b2f54840bb1fae73f26",
   "stance": "none",
   "terms_sha": [
-   "a0dd71bad8dcacf0ca6a84b7440bac92ed9b038b0c811bba0a3612de8882074c"
+   "9a0c7b84382ba0b063cebedc217c158af2322a23271cc270f0db40a332d786c0"
   ],
   "terms_urls": [
    "https://www.orvis.com/terms-of-use.html"
@@ -11683,12 +11652,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "baf95842e5efce3d521549ef7bf72f60dbae6a1fc46a5acebcf1ab348eb846bf",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "152413f7c3316ac673e9020fe66707fec5d4a225c3c0a06f56f31b1b240fa088",
-   "6c05eb898a72a3cc123e65126d99cdd6233153838a5438997e2082cbb811fabd"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.otterbox.com/pages/terms-of-sale",
    "https://www.otterbox.com/pages/terms-of-use"
@@ -11741,11 +11707,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "0d99a861e149892d42cdb0a669ffa32d0186bc8307cc9c1de7504494a64ce19c",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "8e5e617b2019d68735d3249975d129d03140630233d69e7b2e6a560bc17d920d"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.oxknit.com/pages/terms-conditions"
   ]
@@ -11771,10 +11735,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "d739dc23d07659db5cc58bc6bd3680cd697b6a7e3e8ad80693c4ddedef573bea",
+  "robots_sha": "f60a79affb14b6601dae0f7dcdb766a87cbc42f6857b03ddfbcb6601f1eee976",
   "stance": "none",
   "terms_sha": [
-   "0c7e73649023cb6e8e2042cda7eaca343e128cfea780ceb75815109f4a9c941d"
+   "d87a301ce7911f8df7c0146a5c006832d5591f224d17653ed2ae70579b8e8d03"
   ],
   "terms_urls": [
    "https://paireyewear.com/policies/terms-of-service"
@@ -11804,7 +11768,7 @@
   "robots_sha": "dbb492e0671187258d672235c174b108a0972d2775a9f73a132c7fd00437deb9",
   "stance": "none",
   "terms_sha": [
-   "08f4ccef5a0431bfed997decd99df5b35a344a050cdde19e5ee4856ff81ddb17"
+   "476ec0df794cf8192bf6e0155b41488a30576da59913319671bad71999e4fe74"
   ],
   "terms_urls": [
    "https://www.paperlesspost.com/terms-of-service"
@@ -11831,10 +11795,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "391c5209acd7e6ce87ae498da7876d9ccb7908fde66a245d5ce26ed4d50be5a4",
+  "robots_sha": "69468a0421c4a7d7a463f771880ba39cc6527e70f6dcff6f7521731a3ab5379e",
   "stance": "none",
   "terms_sha": [
-   "8c6431f7b7622242a2b510c923366846ab390a37599ba029af72955781d85466"
+   "76865181f8e31d8f893a6e3681625f1365381895072e445cccce7c62da7b3053"
   ],
   "terms_urls": [
    "https://parachutehome.com/pages/terms-conditions"
@@ -11861,11 +11825,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "7d3018aed4ab62ce9a692df4606c4f99a065419d1bbbae85d2631c985c5da62f",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "5ee22fcda9a04ead20ec71b2d77218613a1fabd810f8e88485fd73e3c76ed35b"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://parkeofficial.com/policies/terms-of-service"
   ]
@@ -11891,11 +11853,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "1c17dbe5d2a10f73472a69e99783ae1d45a3d67838bb5dc3943691bf2c4db0ad",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "40d62c94fe1702ba60b885f0d585e666f13c9e8465cc0bf60778318d72164767"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.partycity.com/pages/terms-of-use"
   ]
@@ -11930,10 +11890,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "3cbd7391c56c63965b0f7072647d25c9e9202cad969346d4fa4f511be75a808a",
+  "robots_sha": "2b350deb42810e4d69c2820db2b8a8d291e0b5fcdd324a6e6904ea533c92b0a6",
   "stance": "none",
   "terms_sha": [
-   "605efd2efa1f81c998a097fac32bed1ce6940d951048e1dfb3daa3a18387d339"
+   "7b5d0979feb916c0264ec8e26d5c7e0523206ca9803e0a736a440b2ea71e2a76"
   ],
   "terms_urls": [
    "https://www.pch.com/pages/terms-of-service"
@@ -11963,7 +11923,7 @@
   "robots_sha": "fb72012e9deb5e68cee64b3b45fe1a4ac463bcd8bfc00b08edb5b60c6c34a6e5",
   "stance": "none",
   "terms_sha": [
-   "769e27ec446d0cfc4698aae140995aa2c9298c5050858de69f34f8d113e6d937"
+   "ca74f69d1cb3f5218ea953fdebd701e924c48b37a07559543f8a709f5470b8fe"
   ],
   "terms_urls": [
    "https://www.pcrichard.com/terms-of-use.html"
@@ -11997,7 +11957,7 @@
   "robots_sha": "31be09146f70561f9cfb449c4d76e59408d01f5c94c94dfa0a543fe1abb378b0",
   "stance": "none",
   "terms_sha": [
-   "c098ddb8901961f581a50e42e4f46f2e371173379e6e8c08106103539aa5ddc3"
+   "000e19d8266ab9b958eb6248affcac08c576f07bf808470c4fcefa1058ef0449"
   ],
   "terms_urls": [
    "https://www.pendleton-usa.com/help-center/customer-service/terms-conditions/terms-and-conditions.html"
@@ -12027,7 +11987,7 @@
   "robots_sha": "fef885fbec3eb35216c0915575c11b8caf823973ba57f82db27444b59b5b181c",
   "stance": "none",
   "terms_sha": [
-   "b6df701f9378c32eae631efc2377e8002f9b51a7d4341591e1bd7f18a171988d"
+   "0c614ff42bfa1782841f01dc703d6d1365c2fb49aef5631bdf2d5aad4a391418"
   ],
   "terms_urls": [
    "https://www.perigold.com/terms"
@@ -12057,7 +12017,7 @@
   "robots_sha": "ade9067a8efdb5264436200c703d9bc61f029aa7252e14932081c9c82f59b36b",
   "stance": "none",
   "terms_sha": [
-   "d76a0cdd51742db9657804085dd5863770273af94823a11db3b70ab60fd77dea"
+   "f18b5b464482712a17c9b46b4349f840ec9e4737fe7bd2f7b025c8ff07327f5a"
   ],
   "terms_urls": [
    "https://www.personalcreations.com/info/termsandconditions"
@@ -12111,7 +12071,7 @@
   "robots_sha": "36dd24794d009fb79367e977a01c8a8bb638db196a6a9cfe0ccc5d857829a188",
   "stance": "none",
   "terms_sha": [
-   "4742b9aa37d6141c90f8af79367b4c2b6f7fb3c95493d0ba9eb2468abdb8c54d"
+   "b4e054f80215123b6d400557ad54e245ce7c3328a1745e8dba42eab9cba20bb9"
   ],
   "terms_urls": [
    "https://www.petsmart.com/help/terms-and-conditions-H0010.html"
@@ -12148,7 +12108,7 @@
   "robots_sha": "a3b824bb499784fcfda6b2735cd02c5a2ff7d8f6a6a813f2474042fa89c3763f",
   "stance": "mention",
   "terms_sha": [
-   "b09d53c07e9b39ac60d2bd6ffab00cf83948d569ef35bd5e0c5e305648082325"
+   "426a6af07d1cbb8b5383c963466e06e815285e86b20fae24fde75fe19c5459dc"
   ],
   "terms_urls": [
    "https://www.pgatoursuperstore.com/terms-of-use.html"
@@ -12175,11 +12135,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "0a8ca99c92131c6a5f4724fe9f4ec7abd07280037ed326caef387702d892b3be",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "1b22da95a812e646ca577b3eb81fbdefe57b2eed33b6158cb5fdf28974e6451b"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.pinkcherry.com/pages/terms-of-use"
   ]
@@ -12208,7 +12166,7 @@
   "robots_sha": "ffec36d5beeaed78ef2d73fa2c22ebac98314bdcb169f5e858a1ede3b79bf341",
   "stance": "none",
   "terms_sha": [
-   "4dbb67aef2ac213c67e336aee79444bacdd5e5d07c201b1db6cf58127564f913"
+   "7817da5dfb6570fbabb964383ffa3148cab0c040099750168dae1875d67cd15d"
   ],
   "terms_urls": [
    "https://platinmods.com/help/terms/"
@@ -12265,10 +12223,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "177b969e8820e0e629da166b46063d0cc0f821c91824b36846cd115f3a96e4d6",
+  "robots_sha": "bce2bc64f886ad1580ece1161891cdf9d915bfd14e57e520889dac4f6bbb449e",
   "stance": "none",
   "terms_sha": [
-   "83f1610cf328ff1fa4f51200c91b19ab84337331b8afdb0fe9780b72b83cc8c4"
+   "82575b428970fb108cb492dbe67acaef33d5e5af693b186db74a03ba74cd7353"
   ],
   "terms_urls": [
    "https://www.ponchooutdoors.com/pages/terms"
@@ -12308,11 +12266,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "48262d102c4a60875f476396a741c37914711508fd62dbabba056dbee9cc76f6",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "d3dbebd191d95e389dff8ebd738bf5f5cadd03484adbac087d24e3ef7294d73c"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.popflexactive.com/policies/terms-of-service"
   ]
@@ -12338,10 +12294,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "d5164f0ccfdfb623231960d98201a100c33e5bc24a85cee6d9964866e7c7a36a",
+  "robots_sha": "c07c33e900c629746464c080ba1a5db166382702a513f53eba49658c0181a0f2",
   "stance": "none",
   "terms_sha": [
-   "a8051c83a2867294339fd4ba15cf65ab3d55144c6d9c4ffa95190e44109b7406"
+   "e969e3ddcd6e2ac0354aedf7a1f843a4cde323c0b7b79d8e67aa8c682b230f83"
   ],
   "terms_urls": [
    "https://www.portlandleathergoods.com/policies/terms-of-service"
@@ -12403,7 +12359,7 @@
   "robots_sha": "6a48cc962ce573ab558e4da3742f19515f64e8b408cac37c6c762bcf78043c34",
   "stance": "none",
   "terms_sha": [
-   "2b3e52e421611e470ce0fddbeeb37ee8c176437fc48c1d84014d3a051ce53694"
+   "a8c3d6706f5943f700341e33a520de526d03de8ed58dda69ab15a8fa235b9a7f"
   ],
   "terms_urls": [
    "https://www.povison.com/help-center/terms-of-service"
@@ -12456,12 +12412,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "a5660a05ab16b984b966addca28df1d3d08ab8309406a269cfb9982a00b98ea5",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "0797a29fe85e7407b23978a7a6d3751c83eef5e7d01e0ce5f630e624e735a0bb",
-   "a9dd24276f41ef39521576bd945315210a6ab039954d309bc2ce46b6e4874d36"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://us.princesspolly.com/pages/terms-of-sale",
    "https://us.princesspolly.com/pages/terms-of-use"
@@ -12501,9 +12454,12 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": null,
+  "robots_sha": "471ed17fe20937bb6f6243c8c8c7521ddd5eb1ce2b5ce2df02f3ad872add2226",
   "stance": "none",
-  "terms_sha": [],
+  "terms_sha": [
+   "af6a246e49f3a8f454b5f272f5beaceaf2979b2eab1e9b9a1f7b15886a90a7ca",
+   "d8861c88c5decb12736c2265bce2f4cd03bced179a7d225292dc048d831d1067"
+  ],
   "terms_urls": [
    "https://www.prioritytire.com/terms-of-sale",
    "https://www.prioritytire.com/terms-of-use"
@@ -12533,7 +12489,7 @@
   "robots_sha": "80357bd68b479f4eb00d66af495c5d01846505aaf4458efe748d26b579481111",
   "stance": "none",
   "terms_sha": [
-   "fa8da4cb2e764e7d986cd67535bdb046175fd7c446b9755265601755a998c3b3"
+   "4a78fa5756eedd105265ad0718071cc6f96a5cb191d39bd1514fd18240788cda"
   ],
   "terms_urls": [
    "https://www.publicstorage.com/terms-and-conditions/terms-and-conditions.html"
@@ -12590,11 +12546,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "d6d3525072eaf2bb26a9d61ac809f7dc45c6089901c300227348a3cbb194f252",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "935d813057ed087458879899488f04f551d2617ee6508572ce4150d5633788ab"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.puffco.com/pages/terms-conditions"
   ]
@@ -12651,7 +12605,7 @@
   "robots_sha": "090482647618cf2fe79225474ac2bf51f5e8841c8e50aae14b516ab4946791e1",
   "stance": "none",
   "terms_sha": [
-   "dc6798e7122504d6f013021bba438c15f59eaaee0d6e5a4edf9b833835e2acac"
+   "9a044c70a4c7c83779010d266630b25c439e32e7528b626f6e4633c29a265f02"
   ],
   "terms_urls": [
    "https://www.quill.com/content/index/help/other/terms-conditions/"
@@ -12681,7 +12635,7 @@
   "robots_sha": "6070e64ded09460e31ce8436e282602f1aa2868dbc8159f090f92844531ddd5b",
   "stance": "none",
   "terms_sha": [
-   "843c2567dfee412adfb4c8994812360a27a8e453fa819fb189780aa5d927b8ab"
+   "1c7e45ec74a6ea391af1477dea00e6b8df32290ecea05c5883e6455c950c8953"
   ],
   "terms_urls": [
    "https://www.quince.com/terms"
@@ -12739,7 +12693,7 @@
   "robots_sha": "0ca0420f08a94cc9c7eaf8b8c818bc40884afc238801e79ef385a1e614247a87",
   "stance": "none",
   "terms_sha": [
-   "71706c54e3890e54e5f34fea44ce2e460e2b58c6fd4cc5541aa881cca4871d5e"
+   "069d9de45a66490bcbf9e51ff6aeab470d9c358fd7a837f2252d2b9a7464e6f2"
   ],
   "terms_urls": [
    "https://www.rackroomshoes.com/terms"
@@ -12833,7 +12787,7 @@
   "robots_sha": "d1d3750c1396cf309405ad9f4a33f38a632d8125505aa842986c81241a89a07d",
   "stance": "none",
   "terms_sha": [
-   "695b247345f1d688e29ca9b7b2f259a7caa3d12c258f1ff2ad9c1aaf6aab5a55"
+   "ec8743c6cf557e3f91ce80c383cefa9889f6780149fe16190dc73c37e3c3aff5"
   ],
   "terms_urls": [
    "https://www.rallyhouse.com/terms-of-use"
@@ -12860,10 +12814,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "9410aacde4b0b38dea9f78fd4d5ea834675010877695dad3baf7f1c10cae75fb",
+  "robots_sha": "bdf51c66c0f77dbda1c865b6a3a7769800667a30361316b804784d60778fc79b",
   "stance": "none",
   "terms_sha": [
-   "2177a78f22e5d4a46b32f37d702810adb56d9ac85e5d985f8ac955169a2a437e"
+   "3ebc4a4f1c7a96c52304b90bd9ece0050ccee39c6927825b914b7aa2dde3578e"
   ],
   "terms_urls": [
    "https://www.rareseeds.com/pages/terms-of-service"
@@ -12893,7 +12847,7 @@
   "robots_sha": "d1eaf205f23c5aed5fd0670d3465c92d4e4652596c0083b1706af8cdcefdabda",
   "stance": "none",
   "terms_sha": [
-   "ded12ce4189ab3889f0f98ff77d97a7a4905bec725c60bdbc001afbf1373f5a5"
+   "cefff00f76807d83e2c02891a74b04f7d878160fc7e57ef627cd1e3b77b1bae6"
   ],
   "terms_urls": [
    "https://www.rcwilley.com/Terms"
@@ -12933,10 +12887,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "f9ee72df4f4ea650b013634e30d980ac1f7c2696df719be119ea71253a76965a",
+  "robots_sha": "de2ff01a1a0aff983910e25cab91d270e14dba3bf5752d8e483e598c4d86bd42",
   "stance": "none",
   "terms_sha": [
-   "c8a295c6e8b87dd20fd6c5fc5aefccf3368e40e88ef7d8240141aaeae9216c63"
+   "b5f16e1c97e9bf689eb65c3dd70ee9180b9ed3e732e9729b1a2118dc3abda980"
   ],
   "terms_urls": [
    "https://www.reebok.com/pages/terms-conditions"
@@ -12944,16 +12898,31 @@
  },
  "rei.com": {
   "evidence": {},
-  "features": null,
+  "features": {
+   "agent_allowlist": false,
+   "agent_ban": false,
+   "agent_human": false,
+   "agent_identify": false,
+   "agent_legacy": false,
+   "agent_liability": false,
+   "agent_rule": false,
+   "agent_signed": false,
+   "agent_thirdparty": false,
+   "ai_training_ban": false,
+   "auto_purchase_ban": false,
+   "automation_ban": true
+  },
   "robots": {
    "ChatGPT-User": true,
    "Claude-User": true,
    "Perplexity-User": true
   },
   "robots_sha": null,
-  "stance": null,
+  "stance": "none",
   "terms_sha": [],
-  "terms_urls": []
+  "terms_urls": [
+   "https://www.rei.com/legal/terms-of-use"
+  ]
  },
  "rentprogress.com": {
   "evidence": {},
@@ -13070,10 +13039,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "2ab993f71e79991a52bd68b862e7f57c8bf1fb497150608c6cf606a1572fd99f",
+  "robots_sha": "51d5e5881267bd6edd5a6f98a7ee7975ce29c70aa69345e15b24d77a05e69014",
   "stance": "none",
   "terms_sha": [
-   "665d80e214a504fdb119b0408c1e2cb1b2b2bcf43379338557d7224b279abeb1"
+   "c454adb9e8567f213314cc842a9910749e5f54a96cb12b51c795ab11e3509c38"
   ],
   "terms_urls": [
    "https://www.retro-stage.com/pages/terms-and-conditions"
@@ -13131,7 +13100,7 @@
   "robots_sha": "8d4c1337e5bddb605b5ccb758beac44f2a0d5c9781b0e6f275d4188bb6bed4dd",
   "stance": "none",
   "terms_sha": [
-   "061ba1463980f263d3c27af732427ace996fdc8c2d42129fe0eddea9e8b83b90"
+   "64da4a8530b25dd1899d85fa7643e600bbf1a6a83ffb7ccbd794638a9246beb4"
   ],
   "terms_urls": [
    "https://www.revzilla.com/customer-service-terms-and-conditions"
@@ -13171,11 +13140,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "fb70a75d1090e1be6fb7b559db3c3b6d0aa4fe9ae3d8eab17f36b619fa59d0c7",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "5558fc48e61ece27f3a837c46b76b136e8d24dc4fd64e828e27a92f7d81faf39"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://rickyandthebossman.com/policies/terms-of-service"
   ]
@@ -13234,7 +13201,7 @@
   "robots_sha": "9f221147f4ef5e3f38682efb7ff9d94678ad2be0af2338f4804eaf7f3cb40d21",
   "stance": "none",
   "terms_sha": [
-   "cb9a0a517542d11c4c227b3b2146c5407393ee1cacaf557588544f8d4d878a3f"
+   "c8a2a3bd0aae66da5cba3042acc27d6a049b5da1cec1c0f93801a96b43cc4f74"
   ],
   "terms_urls": [
    "https://riteaid.com/terms"
@@ -13264,7 +13231,7 @@
   "robots_sha": "22f12adc00911ad4d0f49328aecad7ab6a32646c1f80fbcdc7aefeb20ea88e90",
   "stance": "none",
   "terms_sha": [
-   "a058d529f41f309a8c246966fc299d26164a201d53c331920be84aeb925f58dc"
+   "22f33cc810b7b002a3b9e38e50d03e31430d36854eefbc8e14965211bdf45d09"
   ],
   "terms_urls": [
    "https://ro.co/terms-of-use/"
@@ -13294,7 +13261,7 @@
   "robots_sha": "5b7eeddf9652ee617235b5aedc55fa6bceb8a18b605675f4eb93433c71ef90e4",
   "stance": "none",
   "terms_sha": [
-   "58d28ac9023680c50144009fe689795f57fbeafc971b6eb516375ab29b1fc6ab"
+   "067670645dc68e92ccaf04e4be3e3a904c34acfeb2c51b9e9168c814c8c5734f"
   ],
   "terms_urls": [
    "https://www.roamans.com/c/terms-of-use-ca.html"
@@ -13338,11 +13305,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "a081c46dc054cbc1ff3521625bd4e4f05b7fbb8343e3248ca87087da501c6629",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "a4da5c6d84234cbe3612707df9b30483017731f8a34f19b8e163136a6d710795"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.rockstaroriginal.com/policies/terms-of-service"
   ]
@@ -13371,8 +13336,8 @@
   "robots_sha": "280f240a6c6ec1efb31dbddc49ee31201524b901d6638a80eea2dda73b96d81b",
   "stance": "none",
   "terms_sha": [
-   "2a9601e2b82a7095009f4c7da769abbd146064102c3cc86b31e98923fe1a30db",
-   "f3f8295127e3925bbc5ab14ee2abd839cc03c2081865560566a58e9cda254f61"
+   "a6a92e1a78dfce498620089df7908d2c9c43386213219dfe97f0cb3533c18e72",
+   "f303332dd70f5c08c3f10592d7bc88b95ae673706e7b7a1d6565386430355696"
   ],
   "terms_urls": [
    "https://www.roomandboard.com/terms-of-sale",
@@ -13430,10 +13395,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "791929078c51a3bfe73a8689620265a3bc8b8ef02c3320080f0192097a19057a",
+  "robots_sha": "356c012b3595d63415b02897d333c0dfe20f343a6df6a1b916734e22157be9aa",
   "stance": "none",
   "terms_sha": [
-   "b5217d82822f77848d6ee738805a8d8da781ef1d9ac935f7b5253c74aca151c9"
+   "1d6aef0d817abd5038d9a6e0915dc7b23b81011eacd299ca6fcbc9bd08a34d48"
   ],
   "terms_urls": [
    "https://www.ross-simons.com/pages/messaging-terms"
@@ -13460,10 +13425,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "c4745b3c3a0762639729a8bf3d1d4fd342d5d88fc5d41e7833d1e58945336463",
+  "robots_sha": "420ffc135e963f0d825a50b2730e9083ed938f8fca4a13219ad7d0af011a7642",
   "stance": "none",
   "terms_sha": [
-   "cea00c1bc4536c3b63211831ae7c67545234121dc71d872f708eb1961247cb6d"
+   "5c053a5639a2bc6cd6981178acf606c347a52d2c588dedc29697146da93f2752"
   ],
   "terms_urls": [
    "https://rothys.com/policies/terms-of-service"
@@ -13490,11 +13455,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "15f9ba8d7bb1e48a1f6460bcd7f439609bf871bb2f35f47eed8e6d7d129fed7f",
+  "robots_sha": "60d9ca27a8abd5a97218ff62817f6e9ffed86d1857460416ca61bded8b22ee96",
   "stance": "none",
-  "terms_sha": [
-   "a1ec8bf44fdfbe343f4f5d2c4591f0cd7e1568f9531afc71ce3f5ff58a1310ef"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.rudis.com/pages/terms-of-use"
   ]
@@ -13523,7 +13486,7 @@
   "robots_sha": "72b3b2d2a9313491beabd4948eee6b49b78f99ea0cdc38d45a7113cb43223845",
   "stance": "none",
   "terms_sha": [
-   "ba9de5e540f9b1c3b57090765e101389fbf20f047df94b8e8b69765ef3777e56"
+   "f1c656f0b6e09fd6021350eced5acf8fbbbde176e4c646aed61736c1a3e6f6bd"
   ],
   "terms_urls": [
    "https://rugs.com/terms-of-use"
@@ -13580,7 +13543,7 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "bd16f88ed285404638b7a3eb8c99d325b0dd19f107674c5482cc92e51c326f2c",
+  "robots_sha": "c062b70cc87d5749fcfde5c729cf4dd1a22740de16393b264ca99c9520bcaf68",
   "stance": "none",
   "terms_sha": [
    "557b85819b28b0c415996553ff538230896f9f2c0e05e1fcb7f080054f863c67"
@@ -13687,7 +13650,7 @@
   "robots_sha": "80390c198885257b93405282f7e67d8e0d06e658c131657f15c2c4515e7f9b73",
   "stance": "none",
   "terms_sha": [
-   "f4d12fd93dc63be8b30f57086f46915e447b56198c85f22ebe760912d73ab413"
+   "3486e4dfe74b4b4cc4816477292541f398aafc7cb0ca2ce18b5f2f6f593ef27e"
   ],
   "terms_urls": [
    "https://www.sallybeauty.com/about/terms-of-use/"
@@ -13755,7 +13718,7 @@
   "robots_sha": "91a2b5473a9729baa42bd58f8774d204a126e60821ef39c8d7b0f2df5f3b0e31",
   "stance": "none",
   "terms_sha": [
-   "055dc00fb4fa4bcf5e269b62a3142e1139439935ba5786528a3fe157f0cebbe5"
+   "5c12cc6a5d7059358a25ea6df6096fa664ba3a9f6fdfd992b43c8ed133ed7e74"
   ],
   "terms_urls": [
    "https://www.samsung.com/us/common/legal/"
@@ -13782,11 +13745,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "5fd83fe43182dbb57a98c4a300770e293b225498c7f81ad5df2bf8b1c23bf029",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "9adfbab15400948d6db136221e94bacc5da912eb33a000b8250b82d4267859a2"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.scentsplit.com/policies/terms-of-service"
   ]
@@ -13880,7 +13841,7 @@
   "robots_sha": "1c73711f8ac162513ff10e4c8cba7e27ba3b44b3be68d1c1a43d0196a83849fb",
   "stance": "mention",
   "terms_sha": [
-   "5b5966063bcb0ed6447848dc75bf4c9417e6bd2eef4ed519854bd4dc7490c514"
+   "835b686e763d13aa7f6248d68036bd05710beea1849d751ffe9d3aca610f5a3b"
   ],
   "terms_urls": [
    "https://sdbullion.com/terms-use"
@@ -13907,11 +13868,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "6efd04c13ae3671c394235f651cc858c13d03f8a6993c3fb80f28b9898ebacb2",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "b83901db29779dad5d2d84e13b887c80dac8d87ca12e3fee51d14f7c3ac0e13f"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://secretlab.co/pages/terms-and-conditions"
   ]
@@ -13989,10 +13948,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "205468a7a13b26b251ca20ddec2af7464f2e9226328a4b0d20663538ac7f4dad",
+  "robots_sha": "4bbd8a24401016c8b36e12a7531739e5f2a98dc00e95c8bed85bea046e70fa06",
   "stance": "none",
   "terms_sha": [
-   "70c93e082b03fc48be6e8a64a99461e14b8315bb0aea19b48930c3969c880dfd"
+   "80eb8b6c05b9385715408a9ab5557e9f19a8ac7bffda01f246272c4486025f48"
   ],
   "terms_urls": [
    "https://www.shapellx.com/pages/terms-of-service"
@@ -14022,7 +13981,7 @@
   "robots_sha": "387cbe52bb83f2566b54affc1304da19377404642fabdbfa96d094acf6cffbb9",
   "stance": "none",
   "terms_sha": [
-   "35e7ae02f8fe7ce125e9513a42e6cc007e2b854bf6c501a4462dfe840ab6ff31"
+   "bf8c3e107a3a8c80fa3f4043ff41700efad6666d80bc3e9ee79d31f1740c2b33"
   ],
   "terms_urls": [
    "https://shapermint.com/pages/shapermint-terms-and-conditions"
@@ -14049,11 +14008,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "03fdc70a58434328deb4d236b5e6dc91c9fdc64bfb9e60dbddc6b51afe11c155",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "88588c71d9224e61b171e7fcb5fecc83bcc8a163b4440030793ca775f37cd92d"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://sharkrobot.com/pages/conditions"
   ]
@@ -14122,10 +14079,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "403491b7aa5e47cdce9dad1037685848d432df1934c464617bc2e1ea84185912",
+  "robots_sha": "368de09d8668a01ea5752afff177becad33a1c439262b69bccbccefc3dad9b9c",
   "stance": "none",
   "terms_sha": [
-   "a1ed90f9d69a7483ca2b7a3b0590f896683db3cba8f4e1e13dd1861cafa3b19f"
+   "99e2a1b00b7483a390cb7b7b5c476df25f33acec57b56b678c2fb215fd34f6c0"
   ],
   "terms_urls": [
    "https://www.shoebacca.com/pages/terms-conditions"
@@ -14181,7 +14138,7 @@
   "robots_sha": "4c9fdb966f2f01681930487890ae19154df116f7e9e2cfafb6e941d3e52b3286",
   "stance": "none",
   "terms_sha": [
-   "fe99b85ef8d2b457c19c637b3c3a10a83bb981b05cc8ae989a1a52303bd5933a"
+   "9d207ce238250109a86976ff2c2837b997cb43fa6d0ebe5dcc04c62f1335a3ad"
   ],
   "terms_urls": [
    "https://www.shoeshowmega.com/terms-of-use/terms-of-use-shoe-show.html"
@@ -14245,11 +14202,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "4b92018d171e24ae4b0fff00c5837c544ce95078799c09a5b0fe392f5cf768fe",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "2762be3b66dab25ad3147e4ab74b092dcfc7853568609d93c7ac11567ebe4359"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://shop.civilclothing.com/pages/terms-conditions"
   ]
@@ -14288,10 +14243,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "3c87d5f10448e7e0545e9b6e09eba67d124beadfe4514bcb580ecbf49e93c0a3",
+  "robots_sha": "961717253fd13009c389c4ab03a56ccfa0805555d943148128b5dfbe21e09ddc",
   "stance": "none",
   "terms_sha": [
-   "8756a4ad09441253b44674a93d69cd4f166528ebf1b466954e889bf22854555c"
+   "098cc684befc21dff53cf628fbf83c4c2822e4158d79333963d61b6693e29a7f"
   ],
   "terms_urls": [
    "https://shop.luvmehair.com/#erid52335753"
@@ -14353,11 +14308,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "12777880cb3ea278ff602b63374a5cd11ffa26249178b4ed4e2f39125f566c04",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "120a306d34c83f2375a3d61db0fc81f8193ecb2bfe3bda87871f2a638da8df02"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://shopakira.com/policies/terms-of-service"
   ]
@@ -14386,7 +14339,7 @@
   "robots_sha": "75d90b4d1140e43c4cf042e5c550abc3fa45342cb99fa4a60a7840a2698168a7",
   "stance": "none",
   "terms_sha": [
-   "b3c3df768eb39d634731c5f6846dad7b4e9108c088c1116969506ddbe3275683"
+   "cc8a529d20f39b37a904f14dcb063548894c168cda1430d3b0f72b7a0cc241c4"
   ],
   "terms_urls": [
    "https://www.shopbop.com/ci/v2/conditions_of_use.html"
@@ -14413,10 +14366,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "2293fabfeb0176209144a5b1a6ae3d6b8d9b76f74151f48372a69f17e22a717e",
+  "robots_sha": "4d9332085bdd43d01bc9b54583f37c67a7f0af7769a6ae88995151575e961fb5",
   "stance": "none",
   "terms_sha": [
-   "4ade26d8b632d1ad05ecaa11e7d5e1b9140fa0e56b39cd550261401ac6b986eb"
+   "0e9e281cc2a3eda58a3978fd23b10a18b333324529800552e0a5e8a424f31c87"
   ],
   "terms_urls": [
    "https://www.shopcoveusa.com/policies/terms-of-service"
@@ -14475,11 +14428,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "28e903010f0bddfc388a1584463ec7f666ad59e0223e7e16bbc50aa83cda215e",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "ed961274e06db96f0f1cf3a49abe1ef9796d0190e5c2bd93e83d140b3ce5a46c"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://shopmicas.com/pages/terms-of-use"
   ]
@@ -14505,11 +14456,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "83106b61e01dfa30882cf61ac5e62bf1073893ad13311af63b11490830d99a39",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "f97576db036d6c1f35e29e907a06b9edcb4b18680d4b9b3234520631a1621d2b"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.shopmissa.com/pages/terms-conditions"
   ]
@@ -14535,10 +14484,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "6f815f75bff86ebdfe7e9f93f419b1243411337b9bb4210e31dd746273405ccb",
+  "robots_sha": "9f35822684f4f7c28040c73ecad81b71ee55582c96d778f1c5c8add4a13b79eb",
   "stance": "none",
   "terms_sha": [
-   "ba8280b1f2559c97a9cc9d12f46c23548e9f16d973189a64d61d5531bf2568b6"
+   "82e051e8b575e8a5b5a63fffec01e6849dc7f31b71a9795858d2d2a1f08fb70c"
   ],
   "terms_urls": [
    "https://shopmoco.com/policies/terms-of-service"
@@ -14565,10 +14514,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "d5d734586ba63fb9271eac971c06e200d7c904ebfd027512f9d88ee6fb6c5511",
+  "robots_sha": "97cb948af54430cbc80e1e50fd995258fbf1afd272927705e69d0f2feacf218d",
   "stance": "none",
   "terms_sha": [
-   "4abbcd209a17a75ed8d39e22fc108b6e093b67f3c117ccb6a536fffc9ab4363b"
+   "52b63f37922f9e3582b721bfd5a858785a2060e24514df9299f55f46ad383cad"
   ],
   "terms_urls": [
    "https://shopuniversal.com/pages/terms-of-use"
@@ -14595,11 +14544,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "8af18f6d8910b2fd7bd2436025859f550d56e20632e05b8ea768ad791a43991f",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "5e9903352cd823b43ce49ea9ebefcea4c5f191f26af02baa1c918a3f1e2afecc"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.shopwss.com/pages/terms-of-use"
   ]
@@ -14658,7 +14605,7 @@
   "robots_sha": "7cbe3b6cb6407c102f3e64d2a0343953040c40948d439f48fe862fd14288abed",
   "stance": "none",
   "terms_sha": [
-   "4e82c632f2b495b81b0325d15ed64d09ffa396266f7646d555fcf0519b92c2ae"
+   "f3549f91e92943c1245252bb51dfa1b6fa8fa4d0264f957ce622bbda149111f8"
   ],
   "terms_urls": [
    "https://www.sideshow.com/terms?ref=footer_terms-conditions"
@@ -14751,7 +14698,7 @@
   "robots_sha": "bc0655aa2ff6975a675357032e7791a99a3410ccf4b2610b7061a2490419ec61",
   "stance": "none",
   "terms_sha": [
-   "767b5bf08960ba488ee021f9f8b4a31414bd998f1b1e0c6b33cbc7f2d532c07f"
+   "106036e26b35c405a1bd51a21960f53111de11c50fce9f92cc9fbb58f581bc50"
   ],
   "terms_urls": [
    "https://simplicity.com/terms-of-use/"
@@ -14794,7 +14741,7 @@
   "robots_sha": "3e8a2aca8f3cb609669ec213f77da2cf296ff27742d0b64577b0b8eb9496130f",
   "stance": "none",
   "terms_sha": [
-   "88ac3c56dcef0eeeae4f36c18e2c9efa68cb18e049282d74fc30784645bf1ac5"
+   "3c52ace98d0ef41a3c43f2a29bc20ffda5a4bb7b1adc3bde0d3005db28f7aba6"
   ],
   "terms_urls": [
    "https://skims.com/pages/terms"
@@ -14834,7 +14781,7 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "1927c192a8990433e495f50eef825f01eeda16943f24ece936a6be6f6852cc67",
+  "robots_sha": "5c717eb33c2c249a3e8e8012c6bad7fa62a1232d9a36c6f068ea1e5860508344",
   "stance": "none",
   "terms_sha": [
    "a62fc3b7950ce8b9d5ed478c65d80d637ce5fc41fc588aa02912386c83eb604e"
@@ -14864,11 +14811,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "5f1afdb6edcea2564e164e6d91767e9977dab6797858937ad28d7a70a4d1d480",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "39f301391f42771b1546b4b8aa79bdebf220cb3279d8367518fd2661c8f9aab9"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://smooche.com/pages/terms-of-service"
   ]
@@ -14894,10 +14839,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "65f0e0a2c00c0d8a40e2c72ac9425e57cec681edce3a99b1ededb0d6699f46df",
+  "robots_sha": "b8e25392cca05923b4064aaac4aafec55879d05a56edf7062591c6c77246738c",
   "stance": "none",
   "terms_sha": [
-   "8db7be3b03925515ecf8145d70ad2bc9a7bd00f1ce70669fad27e2177f05f54e"
+   "4244a154681b1c41e6fe363d8b2ad6d469f50d4812a625a6984c49417d3dca49"
   ],
   "terms_urls": [
    "https://snagtights.us/policies/terms-of-service"
@@ -14927,7 +14872,7 @@
   "robots_sha": "e97ebe419349524bf95c7c014a5a1ecab1917138e49f046602f12a2b2b6be109",
   "stance": "none",
   "terms_sha": [
-   "90a2d157e72150a899eed835257ec2b1eb9c5aefe1e7100823cc39ece1d387ad"
+   "6fd61a506a9a53606954bca403e802c1a0459b5227864d4e361546d25b23383a"
   ],
   "terms_urls": [
    "https://www.snapfish.com/home"
@@ -14954,10 +14899,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "81c760ba700e3533b15a5106f660124e539997c57be8c8ee6c5b4c394bc21078",
+  "robots_sha": "fb3d08dd8f99c85dcad7342c7ca5ae92642703f35abe7ca1d048bd08954fb21e",
   "stance": "none",
   "terms_sha": [
-   "765d2efb675b26d0c022ee4d4a65090b7736d04f83ff6322f808e0750a98d161"
+   "0bf1984b6a8f4698b7ad8665067989d79707e3eccd945f4ba0b4db3543e8e444"
   ],
   "terms_urls": [
    "https://www.softminkyblankets.com/policies/terms-of-service"
@@ -14984,10 +14929,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "cea77c3b58939df07f741f059993dce567edab170ea12f5f6f3bd763f4648f73",
+  "robots_sha": "f56c78c2cefcdbd77c48ccc8c78cdc1524445bd67dc51c41239753d0487769e7",
   "stance": "none",
   "terms_sha": [
-   "92162004141c57b11ae1c2af70436cbf66d7b13c38833bd49f8735bcf083149b"
+   "335f49d3a3a68adc34e91f60bb36e072be636e761372539311cd05a110214939"
   ],
   "terms_urls": [
    "https://sofyre.com/policies/terms-of-service"
@@ -15014,10 +14959,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "494ce4e51d93e9ba8426b70206a989d711e5eaa3dcb3d4609c65e5c30b18d782",
+  "robots_sha": "dfb866d305917ceaa24b076296d1444c3300c2f0af03bfb537e7043842b27ef2",
   "stance": "none",
   "terms_sha": [
-   "391055386a361f7a0baa84cac18742ccd24cf3f3b4682213dcb5d38640321b1f"
+   "f5b7c88617f4b0d0180f02de5d8ea402be1e1cf42a3988c396e5ba3059238a82"
   ],
   "terms_urls": [
    "https://www.sperry.com/policies/terms-of-service"
@@ -15047,7 +14992,7 @@
   "robots_sha": "ee229acfccd20b6dceaaffd363c912a3ad4db6233f83f2e91cc71a1ca79f1c8a",
   "stance": "none",
   "terms_sha": [
-   "d13ed888ead128994c09ffd98ddd3012e765e5e95e5e0e54ec61a06381d97998"
+   "6f7f60c22f5fe086672bc4cca0b9ba7d36ce75c34137da267e1b7f69ded6f154"
   ],
   "terms_urls": [
    "https://www.sportsmans.com/terms-of-use"
@@ -15077,7 +15022,7 @@
   "robots_sha": "aeb71d45d3cb97e2eda724f11634b450e0f440ee350be4487dbf3815b16f5339",
   "stance": "none",
   "terms_sha": [
-   "a79fa6e09b8c05e612ae8c2cbaa9d7cec157a08dfef0c5fa13d903b1d000792d"
+   "248d52b7f75b5ec3308b7c30fca110caec8e0ffee5bb0275f2c6c28889649142"
   ],
   "terms_urls": [
    "https://www.spypoint.com/us/en/terms-of-service.html"
@@ -15107,7 +15052,7 @@
   "robots_sha": "7fa638b4028a50d503304cf33461506de7b6b67f262b59eb6d737be6240a75f4",
   "stance": "none",
   "terms_sha": [
-   "c526b4ec48938e9370fc4b76471bc1185300b3b072c8e3a2c907cf90a704c9a5"
+   "e079926e1f37bc59b3cf0345e4a2bda4c5badd9cbad41c0ef499c1be506fd08d"
   ],
   "terms_urls": [
    "https://squareup.com/us/en/legal/general/sqchecking-tos"
@@ -15134,11 +15079,11 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "20bfa1171679d603fb301c8f5c42d915b46ed2de38a24f4d346b7e0efcde7a22",
+  "robots_sha": "72947ecdb4a85c5a3f8b32ad017e845a24e380291dcb1aa7b9253fe5dcbf926a",
   "stance": "none",
   "terms_sha": [
-   "5b661cd1bb32d7a4a88390fe287eed44016c26dcbe2cb2b0cf93d2fd085c80be",
-   "7e1a0572ddbf4f53c5605d099a61a4d20c0db854f4c7b7ae60db7feea4635eb8"
+   "3974cc5687bb605e05b5147b4ef202415a3b41a438fca0c77d02f7bd4d8833b3",
+   "9e09439527bd9f98eb87649a14123974b14d2fe085933ece2f7bd2dfb6cd2ec8"
   ],
   "terms_urls": [
    "https://www.stanley1913.com/pages/terms-of-service",
@@ -15169,7 +15114,7 @@
   "robots_sha": "e75963ce6b237aabd325a18cb8625b41947be70a5f23d2a2753d934b592417b9",
   "stance": "none",
   "terms_sha": [
-   "2083993d4d7b448c49ccc89376fee9dc3cd462c5db300a777718f479254e33dc"
+   "4dcf126405a7ef8399fa00a63dee9984b8f8e9c03ede3810ef322a0eb2792516"
   ],
   "terms_urls": [
    "https://www.staples.com/hc?id=52e40651-0852-4ad7-a532-45017c287d50"
@@ -15209,10 +15154,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "b086c0e4653252b79e266ff60898b1b19cb211e105c9897427b3642a01099307",
+  "robots_sha": "5b3b28bb3c0f8cee250d6f0cb6eb76af8b6e1b224bbcfdd13aaade64fcd56e81",
   "stance": "none",
   "terms_sha": [
-   "6d8234cef952fc0704cbef3372563a22bc760661e82b4cfd0fe17a34e87b7235"
+   "b2aa8712ccc242a9b3d6628253aaf3a26e562d74e64d6d6a4028db5f8642a7c7"
   ],
   "terms_urls": [
    "https://www.steady-hands.com/policies/terms-of-service"
@@ -15239,11 +15184,11 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "e7412b08296061959708372f42d6b569632cc3deac171d897d55873d4149512d",
+  "robots_sha": "bd7a3392d0378f2ed7bed589601fbe207d540dafb243de073850ed8d81948be1",
   "stance": "none",
   "terms_sha": [
-   "05b783aee6762dc96d3aa6378f90902730a2309260419c70dd208565d8d34f0b",
-   "76708ce93bfcf49e27794bbb5e82110ae33d0581c6311d2cb8cf3c94606035d3"
+   "5c7291647dd5a915a6f8d1b1233d4e3579887f41c06c464299772eca98820cb3",
+   "b8051b5b23f8a06190e4fe6c23553e7e70e759968ac8b6b8b90e38bdccd8bc37"
   ],
   "terms_urls": [
    "https://www.stevemadden.com/pages/terms-of-sale-1",
@@ -15360,7 +15305,7 @@
   "robots_sha": "2a5ccddb84a3e3c5328684959e70d4007aba69af042153b581a8a8c3f11f16c6",
   "stance": "none",
   "terms_sha": [
-   "2c58d237479d293bc1fea7a9f7c4b78594dbd7576366eeb23a27b48aa4f6ffd6"
+   "f3a6906bed2275359c4289fac7363c9d6ed79685eae38410e9ca5d3a47a356ba"
   ],
   "terms_urls": [
    "https://www.stussy.com/pages/legal"
@@ -15417,10 +15362,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "5749b8b93b5b8769e284ed53395769228222294fb5b76da337eec36e9ff270df",
+  "robots_sha": "8cf365be3b6366931727e270e3e36f05a3d689be50d7f53dfc5badf22958cd53",
   "stance": "none",
   "terms_sha": [
-   "ff36d730189ae879ed473a3d597caecc978b2727c7dd8d8195ba915796879780"
+   "7d376308dcfba64a58d03c0bef45ba00de6183437325313d6945f1cc2bc122cb"
   ],
   "terms_urls": [
    "https://www.swansonvitamins.com/policies/terms-of-service"
@@ -15447,10 +15392,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "0b18a347281cb9cff6dd432277a43781ff0ae604c9506a2caa18d43c8315dc82",
+  "robots_sha": "ac3d20adac71b7a0fac6171ce41bc9943e7421415881e29f0689befa3f696fef",
   "stance": "none",
   "terms_sha": [
-   "488decf3b8320d1f908361f4d9ec1ebf8790492ac2b2a21e437593455f84442e"
+   "ec7fd125402383a712ee4d2f7530b4e142b200db2b72a7bdc0b53892f3b828e5"
   ],
   "terms_urls": [
    "https://www.swimoutlet.com/pages/terms-of-use/"
@@ -15484,7 +15429,7 @@
   "robots_sha": "a2874828e786a68954801404402ec044095250f243d3a58bd1b07f53489f38ce",
   "stance": "none",
   "terms_sha": [
-   "7a66ffdda54db9082a752c1b0250545c44fdc9f824136f24185832c10e135b7b"
+   "e07850854e382d95e1277b079b4ccc7bd7e0aa16d76db44afe6b2277803ba47f"
   ],
   "terms_urls": [
    "https://tableclothsfactory.com/pages/terms-conditions"
@@ -15539,10 +15484,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "09e7997ab896fafbe67bf672f4417f3b594adfecf593db2c6e7c7fa070adc277",
+  "robots_sha": "41104e0cb05634c59335649ec0a8eaca4df76dc559e6b19629bbaa440e89ca1d",
   "stance": "none",
   "terms_sha": [
-   "dca1a94327ae0dfab913aae897546fa15a4c3e38a70a7148fbcfbf78bc038c5b"
+   "5d782f57648d98fe536052479703e94b6f45767bf6a8d9f762ba23f3b725e8cf"
   ],
   "terms_urls": [
    "https://tandyleather.com/policies/terms-of-service"
@@ -15648,10 +15593,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "8772180109ba70a3eb2d0868d2a2244b3363c468cee2278cff8c2990ab794dd0",
+  "robots_sha": null,
   "stance": "none",
   "terms_sha": [
-   "b0f8ae452bb5ba0cb52b5421d7301db0b16a5acd6ecd6ffe6d8a55207ff3ecd5"
+   "ddb936fc9bf89d008e68b4eba327c1cab673e9a7579a5d49827ec5dad18fc32e"
   ],
   "terms_urls": [
    "https://www.targetsportsusa.com/pages/terms-conditions"
@@ -15678,10 +15623,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "4832bddf648642a6a0d4264d10adf26a9236a66f0bfc4f912880fb3bf8f8e23d",
+  "robots_sha": null,
   "stance": "none",
   "terms_sha": [
-   "8769d4f3e6cb41fe4a619994c3653d3e96fd958566c51b499ef281be2e960fd9"
+   "a19d12e46efac38b2815e63fe09b42d07252b545e79e58d72bf3003947bce4e9"
   ],
   "terms_urls": [
    "https://tartecosmetics.com/pages/terms-conditions"
@@ -15711,24 +15656,51 @@
   "robots_sha": "c255431f856e94d0a0193f236059d5db1a2aefa1f5692261955e5466863bee0c",
   "stance": "none",
   "terms_sha": [
-   "052080474bdcf00605786a979dc96a0c1645da0af8d8d2f8808b5457324be807"
+   "be68253f9d9c4ee8ed4591929850f4c2c606868c58a216dcc186a706db892bd0"
   ],
   "terms_urls": [
    "https://www.teacherspayteachers.com/Terms-of-Service"
   ]
  },
  "temu.com": {
-  "evidence": {},
-  "features": null,
+  "evidence": {
+   "agent_human": [
+    "(13) access, interact with, or use any features of the Services (including but not limited to ordering, payments, promotions, rewards, or account management) through any automated, programmatic, or non-human means (including but not limited to buy-for-me agents, large language model-driven bots, or any end-to-end flow that attempts to place orders without human review) where such use interferes with, circumvents, or undermines Temu\u2019s technical measures, security controls, or the intended operation of the Services, except as expressly permitted by Temu;"
+   ],
+   "agent_rule": [
+    "(13) access, interact with, or use any features of the Services (including but not limited to ordering, payments, promotions, rewards, or account management) through any automated, programmatic, or non-human means (including but not limited to buy-for-me agents, large language model-driven bots, or any end-to-end flow that attempts to place orders without human review) where such use interferes with, circumvents, or undermines Temu\u2019s technical measures, security controls, or the intended operation of the Services, except as expressly permitted by Temu;"
+   ],
+   "agent_thirdparty": [
+    "(13) access, interact with, or use any features of the Services (including but not limited to ordering, payments, promotions, rewards, or account management) through any automated, programmatic, or non-human means (including but not limited to buy-for-me agents, large language model-driven bots, or any end-to-end flow that attempts to place orders without human review) where such use interferes with, circumvents, or undermines Temu\u2019s technical measures, security controls, or the intended operation of the Services, except as expressly permitted by Temu;"
+   ]
+  },
+  "features": {
+   "agent_allowlist": false,
+   "agent_ban": false,
+   "agent_human": true,
+   "agent_identify": false,
+   "agent_legacy": false,
+   "agent_liability": false,
+   "agent_rule": true,
+   "agent_signed": false,
+   "agent_thirdparty": true,
+   "ai_training_ban": false,
+   "auto_purchase_ban": true,
+   "automation_ban": true
+  },
   "robots": {
    "ChatGPT-User": true,
    "Claude-User": true,
    "Perplexity-User": true
   },
   "robots_sha": "e6791399506405731bf4f737044195aee793aa81d5c17e12f7a79d82c0b3d8b8",
-  "stance": null,
-  "terms_sha": [],
-  "terms_urls": []
+  "stance": "mention",
+  "terms_sha": [
+   "3c3174f1a60773ff437af9305fdacb34005015eeb9a001537615d7078acf4898"
+  ],
+  "terms_urls": [
+   "https://www.temu.com/terms-of-use.html"
+  ]
  },
  "theanimalrescuesite.com": {
   "evidence": {},
@@ -15751,10 +15723,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "70c67cfe9f88c5b31ecdcadf72cbf37b54639156315eb4d9001ff1f0af7a9519",
+  "robots_sha": "bd46e5ebf8dcbbb79d26fa58b7a6ced9818d0dbac641893d23075aedf1575251",
   "stance": "none",
   "terms_sha": [
-   "17fba4e86667671f44d26cec0891c8aa738594165bd5f47c5927866605d0d6f2"
+   "dbf9ddf0ccdff6c670395db5a35a4e994ff7ed4a8a3959712008d2fe9c174b06"
   ],
   "terms_urls": [
    "https://theanimalrescuesite.com/#erid38326924"
@@ -15781,11 +15753,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "837f3eb14678593aa96b690fe3221adcec637fad14ed48e9a66ff9e535f5bbfc",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "a8d5a9b23a3b9d57c00c77ba1a1969e57203b66080f90ab998ad885959cf3e69"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://thecommense.com/pages/terms-and-conditions"
   ]
@@ -15814,7 +15784,7 @@
   "robots_sha": "f42503638debafd42ea3416d14e297c0f70ce78a184331f587ffd2f7ad40117e",
   "stance": "none",
   "terms_sha": [
-   "4572b2f283c75ac2e0c1f5315c334aa4c682301c0ae83eb17bb533e4ae972908"
+   "91c424063b44d4b7084299cdccc96e8dec3510346116c3eda96126f4ac216de7"
   ],
   "terms_urls": [
    "https://www.themediterraneandish.com/terms-of-use/"
@@ -15883,7 +15853,7 @@
   "robots_sha": "9d8c330645b6859fc5f6efd463f82dc18ec3a779e400757d9d54237019e16252",
   "stance": "mention",
   "terms_sha": [
-   "48462d580ae78a661f84bddb8145b57c164bbe13814383f7f999f1babd724ea5"
+   "bcfd7c0d0f530a829967116e0303b08029bfeb24ce835124ea73c42dc4af0b7e"
   ],
   "terms_urls": [
    "https://www.thorne.com/terms-of-use"
@@ -15910,7 +15880,7 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "e978d8923a4f399ca8f7443e370d736082893721ae27e5237fcbe4713f8ee487",
+  "robots_sha": "fe5087e69cfdeac3920a37aef1cbade998204fae04a6706d2aface143c2f5099",
   "stance": "none",
   "terms_sha": [
    "e4eab00c6fa7196a570da0d3571cddfbe1470cfd07f38ff8fd5ebe08e5bcfa36"
@@ -15940,11 +15910,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "187f23deed030980c2aa6d4d676458a62172da9c5bde97a42ab52cf9fd82875e",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "2c23e63a52b8456b094904d6fa8d9fe0cf0f1c41a75ff7cd28fee62f759eca29"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://thrivecausemetics.com/pages/terms-of-use"
   ]
@@ -16000,10 +15968,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "d67eaed6f1b362706f2aae7749aa1912e7f30f03be69c78265723f68d436950b",
+  "robots_sha": "4adb495a1c07bd17662bdd1105684a314077af80e91996cec5d01cb9a419e920",
   "stance": "none",
   "terms_sha": [
-   "382bc2c43100792849e6d704bd0023a8f2e7b919d9a8860be2a6622375aa01f8"
+   "48d0cb4811c999354ba8d128e085d776db8c5df00be75b62399f86a8b160a1f3"
   ],
   "terms_urls": [
    "https://thursdayboots.com/pages/terms-of-service"
@@ -16033,7 +16001,7 @@
   "robots_sha": "d5c37a667ae6ffebfc8b608f14981416018a439b8bb7ff6d9b4966c99473082c",
   "stance": "none",
   "terms_sha": [
-   "e6adb09e302d80117d624b01c2176a8d67b2bb82612c773b7b52d7f1e0caf235"
+   "a1f9033d08383c194897875df5c2f38a00730c2c0be2f8508d460977e2d4c9ee"
   ],
   "terms_urls": [
    "https://www.tilebar.com/terms-conditions?footer"
@@ -16060,11 +16028,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "164fa86f17cbf686ad73a62775625c30e0110ea84c34f6c57a2062eee605c359",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "f40eea49f6ea1440c9f8c2e0d650b33d295a909532b682be5226452efd20c655"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.time4learning.com/policies/terms-of-service"
   ]
@@ -16106,7 +16072,7 @@
   "robots_sha": "38415808f3ce72c58c0934db0ed6831cc28cb3e2706cf686aa3e1289ee279760",
   "stance": "none",
   "terms_sha": [
-   "05918ab89b42f63b8ee4df835afbc90c47fb12db3fc3051994ac688ee97802d3"
+   "9b915d23f19439e7dc7efd29e3f628ad4980110591d1d53c2b52e61343e77e9a"
   ],
   "terms_urls": [
    "https://www.tires-easy.com/terms"
@@ -16146,10 +16112,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "1927f9cfccd958c26773c37b6658eb33d01b4209a56d9bda7514e2a7c929d614",
+  "robots_sha": "4e614f23ccf216d13742525d89064377a4e7f97aa3cd3c72c384780cd7cfaab2",
   "stance": "none",
   "terms_sha": [
-   "df6ae30a2b8d313b3695d0d3f472bbcc0d267b6f5963106faf844076f0bd64ae"
+   "7eeb729d7aa132764be7aa1b20aa4a1d8dbc644c3dd3711c697285efb1619eb3"
   ],
   "terms_urls": [
    "https://tnuck.com/pages/terms-conditions"
@@ -16237,7 +16203,7 @@
   "robots_sha": "20f9ed6b5686a8c0065464a87b6a1caa59cc769516de1d03e4f8d7950751a169",
   "stance": "none",
   "terms_sha": [
-   "cc4c1aa814edfcdd2e8b93bebaef626d4df7ecccb2ef007f53e7e398c6968789"
+   "46151766e6d3788b3df5a27b4bb3d9a8f0cd6aac48e11a4ebe875d0a4ca69b4d"
   ],
   "terms_urls": [
    "https://www.trees.com/pages/terms-of-service"
@@ -16301,7 +16267,7 @@
   "robots_sha": "b1023cc677510e9dc06834df06905bd18938fc81d0415e906de03c857e403a27",
   "stance": "none",
   "terms_sha": [
-   "e07fda25191588d8132ea2716bfcda2f71a95712416aa5f32b710d279b83ed14"
+   "0231fa4dc064ae6fb0fec3c186ffe5457a1ca5e75a854ae624096bf48e248708"
   ],
   "terms_urls": [
    "https://www.intuit.com/legal/terms/en-us/turbotax/online-license/"
@@ -16328,7 +16294,7 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "3bdaa794423caef705a1af2c5d1adcc0a4498dbc1e89f138cec36f070f9a3eb7",
+  "robots_sha": "fbf6befa75189e2aecba41720faf51999e0c0eeaa22e767468567093b64bed3b",
   "stance": "none",
   "terms_sha": [
    "e26067a0e3b8dbea6e456cba5af1472536f157207346a973ce7011b96bd39c12"
@@ -16361,7 +16327,7 @@
   "robots_sha": "fbb1d3888bdcb3156ddc90ffd85538e0d7ae0d9a5de246052ff3bcde4906bfa9",
   "stance": "none",
   "terms_sha": [
-   "e5ab6acbe72149ad1f9e907d59e1f4e862932ca962c1be6a3e86ce947ab6210f"
+   "cf22c2f1fb390b19f18a04c78cd45944697971b74bd65ed2237a1312529af20d"
   ],
   "terms_urls": [
    "https://www.uline.com/Terms"
@@ -16388,10 +16354,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "cf07221a9c16991e338b71950e1ce37c0fec0a078eb0627cf0f7d2ac12d5d104",
+  "robots_sha": "f599567e81da6fa3fb3557333c7c283bdf7634ad9c0cca4a187ab4142007a5b7",
   "stance": "none",
   "terms_sha": [
-   "48e85ec08042a1d5150951d013cccf8398a2cc09c4f480e5f153dab2a6b37f81"
+   "292d144e7a99c051042c457d7b51c00788cbb8551117ab49071204d7ce44475c"
   ],
   "terms_urls": [
    "https://www.ulta.com/company/terms-and-conditions"
@@ -16418,7 +16384,7 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "e45771acb2298b4edc931ad1bb35c47e92951bf3333adb07d79e4e4929439e97",
+  "robots_sha": "bbde653a6017dbb798be26509dd7996372ecb21fa3de315f270520fe0c82fc8d",
   "stance": "none",
   "terms_sha": [
    "d3bb9f120df520fdb6078cbcf93ad5e5a605666099283a7c85470c6e1c817249"
@@ -16464,7 +16430,7 @@
   "robots_sha": "9b71bac39450734d56355ef4b028d45bb1e066b4f3eb95230e296a76702e9f02",
   "stance": "none",
   "terms_sha": [
-   "9fce2677afa12586f28197743408ba4b6206b126fe4bb9c5bfd1da2c1ffc54dc"
+   "e26907e18bf748530ebe533d7bc171ec3ce90072a8bb6af8451180247ee7b25a"
   ],
   "terms_urls": [
    "https://www.uniformadvantage.com/terms.html"
@@ -16577,10 +16543,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "416988f00002fbcdb648c9c81e225094e6221a60e294c0c91967f18f4e38498b",
+  "robots_sha": "71174043adb4863e14ae4ad6780adbed7ea719c57998e7db45464c1626f09e0a",
   "stance": "none",
   "terms_sha": [
-   "a3c3f34b2e833729a260935ab89c38077d1c60b37b8bb5af8c60275cd9eb993e"
+   "65ddd186cd5888cf6dd4e78340d0bec53a27e599a0262d2bd6d74430083f4f9c"
   ],
   "terms_urls": [
    "https://ask.dollarshaveclub.com/en-US/terms-of-service-195938"
@@ -16607,10 +16573,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "46d3af21e215cb4374624bee71343b34dae0822ed6efd7bbcd684c09b0baf803",
+  "robots_sha": "118dbd79e7f43c1d27ca8243a645463a0a7accd9c99a74b4b27af40d8de8ea85",
   "stance": "none",
   "terms_sha": [
-   "e0c8ebec9c407698be07b6be2f573b2f8f7d802e9ed0e4646f26a15ce2781084"
+   "8177decf81b3b26199a7a63465b213198cc6e46a3b38aaf8c5edc381eec3b7e1"
   ],
   "terms_urls": [
    "https://us.ecoflow.com/pages/terms-of-use"
@@ -16637,11 +16603,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "38b615fd8e775306312741bcb881c339b5b9e0c7fdaf25a2b730af25c900ddbb",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "acd0212dc711698f7d37be483767c24a79769ef33784ec32716c06c93da90581"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://us.killstar.com/pages/terms-and-conditions"
   ]
@@ -16667,12 +16631,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "a5660a05ab16b984b966addca28df1d3d08ab8309406a269cfb9982a00b98ea5",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "a9dd24276f41ef39521576bd945315210a6ab039954d309bc2ce46b6e4874d36",
-   "c0b20a707d72434fa699b379de4410f1fa1135cef742b4f3a5c9b49d9bbbc56f"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://us.princesspolly.com/pages/terms-of-sale",
    "https://us.princesspolly.com/pages/terms-of-use"
@@ -16739,7 +16700,7 @@
   "robots_sha": "543a068f904c6ad6aa1ed822061891e9b5dcd0b7d31159c458c1d015dc5bd482",
   "stance": "none",
   "terms_sha": [
-   "bc3110152e208ca674b685a00ba031e82b2c8be0fc2aad25e5ae59ce40ab1b9c"
+   "aef3a3dbdc9e3d441e882d30633716d8c59a37f46c46643057925ee5efa22ff4"
   ],
   "terms_urls": [
    "https://us.store.bambulab.com/pages/subscription-coupon-terms-and-conditions"
@@ -16856,10 +16817,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "e88ad726c8ac8b203ba4988c9568dca36be5694ccd2296ab81dc8e6bedcf7e51",
+  "robots_sha": "5dc40879006f6b2d1b4fcf2ed6521cb70417c63a4092a58fd1fa85b3d91951b4",
   "stance": "none",
   "terms_sha": [
-   "bbc0e2d09c286e77f0fddfe66662e2379369e630573437435d4959fb68f4dbf9"
+   "87455128015051ee1df4f0c30ea014519a5ae9e191f5a7f56c2e2f23fdc14471"
   ],
   "terms_urls": [
    "https://vapordna.com/policies/terms-of-service"
@@ -16886,11 +16847,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "71190ae66aee7b7bf306c40fb35114ae3ed99872b6a67f9ee04bc3addf7cf867",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "c99f5841ace243a8a970ba3b64595155f9e24f6147dc36f3288e5ae58c348a39"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://velvetcaviar.com/pages/terms-of-use"
   ]
@@ -16916,10 +16875,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "0b29a4525402757ddc5374562c6cce5aa1e709315f8eba93d05c0ff59f53fdfb",
+  "robots_sha": "487e14a8c1e3ad869c7992e22f7e6bc750223775a99650fca1a9221473dc6187",
   "stance": "none",
   "terms_sha": [
-   "401ed6528309386d61479044a282546950c5deb84e0116fb89a1efb06bf7dae7"
+   "bca4c0fb61501b0dc7f34d374b8d6749f997735036e49f98a519c6f7b115c097"
   ],
   "terms_urls": [
    "https://www.venus.com/policies/terms-of-service"
@@ -16946,10 +16905,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "ff8ab5b768a96190d38fa2c794d118510081f2a041d27b9f4b4ce925df2ceeb1",
+  "robots_sha": "df5a8110a1dcda7c11d3cfc58405a0084acf7b9a01076235ad40126dd4b54e47",
   "stance": "none",
   "terms_sha": [
-   "fb57e1e8ce6bf92d8ea406888f24a40b8d8074600ca161e898affbf3feb289a2"
+   "3acc49eb92b9c4fc74fbc5c634b0da6a206a9c45f8e4e2c7f50c7a57583cde7b"
   ],
   "terms_urls": [
    "https://verabradley.com/pages/terms-of-use"
@@ -16976,11 +16935,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "5c7218d1550b8826cd528b4941a6f67f8a90368152245d753098b48eadd36f0f",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "e4fadfadf3c047c27271d15d02ba30d68d5b24d03f47d244744ef98696650f0d"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://verabradleyoutlet.com/pages/terms-of-use"
   ]
@@ -17016,10 +16973,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "8c2d4362e01174b131c3dbe5b34a64df5f1e9e4544a779d964d21e3aff73bfda",
+  "robots_sha": "293f018e12c63d31bed573fc04e5cd3059fdbf14a59341443c59ea8cdcab3aa1",
   "stance": "permitted",
   "terms_sha": [
-   "bd76a46978dcfb78277f751b83cec1257f36fdc31b164608bffa83c104972e1d"
+   "8bfc33c22c1dc2b1dba7a083f61c4160d7f25c4acb33288988ddaca00ad6524a"
   ],
   "terms_urls": [
    "https://vercel.com/legal/terms"
@@ -17046,10 +17003,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "981c27e21040075dcb4d1d0fbdf6e441be0aee9e03e4c30058b1dfdb1103cbba",
+  "robots_sha": "a6f2e4c6674479d7291cab201f06f44dd96e9ddfc37695437e6e66924f1e3ee4",
   "stance": "none",
   "terms_sha": [
-   "e8dc91fa131862884c4b15461dc7328a2f91b7744c7d28afaab6b3bfd802604f"
+   "74079956b47f6809116ecd4083359493a2cf806287ca7e9b5cd9ed121a99b69e"
   ],
   "terms_urls": [
    "https://www.vicicollection.com/pages/vici-collection-llc-terms-of-use"
@@ -17092,7 +17049,7 @@
   "robots_sha": "61f6a8c201835d54ea261dd3893a1a87a603c33e2031586b90498017d5b1c264",
   "stance": "none",
   "terms_sha": [
-   "4b922bf98b84c5c612cb4cad59659fa50c015a173480cadb4145fd9a282503d2"
+   "3e0b467543e60e3b97a188f80e001a8d4c8987d03aa0c70e903b93ca9decbcc3"
   ],
   "terms_urls": [
    "https://www.vistaprint.com/terms-of-use"
@@ -17134,9 +17091,7 @@
   },
   "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "91f2f3a13fca5bfbe1cda1caeb5e7d803c2843290112b33ef7488809b77125fc"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.vitacost.com/pages/terms-of-use"
   ]
@@ -17195,7 +17150,7 @@
   "robots_sha": "a70fd40e5609213bafcfdf713942b42fb03de78b27ca934d1ce4a8782fa20f67",
   "stance": "none",
   "terms_sha": [
-   "b4af3cb5e44dbc433e2bffa1d841d273f7db0af9e76bef472143ff30974b0691"
+   "26e5d2a150253ec85ef4923da780b1c7f5527c20d1ac182309fc6baa2cf74105"
   ],
   "terms_urls": [
    "https://vuoriclothing.com/pages/terms-of-use"
@@ -17225,7 +17180,7 @@
   "robots_sha": "f3b301ce426bc203f1fd60f2594383f743c766ee09b329e93614cff693dee835",
   "stance": "none",
   "terms_sha": [
-   "91c10f4628ef6be22626e37a6af14a05c6f6650476fd6d772bebdd9b99b89141"
+   "e8bf7ab337e1ccdd265a194284001bedc6aced32bd9f7970929c6310f4d2eea7"
   ],
   "terms_urls": [
    "https://www.walgreens.com/"
@@ -17321,10 +17276,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "c0741eee016f13e662710513b8081df6cd049f9c8ff7d3795908aee708602caa",
+  "robots_sha": "89c2437041bf8bbbaa3526cdfe083803abb4ec7c4089215a08e8ae1f690fbd8f",
   "stance": "none",
   "terms_sha": [
-   "60ab6b5f98ccb37f15b431f8a378819b7987e04dde5c4b571573a47f581486d0"
+   "25565b6043587d3c000540b6494daba756fc272533befa3aa9a59639b68205bd"
   ],
   "terms_urls": [
    "https://www.wayofwade.com/pages/terms-of-service"
@@ -17364,7 +17319,7 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "ae5e1e2c06c0cc4bef305726aa31fe43b5c09ead8efe9f0911653a099f2a4633",
+  "robots_sha": "fdcdd43d2ae722c6715adb680ddd872a15caf5e33e884f9759ea77b87ceddccc",
   "stance": "conditional",
   "terms_sha": [
    "f03bf6b9bc49de119146cacc91cefcd972e7e793b287cd24f7b4ae47bdb2a186"
@@ -17454,7 +17409,7 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "6ccc8f69c3ecdd3f294ca0451e3893b29e07653f1aeef7df97e59306f6731916",
+  "robots_sha": "8a5ef61eb0ea5ace542a8f35c38a4fb8dd387490b62010c20d8f9746617d3921",
   "stance": "none",
   "terms_sha": [
    "7f2f26b89d25d32159fe81aec708ec45760a5abd750874dcd52a5fb659eae838"
@@ -17484,11 +17439,11 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "ad60431cd41e7a119a92de22cdd40f97ab3573f42f3bb96687722321157cb78e",
+  "robots_sha": "5fe7ba01096580bf4885902504beb256930d3b3f147612557f5bc69bb2cd9897",
   "stance": "none",
   "terms_sha": [
-   "59473cb52ea1362bf410869b7d29f580e7ce27768dd257b44418f954cd102c2f",
-   "f180a2a889c801d5abb1813e364c0229f5837f3b8aed7a24872ec243004afc48"
+   "1216a301b8d6d2f4a868b6f5e225e81da720e2e20e3da87fb938c0b8f138033f",
+   "da70d9e9dce388207fd7ddfa2d7d05e4752a4c76a3c707b9cbd88e04cb12b475"
   ],
   "terms_urls": [
    "https://whitefoxboutique.com/pages/terms-of-purchase",
@@ -17577,7 +17532,7 @@
   "robots_sha": "5b7eeddf9652ee617235b5aedc55fa6bceb8a18b605675f4eb93433c71ef90e4",
   "stance": "none",
   "terms_sha": [
-   "66b90b56f2e6acdc94013ffe521d197bcfdbed746bee4a881e6b329367c852c7"
+   "69a5b6e17b25406f6fff8099540a97c6ebea023ce99a4be8c559acef70f7160d"
   ],
   "terms_urls": [
    "https://www.womanwithin.com/c/flex-fit-terms-page.html"
@@ -17604,7 +17559,7 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "9dd72f590b24e87777601e9ab85a9eab4250f0d0b148c720e0e6b7d0a5ce1e1a",
+  "robots_sha": "9ae34cb0b210a72d017f5b9e75ee517305c1b2ddc7dd03e0c283d1b90f90aaa7",
   "stance": "none",
   "terms_sha": [
    "724b80cd5d7fe395fd1869cb2cb59e3488bf0ab8c9a33c587afa09ad27e7bbad"
@@ -17697,7 +17652,7 @@
   "robots_sha": "7683edc6d487ff5aa7cd71ec923f6ec101480b840eee0b0891f4d1fd437a19da",
   "stance": "none",
   "terms_sha": [
-   "0ff84228b347d71490437aa17dcf2648bc8ff6ec939f1ae032f111218a782756"
+   "49284e6f1f92520117e8df54e2a867f10a5d671a6ff93a4d5f68931a30086564"
   ],
   "terms_urls": [
    "https://www.worldmarket.com/customer-service/terms-and-conditions.html"
@@ -17724,7 +17679,7 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "07675b22af3240e9bbfd1cb39fcd7039a05f8afedc4ed0a0430fda067c186f02",
+  "robots_sha": "6353cc7f0bd6fe698266e33c370c2bd0cf45faaac6809f1c83f019ce4b591a70",
   "stance": "none",
   "terms_sha": [
    "5bfa20ba214ffc79ba87a48de8ce3639ccd153a978261a90b5033602c0838a6a"
@@ -17754,10 +17709,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "110ebcaf5d7ab4083b78b8540788971c5e3f08793d016b07681584bce28c28ae",
+  "robots_sha": "ebb75be896bbad8780f984601f5aaec04107b812542ed844525e3ea5772741c0",
   "stance": "none",
   "terms_sha": [
-   "70566492001925c47787398c04c21ca9ea54806c583be7a6f0b36599fe5d6caa"
+   "f7abbfa9dc5ecc31c6f5e4692dac0f8f7d6b7b54152855765112f04d1f709aa9"
   ],
   "terms_urls": [
    "https://www.wyze.com/policies/terms-of-service"
@@ -17787,7 +17742,7 @@
   "robots_sha": "8241af4595ea463c0f1a5b1f4d1e5b6f49624c2a3a02d258b555b359b8e39c10",
   "stance": "none",
   "terms_sha": [
-   "972d20d9d4aacdb5831c14e8a2d9555b1df90c03f225d12fcc4fad7568a1fb52"
+   "b2d25261734fb65122b40f1445dd12841a8ff31c3ce30440d30b7f8671df79df"
   ],
   "terms_urls": [
    "https://www.xbox.com/en-US/legal/community-standards?xr=footnav"
@@ -17814,13 +17769,11 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "de966421867d2b8baf3e3d2430e56743f6426e3e404fff62e7641853206bf65a",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "a9efa63fb93e89ce356aa5a7087d31ef9fe3b11a70aa99a93315cebd9ebc2cb8"
-  ],
+  "terms_sha": [],
   "terms_urls": [
-   "https://www.xtool.com/policies/terms-of-service"
+   "https://www.xtool.com/pages/terms-of-use"
   ]
  },
  "yandy.com": {
@@ -17877,7 +17830,7 @@
   "robots_sha": "abd3d0e5abb01b534f4a6767dab1103bfb5523131daa54065bea4d3f9fac5a06",
   "stance": "none",
   "terms_sha": [
-   "de8ed5b0fa8eafe6bae0552b81ae033c236bded574d40d997d44df027b167562"
+   "25eb1e9b5e08decbfb9366548933d9cca56b2f54a5112e0ad3e2f9f78dd02cc1"
   ],
   "terms_urls": [
    "https://www.yarnspirations.com/pages/terms"
@@ -17932,11 +17885,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "cf61ae4268a1a1bb0fdd70733a333648c8995ef872fd7b20e4ae4e88d8094b53",
+  "robots_sha": "d2e1d4a5265f3ddbfeb99e6e8f3e99f4405e6ed266b844c15e3b7d74cdb34dbf",
   "stance": "none",
-  "terms_sha": [
-   "6b4ea6ea63b53f3a71f07ad5386d422f26b31e95b0cc5ad3205253b6b7e15414"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.youngla.com/pages/terms-of-service"
   ]
@@ -17962,11 +17913,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "4f0ff08cc60398dc6fa75098592e1526c6c54dc1a325a07fefc7574eae57db25",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "efade92844afe89ed7daa6e57e63ec2ffba558542c1618599b2224cf28ff138d"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://youtooz.com/pages/terms-of-use"
   ]
@@ -17992,10 +17941,10 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "c32ebea793978646f38b32cb28131833e6ae5d8375b9b0dae8940023bc93489b",
+  "robots_sha": "dbf3cc6dec2fd7476252213314049d57e2ae3f62ea34451bc171a9390c857f61",
   "stance": "none",
   "terms_sha": [
-   "a6899614383dd90be483210d78492617c546439879beb13a89f0d4f625675798"
+   "63f4e5d2ed363ce605ebb4e289b03d52306b368ce0d5354d24e549247044461e"
   ],
   "terms_urls": [
    "https://www.zales.com/terms-and-conditions"
@@ -18025,7 +17974,7 @@
   "robots_sha": "07e08a1e8691b1004f0971f81761a2cae42b742000b79f44affceea5530ac16b",
   "stance": "none",
   "terms_sha": [
-   "5e2593d49ff27c881d91cd68a4fffc95442689cde7e0baf5d9768c870981c0fc"
+   "d9bbb55359c7cba449411e9c10ea2c519793a581fbf61ebc5384dfdb8c4a44de"
   ],
   "terms_urls": [
    "https://www.zappos.com/terms-of-use"
@@ -18068,7 +18017,7 @@
   "robots_sha": "3af820dbf9825eb559b56095de73efa1361d7342d1551a6ae951300ec0c1be6d",
   "stance": "none",
   "terms_sha": [
-   "d5329094f45a1c64d427c0d65e886b88a0d73c8c0e00a282c06bc5a32743c2ca"
+   "021b1061ed420de58ce947dbacced4200f3d08153beb5a57778106162338b3c3"
   ],
   "terms_urls": [
    "https://www.zennioptical.com/terms-of-use"
@@ -18116,13 +18065,17 @@
   ]
  },
  "zoom.com": {
-  "evidence": {},
+  "evidence": {
+   "agent_legacy": [
+    "Virtual Agent Virtual Agent"
+   ]
+  },
   "features": {
    "agent_allowlist": false,
    "agent_ban": false,
    "agent_human": false,
    "agent_identify": false,
-   "agent_legacy": false,
+   "agent_legacy": true,
    "agent_liability": false,
    "agent_rule": false,
    "agent_signed": false,
@@ -18139,7 +18092,7 @@
   "robots_sha": "0ae3d1f86760deb41a7fcd4c0b823309ac1c288ea5a093ea794469b0cd7c8bf7",
   "stance": "none",
   "terms_sha": [
-   "350a3da767f53dc859271febcfc3820e877633a538761ba5b679c079e89ecd53"
+   "8516e3795d986b9295e8f94f66c2fa3156b9caab783a5059de997d28ef1738b4"
   ],
   "terms_urls": [
    "https://www.zoom.com/en/trust/terms/?cms_guid=false"
@@ -18166,11 +18119,9 @@
    "Claude-User": true,
    "Perplexity-User": true
   },
-  "robots_sha": "f401c3abcda7c6c91c515cf7f5c834f1c4c694cec932bd46d232f814c38a2dd1",
+  "robots_sha": null,
   "stance": "none",
-  "terms_sha": [
-   "9de90b1cc57b597b1b62472e5b0c79c11d587481acc07be824a3ac5ad7274173"
-  ],
+  "terms_sha": [],
   "terms_urls": [
    "https://www.zulily.com/pages/terms-of-service-zulily"
   ]
